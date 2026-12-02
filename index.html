@@ -28,6 +28,18 @@ h1 span{background:linear-gradient(transparent 62%,var(--yolk-soft) 62%)}
 nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
 nav a{font-size:14px;color:var(--basil);text-decoration:none;border:1px solid var(--line);background:var(--paper);padding:5px 12px;border-radius:999px}
 nav a:hover,nav a:focus-visible{border-color:var(--basil);outline:none}
+nav a.game-link{display:inline-flex;align-items:center;gap:6px;color:var(--paper);background:var(--basil);border-color:var(--basil);font-weight:700}
+nav a.game-link:hover,nav a.game-link:focus-visible{border-color:var(--chili);background:var(--chili);outline:none}
+.fish{width:18px;height:12px;flex:none;display:block}
+.game-cta{display:flex;align-items:center;justify-content:space-between;gap:14px;background:linear-gradient(135deg,var(--basil-soft),var(--yolk-soft));border:1px solid var(--line);border-radius:16px;padding:14px 16px;text-decoration:none;color:var(--ink);transition:border-color .15s ease,transform .15s ease}
+.game-cta:hover,.game-cta:focus-visible{border-color:var(--basil);transform:translateY(-1px);outline:none}
+.cta-text{display:grid;gap:2px;min-width:0}
+.cta-kicker{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--basil)}
+.cta-title{font-family:var(--display);font-weight:400;font-size:23px;line-height:1.25}
+.cta-desc{font-size:14px;color:var(--muted)}
+.cta-btn{flex:none;background:var(--basil);color:var(--paper);border-radius:999px;padding:11px 20px;font-weight:700;font-size:15px;white-space:nowrap;transition:background .15s ease}
+.game-cta:hover .cta-btn,.game-cta:focus-visible .cta-btn{background:var(--chili)}
+@media (max-width:520px){.game-cta{flex-direction:column;align-items:stretch;gap:12px}.cta-btn{text-align:center}}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .wide{grid-column:1/-1}
 @media (max-width:760px){.grid{grid-template-columns:1fr}}
@@ -65,8 +77,16 @@ footer{margin-top:26px;color:var(--muted);font-size:13px}
 <header>
   <h1><span>네모동글 부엌 공식</span></h1>
   <p class="lead">요리 처음이어도 괜찮아요, 레시피에 적힌 숫자를 넣으면 네모가 얼마나 넣어야 하는지 바로 계산해 줘요, 동글이처럼 밥숟가락으로 대충 재면 안 돼요</p>
+  <a class="game-cta" href="./nemo-dongle-game/">
+    <span class="cta-text">
+      <span class="cta-kicker"><svg class="fish" viewBox="0 0 24 16" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M14.6 8C14.6 5.1 11.8 3 8 3S1.4 5.1 1.4 8s2.6 5 6.6 5c3.8 0 6.6-2.1 6.6-5zM5.4 6.1a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/><path fill="currentColor" d="M14.2 8 21 4.1l-1.7 3.9 1.7 3.9z"/></svg>미니게임</span>
+      <span class="cta-title">네모와 동글이 붕어빵 받기</span>
+      <span class="cta-desc">떨어지는 붕어빵을 받는 게임, 폰에서 바로 해요</span>
+    </span>
+    <span class="cta-btn">게임하러 가기</span>
+  </a>
   <nav aria-label="바로가기">
-    <a href="#basic">먼저 알아두기</a><a href="#measure">숟가락 계산</a><a href="#serve">인분 늘리기</a><a href="#rice">밥물</a><a href="#salt">국 간</a><a href="#pasta">파스타</a><a href="#jeon">전 반죽</a><a href="#bread">빵 반죽</a><a href="#meat">고기</a><a href="#egg">계란</a><a href="#oven">오븐 온도</a>
+    <a class="game-link" href="./nemo-dongle-game/"><svg class="fish" viewBox="0 0 24 16" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M14.6 8C14.6 5.1 11.8 3 8 3S1.4 5.1 1.4 8s2.6 5 6.6 5c3.8 0 6.6-2.1 6.6-5zM5.4 6.1a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/><path fill="currentColor" d="M14.2 8 21 4.1l-1.7 3.9 1.7 3.9z"/></svg>붕어빵 게임</a><a href="#basic">먼저 알아두기</a><a href="#measure">숟가락 계산</a><a href="#serve">인분 늘리기</a><a href="#rice">밥물</a><a href="#salt">국 간</a><a href="#pasta">파스타</a><a href="#jeon">전 반죽</a><a href="#bread">빵 반죽</a><a href="#meat">고기</a><a href="#egg">계란</a><a href="#oven">오븐 온도</a>
   </nav>
 </header>
 
