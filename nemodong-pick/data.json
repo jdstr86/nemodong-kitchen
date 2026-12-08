@@ -16,9 +16,17 @@
       "groups": [
         {
           "name": "상황·기분",
-          "tags": ["#난방비절약", "#겨울건조", "#자취필수템", "#만원대선물", "#부모님과", "#다꾸"]
+          "tags": [
+            "#난방비절약",
+            "#겨울건조",
+            "#자취필수템",
+            "#만원대선물",
+            "#부모님과",
+            "#다꾸"
+          ]
         }
-      ]
+      ],
+      "short": "기분별 픽"
     },
     {
       "id": "deal",
@@ -28,9 +36,15 @@
       "groups": [
         {
           "name": "종류",
-          "tags": ["#무료응모", "#무료혜택", "#마감임박", "#특가"]
+          "tags": [
+            "#무료응모",
+            "#무료혜택",
+            "#마감임박",
+            "#특가"
+          ]
         }
-      ]
+      ],
+      "short": "할인·경품"
     },
     {
       "id": "food",
@@ -40,24 +54,47 @@
       "groups": [
         {
           "name": "동네",
-          "tags": ["#북구", "#동구", "#서구", "#남구", "#광산구"]
+          "tags": [
+            "#북구",
+            "#동구",
+            "#서구",
+            "#남구",
+            "#광산구"
+          ]
         },
         {
           "name": "상황·기분",
-          "tags": ["#혼밥하기좋은", "#부모님과", "#연말모임", "#국물", "#가성비", "#주말나들이", "#매운맛"]
+          "tags": [
+            "#혼밥하기좋은",
+            "#부모님과",
+            "#연말모임",
+            "#국물",
+            "#가성비",
+            "#주말나들이",
+            "#매운맛"
+          ]
         }
-      ]
+      ],
+      "short": "찐맛집"
     }
   ],
   "items": [
     {
       "id": "pick-humidifier",
-      "tabs": ["pick", "deal"],
+      "tabs": [
+        "pick",
+        "deal"
+      ],
       "title": "홈플래닛 초음파 가습기 4L (RD210 화이트)",
       "reason": "리뷰 5만 개가 넘은 4L 초음파 가습기 · 난방 켜 둔 방에 하루 종일 촉촉하게",
       "price": "23,690원",
       "meta": "4L · 리뷰 51,931개",
-      "tags": ["#겨울건조", "#자취필수템", "#난방비절약", "#특가"],
+      "tags": [
+        "#겨울건조",
+        "#자취필수템",
+        "#난방비절약",
+        "#특가"
+      ],
       "badge": "리뷰 5.2만",
       "img": "assets/img/humidifier.jpg",
       "alt": "홈플래닛 초음파 가습기 4L 상품컷",
@@ -68,12 +105,20 @@
     },
     {
       "id": "pick-electric-blanket",
-      "tabs": ["pick", "deal"],
+      "tabs": [
+        "pick",
+        "deal"
+      ],
       "title": "한일의료기 탄소열선 고급 전기요 HL-D205(25) 북극곰 L",
       "reason": "리뷰 8만 개 · 전기요 한 장으로 방 난방을 아끼는 겨울 저녁",
       "price": "29,900원",
       "meta": "L사이즈 · 리뷰 79,797개",
-      "tags": ["#난방비절약", "#부모님과", "#자취필수템", "#특가"],
+      "tags": [
+        "#난방비절약",
+        "#부모님과",
+        "#자취필수템",
+        "#특가"
+      ],
       "badge": "리뷰 8만",
       "img": "assets/img/electric-blanket.jpg",
       "alt": "한일의료기 탄소열선 전기요 상품컷",
@@ -84,12 +129,17 @@
     },
     {
       "id": "pick-mug-heart",
-      "tabs": ["pick"],
+      "tabs": [
+        "pick"
+      ],
       "title": "손가락 하트 머그 (베이직 화이트 350ml)",
       "reason": "네모와 동글이가 하트를 들고 있는 머그 · 1만 2천원대로 사무실 선물하기 좋습니다",
       "price": "12,500원",
       "meta": "마플샵 · 배송 12/9~12/16",
-      "tags": ["#만원대선물", "#다꾸"],
+      "tags": [
+        "#만원대선물",
+        "#다꾸"
+      ],
       "badge": "우리 굿즈",
       "img": "assets/img/mug-heart.jpg",
       "alt": "네모와 동글이 손가락 하트 머그 상품 사진",
@@ -100,12 +150,16 @@
     },
     {
       "id": "pick-keyring-knit",
-      "tabs": ["pick"],
+      "tabs": [
+        "pick"
+      ],
       "title": "뜨개질 겨울 키링 (이미지 피켓 키링)",
       "reason": "털모자 쓰고 뜨개질하는 두 캐릭터 · 4,700원이라 가볍게 건네기 좋습니다",
       "price": "4,700원",
       "meta": "마플샵 · 6 x 9.6cm · 배송 12/9~12/16",
-      "tags": ["#만원대선물"],
+      "tags": [
+        "#만원대선물"
+      ],
       "badge": "우리 굿즈",
       "img": "assets/img/keyring.jpg",
       "imgFit": "contain",
@@ -117,12 +171,17 @@
     },
     {
       "id": "pick-coloring-book",
-      "tabs": ["pick"],
+      "tabs": [
+        "pick"
+      ],
       "title": "컬러링북 《Cozy Little Worlds》 1·2·3권",
       "reason": "96쪽짜리 겨울 컬러링북 · 부모님과 앉아서 한 장씩 색칠하기 좋은 책",
       "price": "PDF $4.99 · 종이책 아마존",
       "meta": "1권 베이커리 · 2권 서점 · 3권 라멘집",
-      "tags": ["#부모님과", "#만원대선물"],
+      "tags": [
+        "#부모님과",
+        "#만원대선물"
+      ],
       "badge": "3권 완결",
       "img": "assets/img/coloring-book.jpg",
       "alt": "컬러링북 1권 Cozy Winter Bakery 표지",
@@ -134,12 +193,17 @@
     },
     {
       "id": "deal-ltikorea",
-      "tabs": ["deal"],
+      "tabs": [
+        "deal"
+      ],
       "title": "한국문학번역원 대표 웹사이트 만족도 조사",
       "reason": "로그인 없이 구글폼 5분 · 배달의민족 1만원 상품권 50명",
       "price": "배민 1만원권 50명",
       "meta": "발표 12/22 · 1인 1회",
-      "tags": ["#무료응모", "#마감임박"],
+      "tags": [
+        "#무료응모",
+        "#마감임박"
+      ],
       "badge": "D-3",
       "deadline": "2026-12-11",
       "icon": "📝",
@@ -151,12 +215,16 @@
     },
     {
       "id": "deal-nculture",
-      "tabs": ["deal"],
+      "tabs": [
+        "deal"
+      ],
       "title": "2026 지역N문화 만족도 조사 이벤트",
       "reason": "구글폼 설문 한 장 · 카톡 선물하기 3만원권 10명과 이디야 아메리카노 100명",
       "price": "카톡 3만원권 10명 · 아메리카노 100명",
       "meta": "발표 12/18 · 만 14세 이상",
-      "tags": ["#무료응모"],
+      "tags": [
+        "#무료응모"
+      ],
       "badge": "D-8",
       "deadline": "2026-12-16",
       "icon": "☕",
@@ -168,12 +236,17 @@
     },
     {
       "id": "deal-flu-shot",
-      "tabs": ["deal"],
+      "tabs": [
+        "deal"
+      ],
       "title": "65세 이상 인플루엔자 무료 예방접종",
       "reason": "북구 205곳에서 4월 30일까지 무료 · 신분증만 챙기면 됩니다",
       "price": "무료",
       "meta": "북구 위탁기관 205곳 · 2027-04-30까지",
-      "tags": ["#무료혜택", "#부모님과"],
+      "tags": [
+        "#무료혜택",
+        "#부모님과"
+      ],
       "badge": "무료",
       "deadline": "2027-04-30",
       "icon": "💉",
@@ -185,12 +258,17 @@
     },
     {
       "id": "deal-health-check",
-      "tabs": ["deal"],
+      "tabs": [
+        "deal"
+      ],
       "title": "2026 건강검진 12월 31일 마감",
       "reason": "올해 대상인데 아직 안 받았다면 · 짝수년생이 대상입니다",
       "price": "무료",
       "meta": "국민건강보험공단",
-      "tags": ["#무료혜택", "#마감임박"],
+      "tags": [
+        "#무료혜택",
+        "#마감임박"
+      ],
       "badge": "D-23",
       "deadline": "2026-12-31",
       "icon": "🏥",
@@ -202,12 +280,17 @@
     },
     {
       "id": "deal-cold-shelter",
-      "tabs": ["deal"],
+      "tabs": [
+        "deal"
+      ],
       "title": "북구 한파쉼터 424곳",
       "reason": "낮에 집이 추우면 가까운 경로당으로 · 문 닫는 시간이 곳마다 다릅니다",
       "price": "무료",
       "meta": "북구 424곳",
-      "tags": ["#무료혜택", "#부모님과"],
+      "tags": [
+        "#무료혜택",
+        "#부모님과"
+      ],
       "badge": "무료",
       "icon": "🏠",
       "iconLabel": "생활 혜택",
@@ -218,12 +301,17 @@
     },
     {
       "id": "deal-gwangjuho",
-      "tabs": ["deal"],
+      "tabs": [
+        "deal"
+      ],
       "title": "광주호 호수생태원 입장료·주차비 무료",
       "reason": "데크길 5km를 걷는 겨울 산책 · 왕버들 430년 나무가 있습니다",
       "price": "무료",
       "meta": "북구 충효동 · 09:00~18:00",
-      "tags": ["#무료혜택", "#주말나들이"],
+      "tags": [
+        "#무료혜택",
+        "#주말나들이"
+      ],
       "badge": "무료",
       "img": "assets/img/gwangjuho.jpg",
       "alt": "겨울 광주호 호수생태원 왕버들",
@@ -234,12 +322,17 @@
     },
     {
       "id": "deal-christmas-ship",
-      "tabs": ["deal"],
+      "tabs": [
+        "deal"
+      ],
       "title": "크리스마스 굿즈 배송 마감",
       "reason": "12/9부터 순서대로 출고 · 25일 전에 받으려면 오늘이 실질 마감입니다",
       "price": "3,750원부터",
       "meta": "마플샵 · 12/9~12/16 출고",
-      "tags": ["#마감임박", "#특가"],
+      "tags": [
+        "#마감임박",
+        "#특가"
+      ],
       "badge": "오늘 마감",
       "deadline": "2026-12-08",
       "icon": "🎄",
@@ -249,17 +342,22 @@
       "cta": "마플샵에서 보기",
       "kind": "shop"
     },
-
     {
       "id": "food-oritang",
-      "tabs": ["food"],
+      "tabs": [
+        "food"
+      ],
       "region": "북구",
       "title": "광주역 앞 유동 오리탕거리",
       "reason": "반마리 4만원 · 1인분 1만5천원 하는 집도 있어 인원 따라 고르기 좋습니다",
       "price": "반마리 4만원 · 1인분 1만5천원",
       "meta": "북구 유동 · 미나리 3천원 추가",
       "place": "북구 유동",
-      "tags": ["#북구", "#연말모임", "#국물"],
+      "tags": [
+        "#북구",
+        "#연말모임",
+        "#국물"
+      ],
       "badge": "12/8 등록",
       "img": "assets/img/oritang.jpg",
       "alt": "유동 오리탕 한 그릇",
@@ -270,14 +368,20 @@
     },
     {
       "id": "food-haenam",
-      "tabs": ["food"],
+      "tabs": [
+        "food"
+      ],
       "region": "남구",
       "title": "봉선동 해남성내식당",
       "reason": "한우된장샤브 1인 2만7천원인데 고기가 구이용처럼 두툼합니다",
       "price": "1인 2만7천원",
       "meta": "남구 봉선동",
       "place": "남구 봉선동",
-      "tags": ["#남구", "#부모님과", "#국물"],
+      "tags": [
+        "#남구",
+        "#부모님과",
+        "#국물"
+      ],
       "badge": "12/6 등록",
       "img": "assets/img/haenam.jpg",
       "alt": "해남성내식당 한우된장샤브",
@@ -288,14 +392,20 @@
     },
     {
       "id": "food-sinchujjukkumi",
-      "tabs": ["food"],
+      "tabs": [
+        "food"
+      ],
       "region": "서구",
       "title": "상무지구 신쭈꾸미",
       "reason": "2008년부터 했는데 메뉴가 세 개뿐 · 1인분 1만6천원",
       "price": "1인분 1만6천원",
       "meta": "서구 치평동",
       "place": "서구 치평동",
-      "tags": ["#서구", "#혼밥하기좋은", "#매운맛"],
+      "tags": [
+        "#서구",
+        "#혼밥하기좋은",
+        "#매운맛"
+      ],
       "badge": "12/5 등록",
       "img": "assets/img/sinchujjukkumi.jpg",
       "alt": "신쭈꾸미 쭈꾸미볶음",
@@ -306,14 +416,20 @@
     },
     {
       "id": "food-myeongseung",
-      "tabs": ["food"],
+      "tabs": [
+        "food"
+      ],
       "region": "동구",
       "title": "무등산 명승식당 산채보리밥",
       "reason": "1만1천원인데 나물이 열 가지 넘게 나옵니다 · 증심사 입구",
       "price": "1만1천원",
       "meta": "동구 운림동",
       "place": "동구 운림동",
-      "tags": ["#동구", "#주말나들이", "#가성비"],
+      "tags": [
+        "#동구",
+        "#주말나들이",
+        "#가성비"
+      ],
       "badge": "12/5 등록",
       "img": "assets/img/myeongseung.jpg",
       "alt": "명승식당 산채보리밥",
@@ -324,14 +440,20 @@
     },
     {
       "id": "food-songjeong",
-      "tabs": ["food"],
+      "tabs": [
+        "food"
+      ],
       "region": "광산구",
       "title": "송정떡갈비 1호점",
       "reason": "1976년부터 3대째 · 떡갈비 200g 1만8천원",
       "price": "떡갈비 200g 1만8천원",
       "meta": "광산구 송정동",
       "place": "광산구 송정동",
-      "tags": ["#광산구", "#부모님과", "#연말모임"],
+      "tags": [
+        "#광산구",
+        "#부모님과",
+        "#연말모임"
+      ],
       "badge": "12/3 등록",
       "img": "assets/img/songjeong.jpg",
       "alt": "송정떡갈비",
@@ -342,14 +464,19 @@
     },
     {
       "id": "food-junggane",
-      "tabs": ["food"],
+      "tabs": [
+        "food"
+      ],
       "region": "광산구",
       "title": "수완지구 정가네 숯불갈비",
       "reason": "겨울 굴보쌈 4만원대 · 김에 싸 먹는 집",
       "price": "굴보쌈 4만원대",
       "meta": "광산구 장덕동",
       "place": "광산구 장덕동",
-      "tags": ["#광산구", "#연말모임"],
+      "tags": [
+        "#광산구",
+        "#연말모임"
+      ],
       "badge": "12/2 등록",
       "img": "assets/img/junggane.jpg",
       "alt": "정가네 숯불갈비 굴보쌈",
@@ -360,14 +487,20 @@
     },
     {
       "id": "food-sujeong",
-      "tabs": ["food"],
+      "tabs": [
+        "food"
+      ],
       "region": "서구",
       "title": "화정동 골목 수정식육식당",
       "reason": "삼겹살 250g 1만5천원 · 6시가 넘으면 줄이 생깁니다",
       "price": "삼겹살 250g 1만5천원",
       "meta": "서구 화정동",
       "place": "서구 화정동",
-      "tags": ["#서구", "#혼밥하기좋은", "#가성비"],
+      "tags": [
+        "#서구",
+        "#혼밥하기좋은",
+        "#가성비"
+      ],
       "badge": "12/1 등록",
       "img": "assets/img/sujeong.jpg",
       "alt": "수정식육식당 삼겹살",
@@ -378,14 +511,19 @@
     },
     {
       "id": "food-baeknyeonok",
-      "tabs": ["food"],
+      "tabs": [
+        "food"
+      ],
       "region": "북구",
       "title": "용봉동 백년옥 갈치조림",
       "reason": "광주 백년가게 · 전대 정문 앞이라 점심에 들르기 좋습니다",
       "price": "갈치조림",
       "meta": "북구 용봉동",
       "place": "북구 용봉동",
-      "tags": ["#북구", "#혼밥하기좋은"],
+      "tags": [
+        "#북구",
+        "#혼밥하기좋은"
+      ],
       "badge": "11/28 등록",
       "img": "assets/img/baeknyeonok.jpg",
       "alt": "백년옥 갈치조림",
@@ -396,14 +534,19 @@
     },
     {
       "id": "food-momil",
-      "tabs": ["food"],
+      "tabs": [
+        "food"
+      ],
       "region": "동구",
       "title": "충장로 1960청원모밀",
       "reason": "60년이 넘은 모밀집 · 미쉐린에도 실린 집",
       "price": "모밀",
       "meta": "동구 충장로",
       "place": "동구 충장로",
-      "tags": ["#동구", "#혼밥하기좋은"],
+      "tags": [
+        "#동구",
+        "#혼밥하기좋은"
+      ],
       "badge": "11/29 등록",
       "img": "assets/img/momil.jpg",
       "alt": "1960청원모밀 모밀 한 그릇",
@@ -418,26 +561,56 @@
       {
         "title": "네모와 동글이",
         "links": [
-          { "label": "라인 이모티콘 작가 페이지", "url": "https://line.me/S/shop/sticker/author/6856415" },
-          { "label": "마플샵 굿즈", "url": "https://marpple.shop/kr/nemodongle" },
-          { "label": "붕어빵 게임", "url": "https://jdstr86.github.io/nemodong-kitchen/nemo-dongle-game/" }
+          {
+            "label": "라인 이모티콘 작가 페이지",
+            "url": "https://line.me/S/shop/sticker/author/6856415"
+          },
+          {
+            "label": "마플샵 굿즈",
+            "url": "https://marpple.shop/kr/nemodongle"
+          },
+          {
+            "label": "붕어빵 게임",
+            "url": "https://jdstr86.github.io/nemodong-kitchen/nemo-dongle-game/"
+          }
         ]
       },
       {
         "title": "컬러링북 1·2권",
         "links": [
-          { "label": "1권 아마존", "url": "https://www.amazon.com/dp/B0HTG54YBC" },
-          { "label": "2권 아마존", "url": "https://www.amazon.com/dp/B0HTKRNHXS" },
-          { "label": "PDF 3권 묶음 검로드", "url": "https://cozylittleworldskr.gumroad.com" }
+          {
+            "label": "1권 아마존",
+            "url": "https://www.amazon.com/dp/B0HTG54YBC"
+          },
+          {
+            "label": "2권 아마존",
+            "url": "https://www.amazon.com/dp/B0HTKRNHXS"
+          },
+          {
+            "label": "PDF 3권 묶음 검로드",
+            "url": "https://cozylittleworldskr.gumroad.com"
+          }
         ]
       },
       {
         "title": "소식 받기",
         "links": [
-          { "label": "스레드 @mypi.bu", "url": "https://www.threads.com/@mypi.bu" },
-          { "label": "인스타그램 @mypi.bu", "url": "https://www.instagram.com/mypi.bu/" },
-          { "label": "당근 카페 120세까지 건강하게", "url": "https://cafe.daangn.com/120sekkaji-geon" },
-          { "label": "당근 카페 찐맛집 지도", "url": "https://cafe.daangn.com/jjinmasjib-jido" }
+          {
+            "label": "스레드 @mypi.bu",
+            "url": "https://www.threads.com/@mypi.bu"
+          },
+          {
+            "label": "인스타그램 @mypi.bu",
+            "url": "https://www.instagram.com/mypi.bu/"
+          },
+          {
+            "label": "당근 카페 120세까지 건강하게",
+            "url": "https://cafe.daangn.com/120sekkaji-geon"
+          },
+          {
+            "label": "당근 카페 찐맛집 지도",
+            "url": "https://cafe.daangn.com/jjinmasjib-jido"
+          }
         ]
       }
     ],

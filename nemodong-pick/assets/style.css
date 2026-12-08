@@ -102,6 +102,7 @@ h1 .tick { color: var(--accent); }
   cursor: pointer; transition: all .16s ease;
 }
 .tab .n { font-size: 11.5px; color: var(--muted); font-weight: 700; font-variant-numeric: tabular-nums; }
+.tab .t-short { display: none; }
 .tab:hover { border-color: #cfc6b4; }
 .tab[aria-selected="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
 .tab[aria-selected="true"] .n { color: rgba(255, 255, 255, .72); }
@@ -321,6 +322,14 @@ h1 .tick { color: var(--accent); }
 }
 .float .cnt { background: var(--accent); border-radius: 999px; padding: 1px 8px; font-size: 12.5px; }
 @media (max-width: 760px) { .float { display: inline-flex; } .mast-cta { display: none; } }
+
+@media (max-width: 600px) {
+  .tabs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+  .tab { justify-content: center; padding: 10px 6px; font-size: 13.5px; gap: 5px; }
+  .tab .t-full { display: none; }
+  .tab .t-short { display: inline; }
+  .tab .n { display: none; }
+}
 
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }

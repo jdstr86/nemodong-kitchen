@@ -92,7 +92,9 @@
       var n = itemsOf(t.id).length;
       return '<button class="tab" role="tab" id="tab-' + t.id + '" data-tab="' + t.id + '"' +
         ' aria-selected="' + (t.id === state.tab) + '" aria-controls="grid" tabindex="' + (t.id === state.tab ? '0' : '-1') + '">' +
-        '<span aria-hidden="true">' + t.emoji + '</span>' + esc(t.label) +
+        '<span aria-hidden="true">' + t.emoji + '</span>' +
+        '<span class="t-full">' + esc(t.label) + '</span>' +
+        '<span class="t-short">' + esc(t.short || t.label) + '</span>' +
         '<span class="n">' + n + '</span></button>';
     }).join('');
 
