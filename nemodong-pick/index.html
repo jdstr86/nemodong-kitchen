@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>네모와 동글이의 오늘의 픽 — 기분별 생활템 · 할인·경품 · 광주 찐맛집</title>
+<meta name="description" content="매일 갱신하는 세 갈래 큐레이션. 기분별 생활템과 만원대 선물, 무료 응모와 생활 혜택, 광주 찐맛집 지도에 올린 실제 후기까지 한 페이지에서.">
+<meta name="theme-color" content="#f6f3ec">
+<meta property="og:type" content="website">
+<meta property="og:title" content="네모와 동글이의 오늘의 픽">
+<meta property="og:description" content="기분별 생활템 · 할인·특가·경품 · 광주 찐맛집. 오늘 고른 세 갈래 픽.">
+<meta property="og:image" content="assets/img/coloring-book.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2317181a'/%3E%3Ctext x='50' y='70' font-size='58' text-anchor='middle' fill='%23fff' font-family='sans-serif'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">본문으로 바로 가기</a>
+
+<header class="masthead">
+  <div class="wrap mast-inner">
+    <p class="brandline"><span class="dot" aria-hidden="true"></span>네모와 동글이 <em>best of</em></p>
+    <div class="mast-row">
+      <div>
+        <h1>오늘의 픽<span class="tick">.</span></h1>
+        <p class="tagline" id="tagline">생활템부터 광주 한 끼까지 하루 세 갈래로 골라 두는 큐레이션</p>
+      </div>
+      <button class="mybtn mast-cta" type="button" data-open-drawer>
+        <span aria-hidden="true">♥</span> 나만의 저장함
+        <span class="cnt" id="mastCount">0</span>
+      </button>
+    </div>
+    <p class="mast-meta">
+      <span>픽 <b id="totalCount">–</b>개</span>
+      <span>마지막 갱신 <b id="updatedAt">–</b></span>
+      <span>저장은 이 기기에만</span>
+    </p>
+  </div>
+</header>
+
+<nav class="tabbar" aria-label="큐레이션 탭">
+  <div class="wrap">
+    <div class="tabs" id="tabs" role="tablist" aria-label="오늘의 픽 탭"></div>
+  </div>
+</nav>
+
+<main id="main" class="wrap">
+  <p class="notice" id="notice" hidden>
+    <span aria-hidden="true">ⓘ</span>
+    <span><b>대가성 안내</b> — <span id="noticeText"></span></span>
+  </p>
+
+  <section class="sect-head" aria-labelledby="sectTitle">
+    <div class="sect-title">
+      <h2 id="sectTitle">기분별 픽</h2>
+      <p id="sectDesc"></p>
+    </div>
+    <div class="toolbar">
+      <label class="search">
+        <span aria-hidden="true">🔍</span>
+        <input type="search" id="search" placeholder="상품, 동네, 태그로 찾기 (예: 오리탕)" autocomplete="off" aria-label="픽 검색">
+      </label>
+      <div class="filters" id="filters"></div>
+    </div>
+  </section>
+
+  <div class="result-line">
+    <span id="resultCount">–</span>
+    <button class="reset" type="button" id="resetBtn" hidden>필터 초기화</button>
+  </div>
+
+  <section class="grid" id="grid" aria-live="polite"></section>
+  <noscript><p class="empty"><b>자바스크립트가 꺼져 있습니다</b>픽 목록을 보려면 브라우저에서 자바스크립트를 켜 주세요.</p></noscript>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <h2>네모와 동글이의 오늘의 픽</h2>
+    <p class="lead">매일 아침 새로 채우는 큐레이션 · 잘못된 정보를 발견하면 알려 주세요</p>
+    <div class="foot-grid" id="footGrid"></div>
+    <div class="foot-notes" id="footNotes"></div>
+  </div>
+</footer>
+
+<div class="overlay" id="overlay" hidden></div>
+<aside class="drawer" id="drawer" aria-hidden="true" aria-labelledby="drawerTitle" role="dialog">
+  <div class="drawer-head">
+    <div>
+      <h2 id="drawerTitle">나만의 저장함</h2>
+      <p id="drawerSub">하트를 누른 픽만 모아 봅니다</p>
+    </div>
+    <button class="xbtn" type="button" id="drawerClose" aria-label="저장함 닫기">✕</button>
+  </div>
+  <div class="drawer-body" id="drawerBody"></div>
+</aside>
+
+<button class="float" type="button" id="floatBtn" data-open-drawer>
+  <span aria-hidden="true">♥</span> 모은 픽 <span class="cnt" id="floatCount">0</span>
+</button>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>
