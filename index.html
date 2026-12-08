@@ -84,9 +84,9 @@ nav a.game-link:hover,nav a.game-link:focus-visible{background:var(--basil-stron
 .game-cta:hover .cta-btn,.game-cta:focus-visible .cta-btn{background:var(--basil-strong)}
 .cta-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:4px}
 @media (max-width:820px){.cta-row{grid-template-columns:1fr}}
-.cta-row .game-cta{flex-wrap:wrap}
+.cta-row .game-cta{flex-direction:column;align-items:stretch;gap:10px}
 .cta-row .cta-title{font-size:21px}
-.cta-row .cta-btn{padding:9px 16px;font-size:14px}
+.cta-row .cta-btn{padding:10px 16px;font-size:14.5px;text-align:center}
 .pick-cta{background:linear-gradient(135deg,var(--yolk-soft),var(--basil-soft))}
 .pick-cta .cta-kicker{color:var(--chili)}
 .pick-cta .cta-btn{background:var(--ink);color:var(--paper)}
@@ -156,7 +156,7 @@ footer a:hover,footer a:focus-visible{text-decoration:underline}
     <span class="cta-text">
       <span class="cta-kicker">매일 고르는 큐레이션</span>
       <span class="cta-title">네모와 동글이의 오늘의 픽</span>
-      <span class="cta-desc">기분별 생활템 · 전국 할인·경품 · 광주 맛집을 하루 세 갈래로 골라 두는 페이지</span>
+      <span class="cta-desc">기분별 생활템 · 할인·경품 · 광주 맛집 하루 세 갈래 큐레이션</span>
     </span>
     <span class="cta-btn">오늘의 픽 보기</span>
   </a>
