@@ -44,7 +44,11 @@ a { color: inherit; }
 .wrap { max-width: 1120px; margin: 0 auto; padding: 0 18px; }
 
 /* ── masthead ─────────────────────────────── */
-.masthead { background: var(--paper); border-bottom: 1px solid var(--line); }
+.masthead { background: var(--paper); border-bottom: 1px solid var(--line); position: relative; }
+.masthead::before {
+  content: ""; position: absolute; inset: 0 0 auto 0; height: 4px;
+  background: linear-gradient(90deg, var(--accent) 0%, #f0733f 38%, var(--gold) 100%);
+}
 .mast-inner { padding-top: 22px; padding-bottom: 22px; }
 .brandline {
   display: flex; align-items: center; gap: 8px;
@@ -175,11 +179,19 @@ h1 .tick { color: var(--accent); }
 .thumb.fit-contain img { object-fit: contain; background: #fff; padding: 10px; }
 .thumb .ph {
   width: 100%; height: 100%; display: grid; place-items: center;
-  background: linear-gradient(150deg, #fdf6e6, #f3ecdd 55%, #efe6d5);
+  position: relative;
+  background:
+    radial-gradient(120% 90% at 20% 12%, #fffaf0 0%, rgba(255, 250, 240, 0) 60%),
+    linear-gradient(145deg, #fbeed2 0%, #f4ead9 45%, #eee4d1 100%);
 }
-.thumb .ph .ico { font-size: 46px; line-height: 1; filter: saturate(.95); }
+.thumb .ph::after {
+  content: ""; position: absolute; inset: 0;
+  background-image: repeating-linear-gradient(135deg, rgba(255, 255, 255, .5) 0 2px, transparent 2px 9px);
+  opacity: .5;
+}
+.thumb .ph .ico { font-size: 58px; line-height: 1; position: relative; z-index: 1; filter: drop-shadow(0 4px 10px rgba(120, 90, 30, .18)); }
 .thumb .ph .lbl {
-  position: absolute; bottom: 10px; left: 12px;
+  position: absolute; bottom: 10px; left: 12px; z-index: 1;
   font-size: 11px; font-weight: 700; color: #8a7440; letter-spacing: .04em;
 }
 .badge {
@@ -280,10 +292,10 @@ h1 .tick { color: var(--accent); }
   width: 34px; height: 34px; font-size: 16px; cursor: pointer; color: var(--ink-soft);
   display: grid; place-items: center; flex: none;
 }
-.drawer-body { overflow-y: auto; padding: 14px 18px 26px; display: grid; gap: 10px; align-content: start; }
+.drawer-body { overflow-y: auto; overflow-x: hidden; padding: 14px 18px 26px; display: grid; gap: 10px; align-content: start; grid-template-columns: minmax(0, 1fr); }
 .mini {
   display: flex; gap: 12px; align-items: center; background: var(--paper);
-  border: 1px solid var(--line); border-radius: 13px; padding: 10px;
+  border: 1px solid var(--line); border-radius: 13px; padding: 10px; min-width: 0;
 }
 .mini .mt { width: 62px; height: 62px; border-radius: 9px; overflow: hidden; flex: none; background: #f1ede4; display: grid; place-items: center; }
 .mini .mt img { width: 100%; height: 100%; object-fit: cover; }
