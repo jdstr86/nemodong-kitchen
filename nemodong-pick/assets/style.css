@@ -247,6 +247,35 @@ h1 .tick { color: var(--accent); }
 }
 .empty b { display: block; color: var(--ink); font-size: 16px; margin-bottom: 6px; }
 
+/* ── 제휴(텐핑) 소문박스 ─────────────────── */
+.adbox {
+  margin: 26px auto 6px; max-width: 768px;
+  background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius);
+  box-shadow: var(--shadow); padding: 18px 18px 16px;
+}
+.adbox-head { display: grid; gap: 8px; margin-bottom: 14px; }
+.adbox-head h2 {
+  margin: 0; display: flex; align-items: center; gap: 7px; flex-wrap: wrap;
+  font-size: 16px; font-weight: 800; letter-spacing: -0.02em;
+}
+.adbox-tag {
+  font-size: 10.5px; font-weight: 700; letter-spacing: .04em; color: var(--muted);
+  border: 1px solid var(--line); border-radius: 5px; padding: 1px 5px; line-height: 1.5;
+}
+.adbox-note {
+  margin: 0; font-size: 11.5px; line-height: 1.5; color: #6b5420;
+  background: var(--gold-soft); border: 1px solid #efe0bc; border-radius: 8px; padding: 7px 10px;
+}
+.adbox-slot { min-height: 60px; }
+.adbox-slot tenping { display: block; width: 100%; max-width: 100%; }
+.adbox-slot iframe { display: block; max-width: 100%; border: 0; }
+
+@media (max-width: 600px) {
+  .adbox { padding: 14px 12px 12px; margin-top: 20px; border-radius: 14px; }
+  .adbox-head h2 { font-size: 15px; }
+  .adbox-note { font-size: 11px; }
+}
+
 /* ── footer ───────────────────────────────── */
 .foot { margin-top: 40px; background: #16171a; color: #d9d7d2; padding: 34px 0 90px; }
 .foot h2 { margin: 0 0 4px; font-size: 18px; font-weight: 800; color: #fff; letter-spacing: -0.02em; }

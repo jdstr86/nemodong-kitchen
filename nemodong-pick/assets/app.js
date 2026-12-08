@@ -5,6 +5,10 @@
   var LS_SAVED = 'nemoPick.saved.v1';
   var LS_LIKES = 'nemoPick.likes.v1';
 
+  /* 제휴(텐핑) 소문박스를 보여 줄 탭. data.json이 아니라 여기서 관리한다
+     (매일 data.json을 다시 쓰는 정기 작업에서 설정이 날아가지 않도록). */
+  var AD_TABS = { pick: 1, deal: 1 };
+
   var DATA = null;
   var state = { tab: null, filters: {}, q: '' };
   var saved = loadSet(LS_SAVED);
@@ -125,6 +129,8 @@
     $('sectDesc').textContent = t.desc || '';
     var hasCoupang = itemsOf(id).some(function (it) { return isCoupang(it.url); });
     $('notice').hidden = !hasCoupang;
+    $('adbox').hidden = !AD_TABS[id];
+    if (AD_TABS[id]) window.dispatchEvent(new window.Event('resize'));
   }
 
   /* ── 필터 ─────────────────────────────────── */
@@ -335,6 +341,7 @@
       $('sectTitle').textContent = DATA.tabs[0].label;
       $('sectDesc').textContent = DATA.tabs[0].desc || '';
       $('notice').hidden = !itemsOf(DATA.tabs[0].id).some(function (it) { return isCoupang(it.url); });
+      $('adbox').hidden = !AD_TABS[DATA.tabs[0].id];
       wire();
     })
     .catch(function (err) {
