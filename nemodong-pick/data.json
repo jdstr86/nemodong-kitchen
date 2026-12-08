@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T14:30:00+09:00",
+  "updatedAt": "2026-12-08T15:12:00+09:00",
   "site": {
     "brand": "네모와 동글이",
     "title": "네모와 동글이의 오늘의 픽",
@@ -32,15 +32,23 @@
       "id": "deal",
       "emoji": "🏷️",
       "label": "할인·특가·경품",
-      "desc": "무료 응모와 생활 혜택 · 마감 임박",
+      "desc": "무료 응모와 돈 되는 환급 정보 · 마감 임박",
       "groups": [
         {
           "name": "종류",
           "tags": [
             "#무료응모",
+            "#돈되는정보",
+            "#현금환급",
             "#무료혜택",
-            "#마감임박",
             "#특가"
+          ]
+        },
+        {
+          "name": "챙길 때",
+          "tags": [
+            "#마감임박",
+            "#연말정산"
           ]
         }
       ],
@@ -79,54 +87,6 @@
     }
   ],
   "items": [
-    {
-      "id": "pick-humidifier",
-      "tabs": [
-        "pick",
-        "deal"
-      ],
-      "title": "홈플래닛 초음파 가습기 4L (RD210 화이트)",
-      "reason": "리뷰 5만 개가 넘은 4L 초음파 가습기 · 난방 켜 둔 방에 하루 종일 촉촉하게",
-      "price": "23,690원",
-      "meta": "4L · 리뷰 51,931개",
-      "tags": [
-        "#겨울건조",
-        "#자취필수템",
-        "#난방비절약",
-        "#특가"
-      ],
-      "badge": "리뷰 5.2만",
-      "img": "assets/img/humidifier.jpg",
-      "alt": "홈플래닛 초음파 가습기 4L 상품컷",
-      "credit": "상품 이미지 쿠팡",
-      "url": "https://link.coupang.com/a/jgN3inyyQK",
-      "cta": "쿠팡에서 보기",
-      "kind": "product"
-    },
-    {
-      "id": "pick-electric-blanket",
-      "tabs": [
-        "pick",
-        "deal"
-      ],
-      "title": "한일의료기 탄소열선 고급 전기요 HL-D205(25) 북극곰 L",
-      "reason": "리뷰 8만 개 · 전기요 한 장으로 방 난방을 아끼는 겨울 저녁",
-      "price": "29,900원",
-      "meta": "L사이즈 · 리뷰 79,797개",
-      "tags": [
-        "#난방비절약",
-        "#부모님과",
-        "#자취필수템",
-        "#특가"
-      ],
-      "badge": "리뷰 8만",
-      "img": "assets/img/electric-blanket.jpg",
-      "alt": "한일의료기 탄소열선 전기요 상품컷",
-      "credit": "상품 이미지 쿠팡",
-      "url": "https://link.coupang.com/a/jgN8itCNVY",
-      "cta": "쿠팡에서 보기",
-      "kind": "product"
-    },
     {
       "id": "pick-mug-heart",
       "tabs": [
@@ -192,6 +152,94 @@
       "kind": "shop"
     },
     {
+      "id": "deal-christmas-ship",
+      "tabs": [
+        "deal"
+      ],
+      "title": "크리스마스 굿즈 배송 마감",
+      "reason": "12/9부터 순서대로 출고 · 25일 전에 받으려면 오늘이 실질 마감입니다",
+      "price": "3,750원부터",
+      "meta": "마플샵 · 12/9~12/16 출고",
+      "tags": [
+        "#마감임박",
+        "#특가"
+      ],
+      "badge": "오늘 마감",
+      "deadline": "2026-12-08",
+      "icon": "🎄",
+      "iconLabel": "배송 마감",
+      "credit": "",
+      "url": "https://marpple.shop/kr/nemodongle",
+      "cta": "마플샵에서 보기",
+      "kind": "shop"
+    },
+    {
+      "id": "give-tourism-contentslab",
+      "tabs": [
+        "deal"
+      ],
+      "title": "한국관광 콘텐츠랩 만족도 조사",
+      "reason": "25쪽 설문에 5~10분 · 네이버페이 1만원 30명과 아메리카노 1,270명",
+      "price": "네이버페이 1만원 30명 · 아메리카노 1,270명",
+      "meta": "발표 12/15 · 회원가입 없음",
+      "tags": [
+        "#무료응모",
+        "#마감임박"
+      ],
+      "badge": "D-1",
+      "deadline": "2026-12-09",
+      "icon": "🧳",
+      "iconLabel": "무료 설문",
+      "credit": "",
+      "url": "https://ms.esurvey.kr/?ACCESS_KEY=c27664990a1843868383",
+      "cta": "설문 열기",
+      "kind": "giveaway"
+    },
+    {
+      "id": "give-tongyeong-seafood",
+      "tabs": [
+        "deal"
+      ],
+      "title": "통영시 명품 수산물 설문조사",
+      "reason": "10문항 2~3분이면 끝 · 스타벅스 5,000원권 100명",
+      "price": "스타벅스 5,000원권 100명",
+      "meta": "발표 12/23 · 거주지 상관없음",
+      "tags": [
+        "#무료응모",
+        "#마감임박"
+      ],
+      "badge": "D-2",
+      "deadline": "2026-12-10",
+      "icon": "🐟",
+      "iconLabel": "무료 설문",
+      "credit": "",
+      "url": "https://form.naver.com/response/JNGZ0eABOxH",
+      "cta": "설문 열기",
+      "kind": "giveaway"
+    },
+    {
+      "id": "give-livestock-quality",
+      "tabs": [
+        "deal"
+      ],
+      "title": "축산물품질평가원 홍보 만족도 조사",
+      "reason": "12문항에 4분 · 투썸플레이스 5,000원권 40명",
+      "price": "투썸 5,000원권 40명",
+      "meta": "발표 12/11 · 이름 없이 번호만",
+      "tags": [
+        "#무료응모",
+        "#마감임박"
+      ],
+      "badge": "D-2",
+      "deadline": "2026-12-10",
+      "icon": "🥩",
+      "iconLabel": "무료 설문",
+      "credit": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScGpcvcNAPQ39ay2ciCGOhfX0al0kcPTYWb_tYW_TALra6yCA/viewform",
+      "cta": "설문 열기",
+      "kind": "giveaway"
+    },
+    {
       "id": "deal-ltikorea",
       "tabs": [
         "deal"
@@ -211,6 +259,90 @@
       "credit": "",
       "url": "https://www.ltikorea.or.kr/kr/board/notice/boardView.do?bbsIdx=16057",
       "cta": "공고 보기",
+      "kind": "giveaway"
+    },
+    {
+      "id": "give-bukgu-health-plan",
+      "tabs": [
+        "deal"
+      ],
+      "title": "북구보건소 2027 건강증진사업 설문",
+      "reason": "북구 주민이면 3분 · 메가커피 2,000원 1,000명 (번호 꼭 남기기)",
+      "price": "메가커피 2,000원 1,000명",
+      "meta": "북구 주민 · 당첨은 개별 문자",
+      "tags": [
+        "#무료응모"
+      ],
+      "badge": "D-5",
+      "deadline": "2026-12-13",
+      "icon": "🏥",
+      "iconLabel": "우리 동네 설문",
+      "credit": "",
+      "url": "https://form.naver.com/response/7CXqh50Qm73",
+      "cta": "설문 열기",
+      "kind": "giveaway"
+    },
+    {
+      "id": "give-fire-agency-sns",
+      "tabs": [
+        "deal"
+      ],
+      "title": "소방청 SNS 채널 만족도 조사",
+      "reason": "로그인 없이 이름과 번호만 · 메가커피 500명까지 590명",
+      "price": "메가커피 500명 · GS25 64명 · 올리브영 26명",
+      "meta": "발표·발송 12/21",
+      "tags": [
+        "#무료응모"
+      ],
+      "badge": "D-5",
+      "deadline": "2026-12-13",
+      "icon": "🚒",
+      "iconLabel": "무료 설문",
+      "credit": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfd1C9H_M4OdW8VG-vbbU8x9KqAgVFf-rjcPQkXvwAv7NmZwg/viewform",
+      "cta": "설문 열기",
+      "kind": "giveaway"
+    },
+    {
+      "id": "give-pmo-channel",
+      "tabs": [
+        "deal"
+      ],
+      "title": "국무총리실 2026 소통채널 만족도 조사",
+      "reason": "10쪽 10분으로 가장 길지만 · 네이버페이 1만원 550명",
+      "price": "네이버페이 1만원 550명",
+      "meta": "발표 12/15 · 12/14 00:00 마감",
+      "tags": [
+        "#무료응모"
+      ],
+      "badge": "D-5",
+      "deadline": "2026-12-13",
+      "icon": "📢",
+      "iconLabel": "무료 설문",
+      "credit": "",
+      "url": "https://form.naver.com/response/AOMyFsxvyFC",
+      "cta": "설문 열기",
+      "kind": "giveaway"
+    },
+    {
+      "id": "give-rice-quiz",
+      "tabs": [
+        "deal"
+      ],
+      "title": "2026 쌀력고사 듣기평가",
+      "reason": "30초 영상 보고 4문항 · 네이버페이 5,000원 1,000명",
+      "price": "네이버페이 5,000원 1,000명",
+      "meta": "발표 12/17 · 이름 없이 번호만",
+      "tags": [
+        "#무료응모"
+      ],
+      "badge": "D-6",
+      "deadline": "2026-12-14",
+      "icon": "🌾",
+      "iconLabel": "무료 설문",
+      "credit": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScVgzYVYTmpSyla-bxb2UA_U5S-Ai56IBkhIax4LRGH6ChbVA/viewform",
+      "cta": "설문 열기",
       "kind": "giveaway"
     },
     {
@@ -235,24 +367,152 @@
       "kind": "giveaway"
     },
     {
-      "id": "deal-flu-shot",
+      "id": "give-mois-goodprice",
       "tabs": [
         "deal"
       ],
-      "title": "65세 이상 인플루엔자 무료 예방접종",
-      "reason": "북구 205곳에서 4월 30일까지 무료 · 신분증만 챙기면 됩니다",
-      "price": "무료",
-      "meta": "북구 위탁기관 205곳 · 2027-04-30까지",
+      "title": "행안부 착한가격업소 만족도 조사",
+      "reason": "40문항 5~7분 · 편의점 5,000원 100명과 우수 의견 3명 1만원",
+      "price": "편의점 5,000원 100명 · 아이스크림 1만원 3명",
+      "meta": "발표 12월 중 · 착한가격업소 누리집",
       "tags": [
-        "#무료혜택",
-        "#부모님과"
+        "#무료응모"
       ],
-      "badge": "무료",
-      "icon": "💉",
-      "iconLabel": "생활 혜택",
+      "badge": "D-8",
+      "deadline": "2026-12-16",
+      "icon": "🧾",
+      "iconLabel": "무료 설문",
       "credit": "",
-      "url": "https://www.kdca.go.kr",
-      "cta": "질병관리청 안내",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSc99EdUa6fRDl_CaspD-U_s2aanCI6pKRCewkIMXSikVtxFAQ/viewform",
+      "cta": "설문 열기",
+      "kind": "giveaway"
+    },
+    {
+      "id": "give-acrc-homepage",
+      "tabs": [
+        "deal"
+      ],
+      "title": "국민권익위 대표 홈페이지 만족도 조사",
+      "reason": "12문항 3분 · 모바일 상품권 5,000원 50명",
+      "price": "모바일 상품권 5,000원 50명",
+      "meta": "오늘 시작 · 발표 홈페이지 공지",
+      "tags": [
+        "#무료응모"
+      ],
+      "badge": "D-9",
+      "deadline": "2026-12-17",
+      "icon": "⚖️",
+      "iconLabel": "무료 설문",
+      "credit": "",
+      "url": "https://www.acrc.go.kr/survey/surveyVote.es?qsnId=202600006",
+      "cta": "설문 열기",
+      "kind": "giveaway"
+    },
+    {
+      "id": "money-pension-tax",
+      "tabs": [
+        "deal"
+      ],
+      "title": "연금저축·IRP 연말 세액공제 12/31 마감",
+      "reason": "900만원 채우면 최대 148만 5,000원 돌려받습니다 · 올해 몫은 12월 31일까지 넣어야 합니다",
+      "price": "최대 148만 5,000원",
+      "meta": "연금저축 600만 + IRP 300만 · 총급여 5,500만 이하 16.5%",
+      "tags": [
+        "#돈되는정보",
+        "#연말정산",
+        "#현금환급"
+      ],
+      "badge": "D-23",
+      "deadline": "2026-12-31",
+      "icon": "💰",
+      "iconLabel": "세액공제",
+      "credit": "",
+      "url": "https://www.fss.or.kr/fss/lifeplan/lifeplanIndex/index.do?menuNo=201101",
+      "cta": "내 연금 조회",
+      "kind": "benefit"
+    },
+    {
+      "id": "money-card-point",
+      "tabs": [
+        "deal"
+      ],
+      "title": "카드 포인트 현금으로 받기",
+      "reason": "카드사마다 흩어진 포인트를 한 번에 조회 · 1포인트부터 본인 계좌로 받습니다",
+      "price": "1포인트 = 1원",
+      "meta": "여신금융협회 · 00:30~23:30 신청",
+      "tags": [
+        "#돈되는정보",
+        "#현금환급"
+      ],
+      "badge": "상시",
+      "icon": "💳",
+      "iconLabel": "포인트 현금화",
+      "credit": "",
+      "url": "https://www.cardpoint.or.kr",
+      "cta": "포인트 조회",
+      "kind": "benefit"
+    },
+    {
+      "id": "money-hidden-insurance",
+      "tabs": [
+        "deal"
+      ],
+      "title": "숨은 보험금 찾기 (내보험찾아줌)",
+      "reason": "잊고 있던 보험금과 가족이 남긴 계약까지 조회 · 찾으면 바로 청구할 수 있습니다",
+      "price": "무료",
+      "meta": "생명·손해보험협회",
+      "tags": [
+        "#돈되는정보",
+        "#현금환급"
+      ],
+      "badge": "상시",
+      "icon": "🛡️",
+      "iconLabel": "숨은 보험금",
+      "credit": "",
+      "url": "https://cont.insure.or.kr",
+      "cta": "내 보험 찾기",
+      "kind": "benefit"
+    },
+    {
+      "id": "money-dormant-account",
+      "tabs": [
+        "deal"
+      ],
+      "title": "잠자는 계좌·휴면예금 찾기",
+      "reason": "10년 넘게 안 쓴 계좌 잔액과 휴면예금을 한 번에 · 어카운트인포에서 환급 신청까지",
+      "price": "무료",
+      "meta": "금융결제원 어카운트인포 · 공동인증서",
+      "tags": [
+        "#돈되는정보",
+        "#현금환급"
+      ],
+      "badge": "상시",
+      "icon": "🏦",
+      "iconLabel": "잠자는 계좌",
+      "credit": "",
+      "url": "https://www.payinfo.or.kr",
+      "cta": "계좌 조회",
+      "kind": "benefit"
+    },
+    {
+      "id": "money-benefit24",
+      "tabs": [
+        "deal"
+      ],
+      "title": "내가 받을 정부지원금 찾기 (보조금24)",
+      "reason": "생년월일과 주소만 넣으면 받을 수 있는 지원금만 골라 줍니다 · 3천여 개 사업 중에서",
+      "price": "무료",
+      "meta": "정부24 혜택알리미 · 공동인증서 로그인",
+      "tags": [
+        "#돈되는정보",
+        "#무료혜택"
+      ],
+      "badge": "상시",
+      "icon": "🏛️",
+      "iconLabel": "정부지원금",
+      "credit": "",
+      "url": "https://plus.gov.kr/portal/benefitV2/",
+      "cta": "내 지원금 조회",
       "kind": "benefit"
     },
     {
@@ -275,6 +535,27 @@
       "credit": "",
       "url": "https://www.nhis.or.kr",
       "cta": "대상자 조회",
+      "kind": "benefit"
+    },
+    {
+      "id": "deal-flu-shot",
+      "tabs": [
+        "deal"
+      ],
+      "title": "65세 이상 인플루엔자 무료 예방접종",
+      "reason": "북구 205곳에서 4월 30일까지 무료 · 신분증만 챙기면 됩니다",
+      "price": "무료",
+      "meta": "북구 위탁기관 205곳 · 2027-04-30까지",
+      "tags": [
+        "#무료혜택",
+        "#부모님과"
+      ],
+      "badge": "무료",
+      "icon": "💉",
+      "iconLabel": "생활 혜택",
+      "credit": "",
+      "url": "https://www.kdca.go.kr",
+      "cta": "질병관리청 안내",
       "kind": "benefit"
     },
     {
@@ -320,26 +601,52 @@
       "kind": "benefit"
     },
     {
-      "id": "deal-christmas-ship",
+      "id": "pick-humidifier",
       "tabs": [
+        "pick",
         "deal"
       ],
-      "title": "크리스마스 굿즈 배송 마감",
-      "reason": "12/9부터 순서대로 출고 · 25일 전에 받으려면 오늘이 실질 마감입니다",
-      "price": "3,750원부터",
-      "meta": "마플샵 · 12/9~12/16 출고",
+      "title": "홈플래닛 초음파 가습기 4L (RD210 화이트)",
+      "reason": "리뷰 5만 개가 넘은 4L 초음파 가습기 · 난방 켜 둔 방에 하루 종일 촉촉하게",
+      "price": "23,690원",
+      "meta": "4L · 리뷰 51,931개",
       "tags": [
-        "#마감임박",
+        "#겨울건조",
+        "#자취필수템",
+        "#난방비절약",
         "#특가"
       ],
-      "badge": "오늘 마감",
-      "deadline": "2026-12-08",
-      "icon": "🎄",
-      "iconLabel": "배송 마감",
-      "credit": "",
-      "url": "https://marpple.shop/kr/nemodongle",
-      "cta": "마플샵에서 보기",
-      "kind": "shop"
+      "badge": "리뷰 5.2만",
+      "img": "assets/img/humidifier.jpg",
+      "alt": "홈플래닛 초음파 가습기 4L 상품컷",
+      "credit": "상품 이미지 쿠팡",
+      "url": "https://link.coupang.com/a/jgN3inyyQK",
+      "cta": "쿠팡에서 보기",
+      "kind": "product"
+    },
+    {
+      "id": "pick-electric-blanket",
+      "tabs": [
+        "pick",
+        "deal"
+      ],
+      "title": "한일의료기 탄소열선 고급 전기요 HL-D205(25) 북극곰 L",
+      "reason": "리뷰 8만 개 · 전기요 한 장으로 방 난방을 아끼는 겨울 저녁",
+      "price": "29,900원",
+      "meta": "L사이즈 · 리뷰 79,797개",
+      "tags": [
+        "#난방비절약",
+        "#부모님과",
+        "#자취필수템",
+        "#특가"
+      ],
+      "badge": "리뷰 8만",
+      "img": "assets/img/electric-blanket.jpg",
+      "alt": "한일의료기 탄소열선 전기요 상품컷",
+      "credit": "상품 이미지 쿠팡",
+      "url": "https://link.coupang.com/a/jgN8itCNVY",
+      "cta": "쿠팡에서 보기",
+      "kind": "product"
     },
     {
       "id": "food-oritang",
@@ -615,6 +922,7 @@
     ],
     "notes": [
       "가격과 영업 정보는 2026-12-08 확인 기준입니다. 판매처 사정에 따라 달라질 수 있습니다.",
+      "응모 마감일과 경품은 각 기관 공고 기준이며 기관 사정에 따라 바뀔 수 있습니다. 응모 전 공고에서 한 번 더 확인하세요.",
       "맛집 사진은 찐맛집 지도 게시글에 올린 사진과 같은 사진이며 사진출처를 카드에 표시했습니다.",
       "저장(하트)은 이 기기 브라우저에만 기록되고 서버로 보내지 않습니다."
     ]
