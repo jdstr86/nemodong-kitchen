@@ -276,6 +276,23 @@ h1 .tick { color: var(--accent); }
   .adbox-note { font-size: 11px; }
 }
 
+/* ── 자주 묻는 질문 ──────────────────────── */
+.faq {
+  margin: 18px auto 6px; max-width: 768px;
+  background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius);
+  box-shadow: var(--shadow); padding: 22px 20px 20px;
+}
+.faq h2 { margin: 0 0 4px; font-size: 17px; font-weight: 800; letter-spacing: -0.02em; }
+.faq-lead { margin: 0 0 16px; font-size: 12.5px; color: var(--muted); }
+.faq dl { margin: 0; display: grid; gap: 15px; }
+.faq dt { font-size: 14.5px; font-weight: 800; letter-spacing: -0.01em; }
+.faq dd { margin: 5px 0 0; font-size: 13.5px; line-height: 1.68; color: var(--ink-soft); }
+@media (max-width: 600px) {
+  .faq { padding: 18px 14px 16px; border-radius: 14px; }
+  .faq dt { font-size: 14px; }
+  .faq dd { font-size: 13px; }
+}
+
 /* ── footer ───────────────────────────────── */
 .foot { margin-top: 40px; background: #16171a; color: #d9d7d2; padding: 34px 0 90px; }
 .foot h2 { margin: 0 0 4px; font-size: 18px; font-weight: 800; color: #fff; letter-spacing: -0.02em; }
