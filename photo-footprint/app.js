@@ -71,14 +71,15 @@
 
   /* ---------- 사진 읽기 ---------- */
   function makeThumb(place, color) {
-    var label = String(place || '사진').replace(/^(광주|서울|부산|제주|여수|순천|대전|서귀포)\s+/, '');
+    var stem = String(place || '').replace(/^(광주|서울|부산|제주|여수|순천|대전|서귀포|대구|인천)\s+/, '');
+    var ch = stem.slice(0, 1) || '📍';
     var svg = '<svg xmlns="http://www.w3.org/2000/svg" width="140" height="140">' +
       '<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">' +
       '<stop offset="0" stop-color="' + color + '"/><stop offset="1" stop-color="#1d2b45"/></linearGradient></defs>' +
       '<rect width="140" height="140" fill="url(#g)"/>' +
-      '<circle cx="70" cy="58" r="16" fill="rgba(255,255,255,.35)"/>' +
-      '<text x="70" y="104" font-size="13" font-family="sans-serif" fill="rgba(255,255,255,.92)" text-anchor="middle">' +
-      label.slice(0, 8) + '</text></svg>';
+      '<circle cx="118" cy="24" r="36" fill="rgba(255,255,255,.14)"/>' +
+      '<text x="70" y="92" font-size="60" font-weight="700" font-family="sans-serif" ' +
+      'fill="rgba(255,255,255,.95)" text-anchor="middle">' + ch + '</text></svg>';
     return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
   }
 
