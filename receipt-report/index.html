@@ -63,7 +63,7 @@ body{
 .btn-lg{padding:17px;font-size:16.5px;border-radius:15px}
 .demo-tag{font-size:10.5px;font-weight:800;background:rgba(255,255,255,.25);border-radius:6px;padding:2px 6px}
 .fine{margin:9px 0 0;font-size:11.5px;color:var(--mute);line-height:1.5;text-align:center;word-break:keep-all}
-.filemeta{margin-top:12px;font-size:11.5px;color:var(--sub);line-height:1.65;background:#f7f8fa;border-radius:11px;padding:10px 12px}
+.filemeta{margin-top:14px;font-size:11.5px;color:var(--sub);line-height:1.65;background:#f7f8fa;border-radius:11px;padding:10px 12px}
 .filemeta b{color:var(--ink);font-weight:700}
 /* result */
 .res{margin:16px 20px 0;background:#fff;border-radius:20px;padding:20px 18px;box-shadow:0 1px 2px rgba(16,24,40,.04);position:relative}
@@ -72,6 +72,8 @@ body{
 .amount small{font-size:17px;font-weight:800;margin-left:2px}
 .oneline{margin:9px 0 0;font-size:14px;line-height:1.62;color:#333c47;word-break:keep-all}
 .oneline b{color:var(--ink);font-weight:800}
+.subline{margin:5px 0 0;font-size:12.5px;line-height:1.55;color:var(--sub);word-break:keep-all}
+.subline b{color:#3d4650;font-weight:800}
 .chips{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:15px}
 .chip{background:#f5f7f9;border-radius:11px;padding:9px 8px;text-align:center}
 .chip .k{font-size:10.5px;color:var(--mute);font-weight:600}
@@ -112,13 +114,13 @@ body{
 .months .m.hi i{background:var(--blue)}
 .mlabels{display:flex;gap:4px;margin-top:5px}
 .mlabels span{flex:1;text-align:center;font-size:9.5px;color:var(--mute)}
-.hmwrap{display:grid;grid-template-columns:16px 1fr;gap:5px;margin-top:2px}
+.hmwrap{display:grid;grid-template-columns:15px 1fr;gap:5px;margin-top:2px}
 .hmrow{display:grid;grid-template-rows:repeat(7,1fr);gap:2px}
-.hmrow span{font-size:8.5px;color:var(--mute);display:flex;align-items:center;height:12px}
+.hmrow span{font-size:9px;color:var(--mute);display:flex;align-items:center;height:12px;line-height:1}
 .hm{display:grid;gap:2px}
 .hm .c{height:12px;border-radius:2.5px;background:#eef1f4}
-.hh{display:grid;gap:2px;margin-left:21px;margin-top:4px}
-.hh span{font-size:8.5px;color:var(--mute);text-align:left}
+.hh{display:grid;gap:2px;margin-left:20px;margin-top:4px}
+.hh span{font-size:8px;color:var(--mute);text-align:left;white-space:nowrap;letter-spacing:-0.03em}
 .legend{display:flex;align-items:center;gap:5px;justify-content:flex-end;margin-top:8px;font-size:10px;color:var(--mute)}
 .legend i{width:10px;height:10px;border-radius:2px;display:block}
 /* savings */
@@ -185,12 +187,14 @@ body{
     <span class="kicker">무료 리포트</span>
     <div class="amount" id="freeAmount"></div>
     <p class="oneline" id="freeLine"></p>
+    <p class="subline" id="freeSub"></p>
     <div class="chips">
       <div class="chip"><div class="k">배달</div><div class="v" id="chipDelivery"></div></div>
       <div class="chip"><div class="k">쇼핑</div><div class="v" id="chipShopping"></div></div>
       <div class="chip"><div class="k">야식 비중</div><div class="v" id="chipNight"></div></div>
     </div>
     <div class="filemeta" id="fileMeta"></div>
+    <p class="fine" id="basisNote" style="text-align:left;margin-top:9px"></p>
   </section>
 
   <!-- 잠금 -->
@@ -258,8 +262,9 @@ body{
       <div class="preview" id="preview"><img id="previewImg" alt="공유용 결과 카드 미리보기"></div>
     </section>
 
-    <div class="reset"><button type="button" id="resetBtn">다른 파일로 다시 분석하기</button></div>
   </div>
+
+  <div class="reset hidden" id="resetRow"><button type="button" id="resetBtn">다른 파일로 다시 분석하기</button></div>
 
   <p class="foot">데모 프로토타입 · 네모동글 부엌<br>계산은 전부 이 기기 안에서 끝납니다 · <a href="https://jdstr86.github.io/nemodong-kitchen/">공식 사이트</a></p>
   <div class="toast" id="toast"></div>

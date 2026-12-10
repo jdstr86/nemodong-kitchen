@@ -7,6 +7,13 @@
   var CHICKEN = 23000;
   var COFFEE = 4500;
 
+  function qty(n) {
+    if (!isFinite(n)) return '-';
+    if (Math.abs(n - Math.round(n)) < 0.05) return fmt(Math.round(n));
+    if (Math.abs(n) < 100) return n.toFixed(1).replace(/\.0$/, '');
+    return fmt(Math.floor(n));
+  }
+
   /* ---------- 분류 ---------- */
   var DELIVERY = ['배달의민족', '배민', '요기요', '쿠팡이츠', '땡겨요', '배달특급', '위메프오', '푸드플라이'];
   var SHOPPING = ['쿠팡', '네이버페이', '네이버쇼핑', '네이버', '무신사', '올리브영', '지마켓', 'g마켓', '11번가',
@@ -273,12 +280,11 @@
   function renderFree() {
     var s = state.stats;
     $('#freeAmount').innerHTML = fmt(s.target) + '<small>원</small>';
-    var chickens = (s.target / CHICKEN).toFixed(1);
-    var coffee = Math.floor(s.target / COFFEE);
     $('#freeLine').innerHTML =
-      '배달·쇼핑에 쓴 돈이에요. <b>치킨 ' + chickens + '마리</b>, <b>아메리카노 ' + fmt(coffee) + '잔</b> 값. ' +
-      '카드 결제 전체 ' + fmt(s.total) + '원 가운데 <b>' + s.shareOfTotal + '%</b>이고, ' +
-      '그중 <b>' + s.nightPct + '%</b>는 밤 10시~새벽 4시에 나갔어요.';
+      '배달·쇼핑에 쓴 돈이에요. <b>치킨 ' + qty(s.target / CHICKEN) + '마리</b>, <b>아메리카노 ' + qty(s.target / COFFEE) + '잔</b> 값.';
+    $('#freeSub').innerHTML =
+      '카드 결제 전체 ' + fmt(s.total) + '원 중 <b>' + s.shareOfTotal + '%</b> · 그중 <b>' + s.nightPct +
+      '%</b>는 밤 10시~새벽 4시에 나갔어요';
     $('#chipDelivery').textContent = fmt(s.delivery);
     $('#chipShopping').textContent = fmt(s.shopping);
     $('#chipNight').textContent = s.nightPct + '%';
@@ -289,14 +295,16 @@
       cols = [state.parsed.cols[idx.date], state.parsed.cols[idx.merchant], state.parsed.cols[idx.amount]];
     }
     $('#fileMeta').innerHTML =
-      '📄 <b>' + state.fileName + '</b> · ' + state.enc + '<br>' +
-      state.stats.count + '건 인식 · 열 자동 매칭: ' + cols.filter(Boolean).join(' / ') +
-      (state.parsed.mode === 'guess' ? ' (머리글 없이 추측)' : '') + '<br>' +
-      '야식 = 22:00~04:00 결제 · 치킨 1마리 23,000원, 아메리카노 4,500원 기준';
+      '📄 <b>' + state.fileName + '</b> · ' + state.enc + ' · ' + state.stats.count + '건<br>' +
+      '열 자동 매칭: ' + cols.filter(Boolean).join(' / ') +
+      (state.parsed.mode === 'guess' ? ' (머리글 없이 추측)' : '');
+    $('#basisNote').textContent =
+      '야식 = 22:00~04:00 결제 기준 · 치킨 1마리 23,000원, 아메리카노 4,500원, 제주 왕복 130,000원으로 환산';
 
     $('#uploadCard').classList.add('hidden');
     $('#freeCard').classList.remove('hidden');
     $('#lockedCard').classList.remove('hidden');
+    $('#resetRow').classList.remove('hidden');
     if (state.unlocked) renderReport();
   }
 
@@ -353,7 +361,7 @@
     }).join('');
     if (s.peak.key) {
       var pk = s.peak.key.split(':');
-      $('#heatNote').innerHTML = '제일 뜨거운 칸은 <b>' + dayNames[+pk[0]] + '요일 ' + pk[1] + '시</b> — 한 달 새 ' + fmt(s.peak.v) + '원까지 나갔어요.';
+      $('#heatNote').innerHTML = '제일 뜨거운 칸은 <b>' + dayNames[+pk[0]] + '요일 ' + pk[1] + '시대</b> — 1년 동안 이 칸에만 ' + fmt(s.peak.v) + '원이 나갔어요.';
     } else {
       $('#heatNote').textContent = '시간 정보가 있는 결제가 없어요.';
     }
@@ -369,10 +377,8 @@
     ];
     $('#svTotal').textContent = fmt(s.target) + '원';
     $('#savings').innerHTML = items.map(function (it) {
-      var n = s.target / it.price;
-      var txt = n >= 10 ? fmt(Math.floor(n)) : n.toFixed(1);
       return '<div class="row"><span class="em">' + it.em + '</span><span class="nm">' + it.name + '</span>' +
-        '<span class="num">' + txt + '<small>' + it.unit + '</small></span></div>';
+        '<span class="num">' + qty(s.target / it.price) + '<small>' + it.unit + '</small></span></div>';
     }).join('');
   }
 
@@ -428,8 +434,8 @@
     x.beginPath(); x.moveTo(72, 460); x.lineTo(W - 72, 460); x.stroke();
 
     var lines = [
-      ['치킨', (s.target / CHICKEN).toFixed(1) + '마리'],
-      ['아메리카노', fmt(Math.floor(s.target / COFFEE)) + '잔'],
+      ['치킨', qty(s.target / CHICKEN) + '마리'],
+      ['아메리카노', qty(s.target / COFFEE) + '잔'],
       ['밤 10시 이후', s.nightPct + '%'],
       ['가장 많이 간 곳', s.top[0] ? s.top[0].name : '-']
     ];
@@ -461,10 +467,10 @@
     x.fillStyle = 'rgba(255,255,255,.16)';
     roundRect(x, 72, 1050, W - 144, 150, 28); x.fill();
     x.fillStyle = 'rgba(255,255,255,.9)';
-    x.font = '600 32px Pretendard, "Malgun Gothic", sans-serif';
-    x.fillText('파일은 서버로 보내지 않고, 이 폰 안에서만 계산했어요.', 104, 1110);
-    x.font = '800 34px Pretendard, "Malgun Gothic", sans-serif';
-    x.fillText('nemodong-kitchen · 흑역사 영수증', 104, 1160);
+    x.font = '600 28px Pretendard, "Malgun Gothic", sans-serif';
+    x.fillText('파일은 서버로 보내지 않고, 이 폰 안에서만 계산했어요.', 104, 1108);
+    x.font = '800 30px Pretendard, "Malgun Gothic", sans-serif';
+    x.fillText('nemodong-kitchen · 흑역사 영수증', 104, 1156);
 
     x.fillStyle = 'rgba(255,255,255,.55)';
     x.font = '600 26px Pretendard, "Malgun Gothic", sans-serif';
@@ -586,6 +592,7 @@
     $('#lockedCard').classList.add('hidden');
     $('#report').classList.add('hidden');
     $('#uploadCard').classList.remove('hidden');
+    $('#resetRow').classList.add('hidden');
     $('#preview').style.display = 'none';
     unlockBtn.disabled = false;
     unlockBtn.innerHTML = '보상형 광고 보고 잠금 해제 <span class="demo-tag">데모</span>';

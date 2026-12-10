@@ -198,10 +198,11 @@
     $('#fileMeta').innerHTML =
       '🖼️ ' + state.label + ' · 위치 확인 <b>' + state.photos.length + '장</b> · 위치 없음 ' + state.noGps + '장' +
       (state.fail ? ' · 읽지 못함 ' + state.fail + '장' : '') + '<br>' +
-      '느낌표가 뜬 사진은 위치정보가 꺼진 상태로 찍혔거나, SNS로 받은 사본이라 EXIF가 지워진 경우예요.';
+      '위치가 빠진 사진은 카메라의 ‘정확한 위치’가 꺼져 있었거나, SNS로 받은 사본이라 EXIF가 지워진 경우예요.';
     $('#uploadCard').classList.add('hidden');
     $('#freeCard').classList.remove('hidden');
     $('#lockedCard').classList.remove('hidden');
+    $('#resetRow').classList.remove('hidden');
     if (state.unlocked) renderReport();
   }
 
@@ -218,6 +219,7 @@
       attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>'
     }).addTo(map);
     state.map = map;
+    window.__map = map;
     state.layer = L.layerGroup().addTo(map);
 
     var lats = state.photos.map(function (p) { return p.lat; });
@@ -225,7 +227,7 @@
     var bounds = [[Math.min.apply(null, lats), Math.min.apply(null, lngs)], [Math.max.apply(null, lats), Math.max.apply(null, lngs)]];
     var span = Math.max(bounds[1][0] - bounds[0][0], bounds[1][1] - bounds[0][1]);
     if (span < 0.05) map.setView([bounds[0][0], bounds[0][1]], 15);
-    else map.fitBounds(bounds, { padding: [26, 26] });
+    else map.fitBounds(bounds, { padding: [30, 30], maxZoom: 13 });
 
     var t = null;
     map.on('moveend zoomend', function () {
@@ -390,11 +392,11 @@
     x.fillStyle = 'rgba(255,255,255,.82)';
     x.fillText(fmt(s.far.d) + 'km · ' + s.placeCount + '곳 · 새벽 ' + s.dawn + '컷', 72, 286);
 
-    // 산점도 패널
-    var px = 60, py = 340, pw = W - 120, ph = 620;
+    // 발자취 패널
+    var px = 56, py = 330, pw = W - 112, ph = 600;
     x.fillStyle = 'rgba(255,255,255,.055)';
     roundRect(x, px, py, pw, ph, 26); x.fill();
-    x.strokeStyle = 'rgba(255,255,255,.10)'; x.lineWidth = 1;
+    x.strokeStyle = 'rgba(255,255,255,.08)'; x.lineWidth = 1;
     for (var i = 1; i < 5; i++) {
       x.beginPath(); x.moveTo(px, py + ph * i / 5); x.lineTo(px + pw, py + ph * i / 5); x.stroke();
       x.beginPath(); x.moveTo(px + pw * i / 5, py); x.lineTo(px + pw * i / 5, py + ph); x.stroke();
@@ -405,22 +407,49 @@
     var minLat = Math.min.apply(null, lats), maxLat = Math.max.apply(null, lats);
     var minLng = Math.min.apply(null, lngs), maxLng = Math.max.apply(null, lngs);
     var spanLat = Math.max(maxLat - minLat, 0.02), spanLng = Math.max(maxLng - minLng, 0.02);
-    var pad = 40;
+    var pad = 54;
     var scale = Math.min((pw - pad * 2) / spanLng, (ph - pad * 2) / spanLat);
     var cx = px + pw / 2, cy = py + ph / 2;
     var midLat = (minLat + maxLat) / 2, midLng = (minLng + maxLng) / 2;
+    var toXY = function (p) {
+      return [cx + (p.lng - midLng) * scale, cy - (p.lat - midLat) * scale];
+    };
+
+    // 시간 순서대로 이어진 발자취 선
+    x.beginPath();
+    state.photos.forEach(function (p, i) {
+      var pt = toXY(p);
+      if (i === 0) x.moveTo(pt[0], pt[1]); else x.lineTo(pt[0], pt[1]);
+    });
+    x.strokeStyle = 'rgba(140,180,255,.30)'; x.lineWidth = 2.2; x.lineJoin = 'round'; x.stroke();
+
     state.photos.forEach(function (p) {
-      var dx = (p.lng - midLng) * scale;
-      var dy = -(p.lat - midLat) * scale;
+      var pt = toXY(p);
       x.beginPath();
-      x.arc(cx + dx, cy + dy, 6.5, 0, Math.PI * 2);
+      x.arc(pt[0], pt[1], 6.4, 0, Math.PI * 2);
       x.fillStyle = hourColor(p.hour);
-      x.globalAlpha = 0.9; x.fill(); x.globalAlpha = 1;
+      x.globalAlpha = 0.92; x.fill(); x.globalAlpha = 1;
+    });
+
+    // 가장 많이 찍은 두 곳 이름표
+    var byCity = {};
+    state.photos.forEach(function (p) {
+      var b = byCity[p.city] = byCity[p.city] || { n: 0, lat: 0, lng: 0 };
+      b.n++; b.lat += p.lat; b.lng += p.lng;
+    });
+    Object.keys(byCity).sort(function (a, b) { return byCity[b].n - byCity[a].n; }).slice(0, 2).forEach(function (name) {
+      var b = byCity[name];
+      var pt = toXY({ lat: b.lat / b.n, lng: b.lng / b.n });
+      x.font = '800 26px Pretendard, "Malgun Gothic", sans-serif';
+      x.fillStyle = 'rgba(255,255,255,.88)';
+      x.textAlign = 'center';
+      x.fillText(name + ' ' + b.n, pt[0], pt[1] - 18);
+      x.textAlign = 'left';
     });
 
     x.fillStyle = 'rgba(255,255,255,.5)';
-    x.font = '600 24px Pretendard, "Malgun Gothic", sans-serif';
-    x.fillText('● 낮 06–17   ● 저녁 18–21   ● 밤·새벽 22–05', 84, py + ph - 22);
+    x.font = '600 23px Pretendard, "Malgun Gothic", sans-serif';
+    x.fillText('● 낮 06–17   ● 저녁 18–21   ● 밤·새벽 22–05', 84, py + ph - 20);
 
     // 통계
     var rows = [
@@ -429,22 +458,22 @@
       ['가장 많이 찍은 곳', s.topCity + ' (' + s.topCityN + '장)'],
       ['다녀온 곳', s.placeCount + '곳']
     ];
-    var y = 1046;
+    var y = 1004;
     rows.forEach(function (r) {
-      x.fillStyle = 'rgba(255,255,255,.62)';
-      x.font = '600 30px Pretendard, "Malgun Gothic", sans-serif';
+      x.fillStyle = 'rgba(255,255,255,.6)';
+      x.font = '600 29px Pretendard, "Malgun Gothic", sans-serif';
       x.fillText(r[0], 72, y);
       x.fillStyle = '#ffffff';
-      x.font = '800 32px Pretendard, "Malgun Gothic", sans-serif';
+      x.font = '800 31px Pretendard, "Malgun Gothic", sans-serif';
       x.textAlign = 'right'; x.fillText(r[1], W - 72, y); x.textAlign = 'left';
-      y += 56;
+      y += 54;
     });
 
     x.fillStyle = 'rgba(255,255,255,.5)';
-    x.font = '600 24px Pretendard, "Malgun Gothic", sans-serif';
-    x.fillText('사진은 업로드하지 않고, 이 폰 안에서 EXIF만 읽었어요.', 72, 1298);
-    x.font = '800 24px Pretendard, "Malgun Gothic", sans-serif';
-    x.fillText('nemodong-kitchen · 발자취 지도', 72, 1332);
+    x.font = '600 23px Pretendard, "Malgun Gothic", sans-serif';
+    x.fillText('사진은 업로드하지 않고, 이 폰 안에서 EXIF만 읽었어요.', 72, 1264);
+    x.font = '800 23px Pretendard, "Malgun Gothic", sans-serif';
+    x.fillText('nemodong-kitchen · 발자취 지도', 72, 1302);
     return cv;
   }
 
@@ -533,6 +562,7 @@
     $('#lockedCard').classList.add('hidden');
     $('#report').classList.add('hidden');
     $('#uploadCard').classList.remove('hidden');
+    $('#resetRow').classList.add('hidden');
     $('#preview').style.display = 'none';
     $('#prog').classList.add('hidden');
     unlockBtn.disabled = false;
