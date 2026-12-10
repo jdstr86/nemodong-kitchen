@@ -71,10 +71,36 @@
 
   /* ---------- 사진 읽기 ---------- */
   function pickDate(ex, file) {
-    var t = ex && (ex.DateTimeOriginal || ex.CreateDate || ex.ModifyDate || ex.FileModifyDate);
+    var t = ex && (ex.DateTimeOriginal || ex.CreateDate || ex.ModifyDate || ex.DateTimeDigitized);
     if (t instanceof Date && !isNaN(t.getTime())) return t;
     if (typeof t === 'string') { var d = new Date(t); if (!isNaN(d.getTime())) return d; }
     return new Date(file.lastModified || Date.now());
+  }
+
+  // exifr 결과는 옵션에 따라 평평한 객체이거나 {ifd0, exif, gps}로 나뉘어 온다.
+  function flatten(ex) {
+    if (!ex || typeof ex !== 'object') return {};
+    if (ex.ifd0 || ex.exif || ex.gps) {
+      return Object.assign({}, ex.ifd0 || {}, ex.exif || {}, ex.gps || {});
+    }
+    return ex;
+  }
+  function dmsToDeg(v) {
+    if (typeof v === 'number') return v;
+    if (Array.isArray(v) && v.length === 3) return (+v[0]) + (+v[1]) / 60 + (+v[2]) / 3600;
+    return NaN;
+  }
+  function readGps(flat) {
+    var lat = flat.latitude, lng = flat.longitude;
+    if (!isFinite(lat)) {
+      lat = dmsToDeg(flat.GPSLatitude);
+      if (String(flat.GPSLatitudeRef || 'N').toUpperCase() === 'S') lat = -lat;
+    }
+    if (!isFinite(lng)) {
+      lng = dmsToDeg(flat.GPSLongitude);
+      if (String(flat.GPSLongitudeRef || 'E').toUpperCase() === 'W') lng = -lng;
+    }
+    return [lat, lng];
   }
 
   function makeThumb(place, color) {
@@ -112,10 +138,11 @@
 
     list.forEach(function (f, i) {
       chain = chain.then(function () {
-        var opts = { gps: true, exif: true, ifd0: true, xmp: false, icc: false, iptc: false, jfif: false, ihdr: false };
-        return exifr.parse(f, opts).then(function (ex) {
-          var lat = ex && (ex.latitude != null ? ex.latitude : ex.GPSLatitude);
-          var lng = ex && (ex.longitude != null ? ex.longitude : ex.GPSLongitude);
+        var opts = { gps: true, exif: true, ifd0: true, interop: true, mergeOutput: true, xmp: false, icc: false, iptc: false, jfif: false, ihdr: false };
+        return exifr.parse(f, opts).then(function (raw) {
+          var ex = flatten(raw);
+          var ll = readGps(ex);
+          var lat = ll[0], lng = ll[1];
           var dt = pickDate(ex, f);
           if (isFinite(lat) && isFinite(lng) && Math.abs(lat) <= 90 && Math.abs(lng) <= 180) {
             var city = nearestCity(lat, lng);
@@ -128,7 +155,10 @@
           } else {
             noGps++;
           }
-        }).catch(function () { fail++; });
+        }).catch(function (err) {
+          fail++;
+          window.__errors.push('exif: ' + (f && f.name) + ' ' + String((err && err.message) || err));
+        });
       }).then(function () {
         if (i % 3 === 0 || i === list.length - 1) {
           showProg(i + 1, list.length);
