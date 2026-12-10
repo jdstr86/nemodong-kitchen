@@ -70,39 +70,6 @@
   }
 
   /* ---------- 사진 읽기 ---------- */
-  function pickDate(ex, file) {
-    var t = ex && (ex.DateTimeOriginal || ex.CreateDate || ex.ModifyDate || ex.DateTimeDigitized);
-    if (t instanceof Date && !isNaN(t.getTime())) return t;
-    if (typeof t === 'string') { var d = new Date(t); if (!isNaN(d.getTime())) return d; }
-    return new Date(file.lastModified || Date.now());
-  }
-
-  // exifr 결과는 옵션에 따라 평평한 객체이거나 {ifd0, exif, gps}로 나뉘어 온다.
-  function flatten(ex) {
-    if (!ex || typeof ex !== 'object') return {};
-    if (ex.ifd0 || ex.exif || ex.gps) {
-      return Object.assign({}, ex.ifd0 || {}, ex.exif || {}, ex.gps || {});
-    }
-    return ex;
-  }
-  function dmsToDeg(v) {
-    if (typeof v === 'number') return v;
-    if (Array.isArray(v) && v.length === 3) return (+v[0]) + (+v[1]) / 60 + (+v[2]) / 3600;
-    return NaN;
-  }
-  function readGps(flat) {
-    var lat = flat.latitude, lng = flat.longitude;
-    if (!isFinite(lat)) {
-      lat = dmsToDeg(flat.GPSLatitude);
-      if (String(flat.GPSLatitudeRef || 'N').toUpperCase() === 'S') lat = -lat;
-    }
-    if (!isFinite(lng)) {
-      lng = dmsToDeg(flat.GPSLongitude);
-      if (String(flat.GPSLongitudeRef || 'E').toUpperCase() === 'W') lng = -lng;
-    }
-    return [lat, lng];
-  }
-
   function makeThumb(place, color) {
     var label = String(place || '사진').replace(/^(광주|서울|부산|제주|여수|순천|대전|서귀포)\s+/, '');
     var svg = '<svg xmlns="http://www.w3.org/2000/svg" width="140" height="140">' +
@@ -139,14 +106,14 @@
 
     list.forEach(function (f, i) {
       chain = chain.then(function () {
-        var opts = { gps: true, exif: true, ifd0: true, interop: true, mergeOutput: true, xmp: false, icc: false, iptc: false, jfif: false, ihdr: false };
-        return exifr.parse(f, opts).then(function (raw) {
-          var ex = flatten(raw);
-          if (window.__dbg) window.__dbg.last = { raw: raw, flat: ex, name: f.name, type: f.type, size: f.size };
-          var ll = readGps(ex);
-          var lat = ll[0], lng = ll[1];
-          var dt = pickDate(ex, f);
-          if (isFinite(lat) && isFinite(lng) && Math.abs(lat) <= 90 && Math.abs(lng) <= 180) {
+        return PhotoExif.read(f).then(function (info) {
+          if (window.__dbg) window.__dbg.last = { info: info, name: f.name, type: f.type, size: f.size };
+          var lat = info && info.lat, lng = info && info.lng;
+          var hasGps = lat != null && lng != null && isFinite(lat) && isFinite(lng) &&
+            Math.abs(lat) <= 90 && Math.abs(lng) <= 180;
+          if (hasGps) {
+            var dt = (info.date instanceof Date && !isNaN(info.date.getTime()))
+              ? info.date : new Date(f.lastModified || Date.now());
             var city = nearestCity(lat, lng);
             photos.push({
               lat: +lat, lng: +lng, dt: dt, hour: dt.getHours(),
