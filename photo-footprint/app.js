@@ -131,6 +131,7 @@
     if (list.length > 600) { list = list.slice(0, 600); toast('한 번에 600장까지 읽어요. 앞의 600장만 볼게요.'); }
 
     state.total = list.length;
+    if (/[?&]debug=1/.test(location.search)) window.__dbg = { files: list, last: null };
     showProg(0, list.length);
 
     var photos = [], noGps = 0, fail = 0;
@@ -141,6 +142,7 @@
         var opts = { gps: true, exif: true, ifd0: true, interop: true, mergeOutput: true, xmp: false, icc: false, iptc: false, jfif: false, ihdr: false };
         return exifr.parse(f, opts).then(function (raw) {
           var ex = flatten(raw);
+          if (window.__dbg) window.__dbg.last = { raw: raw, flat: ex, name: f.name, type: f.type, size: f.size };
           var ll = readGps(ex);
           var lat = ll[0], lng = ll[1];
           var dt = pickDate(ex, f);
