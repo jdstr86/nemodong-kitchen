@@ -413,7 +413,7 @@
     var minLat = Math.min.apply(null, lats), maxLat = Math.max.apply(null, lats);
     var minLng = Math.min.apply(null, lngs), maxLng = Math.max.apply(null, lngs);
     var spanLat = Math.max(maxLat - minLat, 0.02), spanLng = Math.max(maxLng - minLng, 0.02);
-    var pad = 54;
+    var pad = 36;
     var scale = Math.min((pw - pad * 2) / spanLng, (ph - pad * 2) / spanLat);
     var cx = px + pw / 2, cy = py + ph / 2;
     var midLat = (minLat + maxLat) / 2, midLng = (minLng + maxLng) / 2;
@@ -432,7 +432,7 @@
     state.photos.forEach(function (p) {
       var pt = toXY(p);
       x.beginPath();
-      x.arc(pt[0], pt[1], 6.4, 0, Math.PI * 2);
+      x.arc(pt[0], pt[1], 7, 0, Math.PI * 2);
       x.fillStyle = hourColor(p.hour);
       x.globalAlpha = 0.92; x.fill(); x.globalAlpha = 1;
     });
