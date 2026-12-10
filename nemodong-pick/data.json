@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T15:22:00+09:00",
+  "updatedAt": "2026-12-10T15:30:00+09:00",
   "site": {
     "brand": "네모와 동글이",
     "title": "네모와 동글이의 오늘의 픽",
@@ -159,50 +159,6 @@
       "kind": "shop"
     },
     {
-      "id": "deal-christmas-ship",
-      "tabs": [
-        "deal"
-      ],
-      "title": "크리스마스 굿즈 배송 마감",
-      "reason": "12/9부터 순서대로 출고 · 25일 전에 받으려면 오늘이 실질 마감입니다",
-      "price": "3,750원부터",
-      "meta": "마플샵 · 12/9~12/16 출고",
-      "tags": [
-        "#마감임박",
-        "#특가"
-      ],
-      "badge": "오늘 마감",
-      "deadline": "2026-12-08",
-      "icon": "🎄",
-      "iconLabel": "배송 마감",
-      "credit": "",
-      "url": "https://marpple.shop/kr/nemodongle",
-      "cta": "마플샵에서 보기",
-      "kind": "shop"
-    },
-    {
-      "id": "give-tourism-contentslab",
-      "tabs": [
-        "deal"
-      ],
-      "title": "한국관광 콘텐츠랩 만족도 조사",
-      "reason": "25쪽 설문에 5~10분 · 네이버페이 1만원 30명과 아메리카노 1,270명",
-      "price": "네이버페이 1만원 30명 · 아메리카노 1,270명",
-      "meta": "발표 12/15 · 회원가입 없음",
-      "tags": [
-        "#무료응모",
-        "#마감임박"
-      ],
-      "badge": "D-1",
-      "deadline": "2026-12-09",
-      "icon": "🧳",
-      "iconLabel": "무료 설문",
-      "credit": "",
-      "url": "https://ms.esurvey.kr/?ACCESS_KEY=c27664990a1843868383",
-      "cta": "설문 열기",
-      "kind": "giveaway"
-    },
-    {
       "id": "give-tongyeong-seafood",
       "tabs": [
         "deal"
@@ -269,6 +225,28 @@
       "kind": "giveaway"
     },
     {
+      "id": "give-mofin-mvp",
+      "tabs": [
+        "deal"
+      ],
+      "title": "2026 정책 MVP 투표 (재정경제부)",
+      "reason": "정책과제 5개와 지원과제 2개 중 끌리는 것에 투표 · 모바일 기프티콘 2만원 100명",
+      "price": "모바일 기프티콘 2만원 100명",
+      "meta": "12/11 23:59까지 · 로그인 없이 3분",
+      "tags": [
+        "#무료응모",
+        "#마감임박"
+      ],
+      "badge": "무료응모",
+      "deadline": "2026-12-11",
+      "icon": "🗳️",
+      "iconLabel": "무료 투표",
+      "credit": "",
+      "url": "https://finance.opentest.kr",
+      "cta": "투표하기",
+      "kind": "giveaway"
+    },
+    {
       "id": "give-fire-agency-sns",
       "tabs": [
         "deal"
@@ -311,6 +289,28 @@
       "kind": "giveaway"
     },
     {
+      "id": "give-mcst-digital",
+      "tabs": [
+        "deal"
+      ],
+      "title": "문체부 정부 디지털 소통 평가",
+      "reason": "정부 SNS와 채널을 얼마나 쓰는지 40문항 · 온누리상품권 3만원 50명에 커피 450명",
+      "price": "온누리상품권 3만원 50명 · 커피 450명",
+      "meta": "발표 12/17 · 지급 12/23 · 5분",
+      "tags": [
+        "#무료응모",
+        "#마감임박"
+      ],
+      "badge": "무료응모",
+      "deadline": "2026-12-13",
+      "icon": "📱",
+      "iconLabel": "무료 설문",
+      "credit": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScEJOLY5vQVwepOBbjfd6VdEf2B02PsOG-DzJPSmZvmkKIR6Q/viewform",
+      "cta": "설문 열기",
+      "kind": "giveaway"
+    },
+    {
       "id": "give-rice-quiz",
       "tabs": [
         "deal"
@@ -329,6 +329,27 @@
       "credit": "",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLScVgzYVYTmpSyla-bxb2UA_U5S-Ai56IBkhIax4LRGH6ChbVA/viewform",
       "cta": "설문 열기",
+      "kind": "giveaway"
+    },
+    {
+      "id": "give-time-etf",
+      "tabs": [
+        "deal"
+      ],
+      "title": "TIME ETF 연금 고민 이벤트",
+      "reason": "요즘 연금 고민 하나 고르고 궁금한 점 남기면 끝 · 매수 없이 투썸 아메리카노 200명",
+      "price": "투썸 아메리카노 200명",
+      "meta": "발표 12/28 · 1분 · 로그인 없음",
+      "tags": [
+        "#무료응모"
+      ],
+      "badge": "무료응모",
+      "deadline": "2026-12-15",
+      "icon": "☕",
+      "iconLabel": "무료 설문",
+      "credit": "",
+      "url": "https://forms.gle/jsUQuu1idkzYGz3A8",
+      "cta": "참여하기",
       "kind": "giveaway"
     },
     {
@@ -392,6 +413,69 @@
       "credit": "",
       "url": "https://www.acrc.go.kr/survey/surveyVote.es?qsnId=202600006",
       "cta": "설문 열기",
+      "kind": "giveaway"
+    },
+    {
+      "id": "give-korad-survey",
+      "tabs": [
+        "deal"
+      ],
+      "title": "원자력환경공단 누리집 만족도 조사",
+      "reason": "10쪽 3~5분이면 끝 · 투썸플레이스 아메리카노 100명",
+      "price": "투썸 아메리카노 100명",
+      "meta": "12/19 00:00 마감 · 발표 개별 연락",
+      "tags": [
+        "#무료응모"
+      ],
+      "badge": "무료응모",
+      "deadline": "2026-12-18",
+      "icon": "⚛️",
+      "iconLabel": "무료 설문",
+      "credit": "",
+      "url": "https://form.naver.com/response/F4WAPuqiNFq",
+      "cta": "설문 열기",
+      "kind": "giveaway"
+    },
+    {
+      "id": "give-donghak-nokdukkot",
+      "tabs": [
+        "deal"
+      ],
+      "title": "소식지 「녹두꽃」 만족도 조사",
+      "reason": "66호 소식지 읽고 5쪽 답하기 · 맘스터치 싸이버거 세트 15명",
+      "price": "맘스터치 싸이버거 세트 15명",
+      "meta": "12/25 23:30까지 · 발표 개별 연락",
+      "tags": [
+        "#무료응모"
+      ],
+      "badge": "무료응모",
+      "deadline": "2026-12-25",
+      "icon": "🌱",
+      "iconLabel": "무료 설문",
+      "credit": "",
+      "url": "https://form.naver.com/response/E0yiMdrUazm",
+      "cta": "설문 열기",
+      "kind": "giveaway"
+    },
+    {
+      "id": "give-kwdi-quiz",
+      "tabs": [
+        "deal"
+      ],
+      "title": "성인지통계 12월 퀴즈",
+      "reason": "통계 카드뉴스 보고 2문항 고르면 끝 · 모바일 문화상품권 30명",
+      "price": "모바일 문화상품권 30명",
+      "meta": "발표 2027-01-04 · 정답 힌트 카드뉴스",
+      "tags": [
+        "#무료응모"
+      ],
+      "badge": "무료 퀴즈",
+      "deadline": "2026-12-31",
+      "icon": "📊",
+      "iconLabel": "무료 퀴즈",
+      "credit": "",
+      "url": "https://gsis.kwdi.re.kr/gsis/kr/event/EventView.html",
+      "cta": "퀴즈 풀기",
       "kind": "giveaway"
     },
     {
@@ -593,6 +677,30 @@
       "kind": "product"
     },
     {
+      "id": "pick-onmat",
+      "tabs": [
+        "pick",
+        "deal"
+      ],
+      "title": "일월 숲속애 온수매트 싱글 (온수607S)",
+      "reason": "리뷰 1만 1천 개가 넘는 온수매트 · 방 전체를 데우지 않고 잠자리만 따뜻하게",
+      "price": "116,000원",
+      "meta": "싱글 100×200cm · 리뷰 11,245개",
+      "tags": [
+        "#난방비절약",
+        "#부모님과",
+        "#자취필수템",
+        "#특가"
+      ],
+      "badge": "리뷰 1.1만",
+      "img": "assets/img/onmat.jpg",
+      "alt": "일월 숲속애 온수매트 상품컷",
+      "credit": "상품 이미지 쿠팡",
+      "url": "https://link.coupang.com/a/jmqUCGQpzg",
+      "cta": "쿠팡에서 보기",
+      "kind": "product"
+    },
+    {
       "id": "give-bukgu-health-plan",
       "tabs": [
         "food"
@@ -614,6 +722,31 @@
       "cta": "설문 열기",
       "kind": "giveaway",
       "region": "북구"
+    },
+    {
+      "id": "give-bukgu-senior-job",
+      "tabs": [
+        "food"
+      ],
+      "title": "북구 어르신 일자리 9588명 모집",
+      "reason": "공익활동은 월 30시간에 월 29만원 · 12월 14일 18시까지 동 행정복지센터나 수행기관 18곳에 신청",
+      "price": "월 29만원 (공익활동)",
+      "meta": "북구 103개 사업 · 65세 이상 기초연금 수급자",
+      "tags": [
+        "#광주혜택",
+        "#북구",
+        "#부모님과"
+      ],
+      "badge": "모집 중",
+      "deadline": "2026-12-14",
+      "img": "assets/img/bukgu-senior-job.jpg",
+      "alt": "광주 북구청 전경",
+      "credit": "사진 시민일보 2026-12-06 (북구 제공)",
+      "url": "https://cafe.daangn.com/120sekkaji-geon/posts/P5aR79OP",
+      "cta": "정리한 글 보기",
+      "kind": "benefit",
+      "region": "북구",
+      "iconLabel": "어르신 일자리"
     },
     {
       "id": "deal-cold-shelter",
@@ -944,7 +1077,7 @@
       }
     ],
     "notes": [
-      "가격과 영업 정보는 2026-12-08 확인 기준입니다. 판매처 사정에 따라 달라질 수 있습니다.",
+      "가격과 영업 정보는 2026-12-10 확인 기준입니다. 판매처 사정에 따라 달라질 수 있습니다.",
       "응모 마감일과 경품은 각 기관 공고 기준이며 기관 사정에 따라 바뀔 수 있습니다. 응모 전 공고에서 한 번 더 확인하세요.",
       "맛집 사진은 찐맛집 지도 게시글에 올린 사진과 같은 사진이며 사진출처를 카드에 표시했습니다.",
       "저장(하트)은 이 기기 브라우저에만 기록되고 서버로 보내지 않습니다.",
