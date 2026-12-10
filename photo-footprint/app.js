@@ -98,7 +98,6 @@
     if (list.length > 600) { list = list.slice(0, 600); toast('한 번에 600장까지 읽어요. 앞의 600장만 볼게요.'); }
 
     state.total = list.length;
-    if (/[?&]debug=1/.test(location.search)) window.__dbg = { files: list, last: null };
     showProg(0, list.length);
 
     var photos = [], noGps = 0, fail = 0;
@@ -107,7 +106,6 @@
     list.forEach(function (f, i) {
       chain = chain.then(function () {
         return PhotoExif.read(f).then(function (info) {
-          if (window.__dbg) window.__dbg.last = { info: info, name: f.name, type: f.type, size: f.size };
           var lat = info && info.lat, lng = info && info.lng;
           var hasGps = lat != null && lng != null && isFinite(lat) && isFinite(lng) &&
             Math.abs(lat) <= 90 && Math.abs(lng) <= 180;
@@ -267,40 +265,48 @@
     var map = state.map;
     if (!map || !state.layer) return;
     state.layer.clearLayers();
-    var z = map.getZoom(), size = 62;
-    var buckets = {};
+    var z = map.getZoom();
+    var R = 46; // 화면에서 이만큼 가까우면 한 덩어리로 묶는다
+
+    var clusters = [];
     state.photos.forEach(function (p, i) {
       var pt = project(p.lat, p.lng, z);
-      var key = Math.floor(pt.x / size) + ':' + Math.floor(pt.y / size);
-      (buckets[key] = buckets[key] || []).push(i);
+      for (var k = 0; k < clusters.length; k++) {
+        var c = clusters[k];
+        var dx = pt.x - c.cx, dy = pt.y - c.cy;
+        if (dx * dx + dy * dy <= R * R) {
+          c.sx += pt.x; c.sy += pt.y;
+          c.items.push(i);
+          c.cx = c.sx / c.items.length;
+          c.cy = c.sy / c.items.length;
+          return;
+        }
+      }
+      clusters.push({ cx: pt.x, cy: pt.y, sx: pt.x, sy: pt.y, items: [i] });
     });
-    var keys = Object.keys(buckets);
-    keys.forEach(function (k) {
-      var idxs = buckets[k];
-      if (idxs.length === 1) {
-        var p = state.photos[idxs[0]];
+
+    clusters.forEach(function (c) {
+      if (c.items.length === 1) {
+        var p = state.photos[c.items[0]];
         L.circleMarker([p.lat, p.lng], {
           radius: z >= 13 ? 8 : 6.5, color: '#ffffff', weight: 2.2,
           fillColor: hourColor(p.hour), fillOpacity: 1
-        }).bindPopup(popupHtml(p, idxs[0]), { maxWidth: 230, minWidth: 190 }).addTo(state.layer);
-      } else {
-        var lat = 0, lng = 0;
-        idxs.forEach(function (i) { lat += state.photos[i].lat; lng += state.photos[i].lng; });
-        lat /= idxs.length; lng /= idxs.length;
-        L.marker([lat, lng], {
-          icon: L.divIcon({
-            className: 'cluster', iconSize: [40, 40], iconAnchor: [20, 20],
-            html: '<span>' + idxs.length + '</span>'
-          })
-        }).on('click', function () {
-          var m = state.map;
-          if (m.getZoom() >= 17) {
-            m.setView([lat, lng], 17);
-          } else {
-            m.setView([lat, lng], Math.min(m.getZoom() + 2, 18));
-          }
-        }).addTo(state.layer);
+        }).bindPopup(popupHtml(p, c.items[0]), { maxWidth: 230, minWidth: 190 }).addTo(state.layer);
+        return;
       }
+      var lat = 0, lng = 0;
+      c.items.forEach(function (i) { lat += state.photos[i].lat; lng += state.photos[i].lng; });
+      lat /= c.items.length; lng /= c.items.length;
+      L.marker([lat, lng], {
+        icon: L.divIcon({
+          className: 'cluster', iconSize: [40, 40], iconAnchor: [20, 20],
+          html: '<span>' + c.items.length + '</span>'
+        })
+      }).on('click', function () {
+        var m = state.map;
+        var next = m.getZoom() >= 17 ? 17 : Math.min(m.getZoom() + 2, 18);
+        m.setView([lat, lng], next);
+      }).addTo(state.layer);
     });
   }
 
