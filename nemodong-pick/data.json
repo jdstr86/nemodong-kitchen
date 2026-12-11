@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T15:30:00+09:00",
+  "updatedAt": "2026-12-11T15:45:00+09:00",
   "site": {
     "brand": "네모와 동글이",
     "title": "네모와 동글이의 오늘의 픽",
@@ -95,6 +95,26 @@
   ],
   "items": [
     {
+      "id": "pick-today-one",
+      "tabs": [
+        "pick"
+      ],
+      "title": "결정 직전 딱 1개 · 써모스 뉴 데일리 원터치 텀블러 500ml",
+      "reason": "방 데우는 셋(가습기·전기요·온수매트)은 이미 골랐으니 오늘 남은 건 출근길 컵 하나입니다 · 같은 500ml 중에 리뷰 3,899개에 90% 쿠폰이 붙은 이걸로 정리했습니다 · 단점은 500ml라 하루 두 번은 채워야 하고 뚜껑 부품이 하나 더 있다는 것",
+      "price": "25,920원 (쿠폰 적용)",
+      "meta": "로켓배송 내일 12/12(토) 도착 · 쿠폰 전 26,830원",
+      "tags": [
+        "#자취필수템"
+      ],
+      "badge": "오늘의 1픽",
+      "img": "assets/img/tumbler.jpg",
+      "alt": "써모스 뉴 데일리 원터치 텀블러 500ml 초코 상품컷",
+      "credit": "상품 이미지 쿠팡",
+      "url": "https://link.coupang.com/a/jn57HiV1TE",
+      "cta": "쿠팡에서 보기",
+      "kind": "product"
+    },
+    {
       "id": "pick-mug-heart",
       "tabs": [
         "pick"
@@ -159,47 +179,25 @@
       "kind": "shop"
     },
     {
-      "id": "give-tongyeong-seafood",
+      "id": "give-mofin-mvp",
       "tabs": [
         "deal"
       ],
-      "title": "통영시 명품 수산물 설문조사",
-      "reason": "10문항 2~3분이면 끝 · 스타벅스 5,000원권 100명",
-      "price": "스타벅스 5,000원권 100명",
-      "meta": "발표 12/23 · 거주지 상관없음",
+      "title": "2026 정책 MVP 투표 (재정경제부)",
+      "reason": "정책과제 5개와 지원과제 2개 중 끌리는 것에 투표 · 모바일 기프티콘 2만원 100명",
+      "price": "모바일 기프티콘 2만원 100명",
+      "meta": "12/11 23:59까지 · 로그인 없이 3분",
       "tags": [
         "#무료응모",
         "#마감임박"
       ],
-      "badge": "D-2",
-      "deadline": "2026-12-10",
-      "icon": "🐟",
-      "iconLabel": "무료 설문",
+      "badge": "무료응모",
+      "deadline": "2026-12-11",
+      "icon": "🗳️",
+      "iconLabel": "무료 투표",
       "credit": "",
-      "url": "https://form.naver.com/response/JNGZ0eABOxH",
-      "cta": "설문 열기",
-      "kind": "giveaway"
-    },
-    {
-      "id": "give-livestock-quality",
-      "tabs": [
-        "deal"
-      ],
-      "title": "축산물품질평가원 홍보 만족도 조사",
-      "reason": "12문항에 4분 · 투썸플레이스 5,000원권 40명",
-      "price": "투썸 5,000원권 40명",
-      "meta": "발표 12/11 · 이름 없이 번호만",
-      "tags": [
-        "#무료응모",
-        "#마감임박"
-      ],
-      "badge": "D-2",
-      "deadline": "2026-12-10",
-      "icon": "🥩",
-      "iconLabel": "무료 설문",
-      "credit": "",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLScGpcvcNAPQ39ay2ciCGOhfX0al0kcPTYWb_tYW_TALra6yCA/viewform",
-      "cta": "설문 열기",
+      "url": "https://finance.opentest.kr",
+      "cta": "투표하기",
       "kind": "giveaway"
     },
     {
@@ -222,28 +220,6 @@
       "credit": "",
       "url": "https://www.ltikorea.or.kr/kr/board/notice/boardView.do?bbsIdx=16057",
       "cta": "공고 보기",
-      "kind": "giveaway"
-    },
-    {
-      "id": "give-mofin-mvp",
-      "tabs": [
-        "deal"
-      ],
-      "title": "2026 정책 MVP 투표 (재정경제부)",
-      "reason": "정책과제 5개와 지원과제 2개 중 끌리는 것에 투표 · 모바일 기프티콘 2만원 100명",
-      "price": "모바일 기프티콘 2만원 100명",
-      "meta": "12/11 23:59까지 · 로그인 없이 3분",
-      "tags": [
-        "#무료응모",
-        "#마감임박"
-      ],
-      "badge": "무료응모",
-      "deadline": "2026-12-11",
-      "icon": "🗳️",
-      "iconLabel": "무료 투표",
-      "credit": "",
-      "url": "https://finance.opentest.kr",
-      "cta": "투표하기",
       "kind": "giveaway"
     },
     {
@@ -311,6 +287,94 @@
       "kind": "giveaway"
     },
     {
+      "id": "give-farmland-bank",
+      "tabs": [
+        "deal"
+      ],
+      "title": "농지은행 인지도·홍보 만족도 조사 (한국농어촌공사)",
+      "reason": "인지도부터 묻는 2쪽 24문항 · 이름 없이 연락처만 넣으면 끝 · 모바일 쿠폰 1만원 이내 300명",
+      "price": "모바일 쿠폰 1만원 이내 최대 300명",
+      "meta": "12/13 24:00까지 · 농지은행 무료",
+      "tags": [
+        "#무료응모",
+        "#마감임박"
+      ],
+      "badge": "무료응모",
+      "deadline": "2026-12-13",
+      "icon": "🌾",
+      "iconLabel": "무료 설문",
+      "credit": "",
+      "url": "https://form.naver.com/response/7vukTIu6qqA",
+      "cta": "설문 열기",
+      "kind": "giveaway"
+    },
+    {
+      "id": "give-reb-quiz",
+      "tabs": [
+        "deal"
+      ],
+      "title": "부동산테크 시세 퀴즈 (한국부동산원)",
+      "reason": "서울 영등포 아파트 3.3㎡ 시세 한 문제 · 정답은 부동산테크 연도별 표에 있어요 · GS25 1만원 350명",
+      "price": "GS25 모바일상품권 1만원 350명",
+      "meta": "12/13까지 · 정답·연락처만 입력",
+      "tags": [
+        "#무료응모",
+        "#마감임박"
+      ],
+      "badge": "무료 퀴즈",
+      "deadline": "2026-12-13",
+      "icon": "🏢",
+      "iconLabel": "무료 퀴즈",
+      "credit": "",
+      "url": "https://www.reb.or.kr/r-one/portal/etc/event01/insertBulletinPage.do",
+      "cta": "퀴즈 풀기",
+      "kind": "giveaway"
+    },
+    {
+      "id": "give-scienceall",
+      "tabs": [
+        "deal"
+      ],
+      "title": "사이언스올 하반기 이용 만족도 조사 (한국과학창의재단)",
+      "reason": "10분 안팎 · 네이버페이 2만원 10명과 5천원 200명을 한 번에 뽑아요",
+      "price": "네이버페이 2만원 10명 · 5천원 200명",
+      "meta": "12/13까지 · 발표 12/16",
+      "tags": [
+        "#무료응모",
+        "#마감임박"
+      ],
+      "badge": "무료응모",
+      "deadline": "2026-12-13",
+      "icon": "🔬",
+      "iconLabel": "무료 설문",
+      "credit": "",
+      "url": "https://forms.gle/5Ri7LCz8bWa1sXuPA",
+      "cta": "설문 열기",
+      "kind": "giveaway"
+    },
+    {
+      "id": "give-chungnam-portal",
+      "tabs": [
+        "deal"
+      ],
+      "title": "충남문화포털 이용자 만족도 조사 (충남문화관광재단)",
+      "reason": "3분이면 끝 · 충남에 살지 않아도 참여됩니다 · 투썸 아메리카노 460명",
+      "price": "투썸플레이스 아메리카노 460명",
+      "meta": "12/13까지 · 발표 12/15",
+      "tags": [
+        "#무료응모",
+        "#마감임박"
+      ],
+      "badge": "무료응모",
+      "deadline": "2026-12-13",
+      "icon": "🎭",
+      "iconLabel": "무료 설문",
+      "credit": "",
+      "url": "https://forms.gle/1GY2c93x1FhA7T7d6",
+      "cta": "설문 열기",
+      "kind": "giveaway"
+    },
+    {
       "id": "give-rice-quiz",
       "tabs": [
         "deal"
@@ -328,6 +392,48 @@
       "iconLabel": "무료 설문",
       "credit": "",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLScVgzYVYTmpSyla-bxb2UA_U5S-Ai56IBkhIax4LRGH6ChbVA/viewform",
+      "cta": "설문 열기",
+      "kind": "giveaway"
+    },
+    {
+      "id": "give-food-safety-quiz",
+      "tabs": [
+        "deal"
+      ],
+      "title": "식품이력퀴즈 「이력제품 찾아보자!」 (식품안전정보원)",
+      "reason": "이력번호 한 문제만 고르면 끝 · 아이스 아메리카노 100명",
+      "price": "아이스 아메리카노 100명",
+      "meta": "12/14 23:30까지 · 발표 12/18",
+      "tags": [
+        "#무료응모"
+      ],
+      "badge": "무료 퀴즈",
+      "deadline": "2026-12-14",
+      "icon": "🥤",
+      "iconLabel": "무료 퀴즈",
+      "credit": "",
+      "url": "https://form.naver.com/response/HrPu3fyxJx1",
+      "cta": "퀴즈 풀기",
+      "kind": "giveaway"
+    },
+    {
+      "id": "give-koddi-survey",
+      "tabs": [
+        "deal"
+      ],
+      "title": "인지도 설문조사 (한국장애인개발원)",
+      "reason": "13문항 · 처음 알게 된 분도 참여할 수 있어요 · 배달의민족 1만원 50명",
+      "price": "배달의민족 1만원 50명",
+      "meta": "12/14 23:59까지 · 당첨 개별 연락",
+      "tags": [
+        "#무료응모"
+      ],
+      "badge": "무료 설문",
+      "deadline": "2026-12-14",
+      "icon": "🤝",
+      "iconLabel": "무료 설문",
+      "credit": "",
+      "url": "https://form.naver.com/response/32V4aoW4jX8",
       "cta": "설문 열기",
       "kind": "giveaway"
     },
@@ -395,6 +501,27 @@
       "kind": "giveaway"
     },
     {
+      "id": "give-busan-port-quiz",
+      "tabs": [
+        "deal"
+      ],
+      "title": "부산항 10대 성과 대국민 투표 (부산항만공사)",
+      "reason": "15개 성과 중 3개만 고르면 끝 · 커피 기프티콘 100명",
+      "price": "커피 기프티콘 100명",
+      "meta": "12/16 23:59까지 · 추첨·발송 12/21",
+      "tags": [
+        "#무료응모"
+      ],
+      "badge": "무료 투표",
+      "deadline": "2026-12-16",
+      "icon": "🚢",
+      "iconLabel": "무료 투표",
+      "credit": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdCVtpL0UHIppmQTRVuVyz4v3RgSk8lBS0HICWlIVL49G47-Q/viewform",
+      "cta": "투표하기",
+      "kind": "giveaway"
+    },
+    {
       "id": "give-acrc-homepage",
       "tabs": [
         "deal"
@@ -434,6 +561,27 @@
       "credit": "",
       "url": "https://form.naver.com/response/F4WAPuqiNFq",
       "cta": "설문 열기",
+      "kind": "giveaway"
+    },
+    {
+      "id": "give-hana-etf-quiz",
+      "tabs": [
+        "deal"
+      ],
+      "title": "1Q 200커버드콜액티브 ETF 신규상장 퀴즈 (하나자산운용)",
+      "reason": "빈칸 두 개만 채우면 끝 · 이디야 딸기주스 100명",
+      "price": "이디야 딸기주스 100명",
+      "meta": "12/20까지 · 발표 2027-01-08",
+      "tags": [
+        "#무료응모"
+      ],
+      "badge": "무료 퀴즈",
+      "deadline": "2026-12-20",
+      "icon": "📈",
+      "iconLabel": "무료 퀴즈",
+      "credit": "",
+      "url": "https://form.naver.com/response/BHYVR6InSQX",
+      "cta": "퀴즈 풀기",
       "kind": "giveaway"
     },
     {
@@ -477,6 +625,29 @@
       "url": "https://gsis.kwdi.re.kr/gsis/kr/event/EventView.html",
       "cta": "퀴즈 풀기",
       "kind": "giveaway"
+    },
+    {
+      "id": "money-energy-voucher",
+      "tabs": [
+        "deal"
+      ],
+      "title": "에너지바우처 12/31 신청 마감",
+      "reason": "생계·의료·주거·교육급여 수급자와 1961년 이전 출생 등이 대상 · 1인 29만 5,200원부터 4인 이상 70만 1,300원까지 겨울 난방비로 씁니다",
+      "price": "1인 29만 5,200원 ~ 4인 70만 1,300원",
+      "meta": "12/31까지 · 동 행정복지센터·복지로 · 위임장이면 대리 신청",
+      "tags": [
+        "#돈되는정보",
+        "#현금환급",
+        "#마감임박"
+      ],
+      "badge": "D-20",
+      "deadline": "2026-12-31",
+      "icon": "🔥",
+      "iconLabel": "에너지바우처",
+      "credit": "",
+      "url": "https://www.energyv.or.kr",
+      "cta": "신청 방법 보기",
+      "kind": "benefit"
     },
     {
       "id": "money-pension-tax",
@@ -629,6 +800,47 @@
       "kind": "benefit"
     },
     {
+      "id": "app-receipt-report",
+      "tabs": [
+        "deal"
+      ],
+      "title": "흑역사 영수증 · 올해 결제 한 장으로 (토스 미니앱)",
+      "reason": "올해 쓴 돈을 영수증 한 장으로 뽑아줍니다 · 연말정산 전에 새는 돈부터 보려고 만든 무료 미니앱이에요",
+      "price": "무료",
+      "meta": "링크를 누르면 토스 앱에서 바로 열림 · PC는 토스 홈으로",
+      "tags": [
+        "#무료혜택",
+        "#연말정산"
+      ],
+      "badge": "무료",
+      "icon": "🧾",
+      "iconLabel": "토스 미니앱",
+      "credit": "",
+      "url": "https://minion.toss.im/Bx7ukKZ7",
+      "cta": "토스에서 열기",
+      "kind": "benefit"
+    },
+    {
+      "id": "app-photo-footprint",
+      "tabs": [
+        "deal"
+      ],
+      "title": "발자취 지도 · 올해 다닌 곳 지도로 (토스 미니앱)",
+      "reason": "사진에 찍힌 위치를 모아 올해 다닌 곳을 지도 한 장으로 그려줍니다 · 연말 결산으로 쓰기 좋아요",
+      "price": "무료",
+      "meta": "링크를 누르면 토스 앱에서 바로 열림 · 설치 없음",
+      "tags": [
+        "#무료혜택"
+      ],
+      "badge": "무료",
+      "icon": "🗺️",
+      "iconLabel": "토스 미니앱",
+      "credit": "",
+      "url": "https://minion.toss.im/TPIDE9It",
+      "cta": "토스에서 열기",
+      "kind": "benefit"
+    },
+    {
       "id": "pick-humidifier",
       "tabs": [
         "pick",
@@ -697,6 +909,27 @@
       "alt": "일월 숲속애 온수매트 상품컷",
       "credit": "상품 이미지 쿠팡",
       "url": "https://link.coupang.com/a/jmqUCGQpzg",
+      "cta": "쿠팡에서 보기",
+      "kind": "product"
+    },
+    {
+      "id": "pick-tumbler",
+      "tabs": [
+        "deal"
+      ],
+      "title": "써모스 뉴 데일리 원터치 텀블러 500ml (초코)",
+      "reason": "보온·보냉 되는 원터치 텀블러 · 90% 쿠폰을 먹이면 2만 5천원대입니다",
+      "price": "25,920원",
+      "meta": "500ml · 리뷰 3,899개 · 로켓배송 내일 도착",
+      "tags": [
+        "#자취필수템",
+        "#특가"
+      ],
+      "badge": "리뷰 3.9천",
+      "img": "assets/img/tumbler.jpg",
+      "alt": "써모스 뉴 데일리 원터치 텀블러 500ml 초코 상품컷",
+      "credit": "상품 이미지 쿠팡",
+      "url": "https://link.coupang.com/a/jn57HiV1TE",
       "cta": "쿠팡에서 보기",
       "kind": "product"
     },
@@ -794,6 +1027,31 @@
       "kind": "benefit",
       "region": "북구",
       "iconLabel": "겨울 산책"
+    },
+    {
+      "id": "food-sigoljip",
+      "tabs": [
+        "food"
+      ],
+      "region": "남구",
+      "title": "남구 진월동 시골집추어탕",
+      "reason": "1998년부터 같은 자리 · 추어탕 1만 2천원인데 반탕 6천원이라 혼자 와도 부담 없습니다 · 김치보쌈이 더 유명하다고 해요",
+      "price": "추어탕 12,000원 · 반탕 6,000원",
+      "meta": "남구 화산로 101 (진월동) · 11:00 오픈 · 화요일 휴무",
+      "place": "남구 진월동",
+      "tags": [
+        "#찐맛집",
+        "#남구",
+        "#국물",
+        "#혼밥하기좋은"
+      ],
+      "badge": "12/11 등록",
+      "img": "assets/img/sigoljip.jpg",
+      "alt": "시골집추어탕 추어탕 뚝배기",
+      "credit": "사진 네이버 블로그 챔리",
+      "url": "https://cafe.daangn.com/jjinmasjib-jido/posts/jbEXnp7d",
+      "cta": "후기 보기",
+      "kind": "food"
     },
     {
       "id": "food-oritang",
@@ -1077,7 +1335,7 @@
       }
     ],
     "notes": [
-      "가격과 영업 정보는 2026-12-10 확인 기준입니다. 판매처 사정에 따라 달라질 수 있습니다.",
+      "가격과 영업 정보는 2026-12-11 확인 기준입니다. 판매처 사정에 따라 달라질 수 있습니다.",
       "응모 마감일과 경품은 각 기관 공고 기준이며 기관 사정에 따라 바뀔 수 있습니다. 응모 전 공고에서 한 번 더 확인하세요.",
       "맛집 사진은 찐맛집 지도 게시글에 올린 사진과 같은 사진이며 사진출처를 카드에 표시했습니다.",
       "저장(하트)은 이 기기 브라우저에만 기록되고 서버로 보내지 않습니다.",
