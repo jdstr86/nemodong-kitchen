@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>짤랑이머니 · 오늘의 토스쇼핑 최저가 픽</title>
-  <meta name="description" content="@jjallangi.money가 매일 골라 올리는 토스쇼핑 30일 내 최저가·하루특가 모음" />
+  <title>짤랑이머니 · 오늘의 토스 픽</title>
+  <meta name="description" content="@jjallangi.money가 매일 업데이트하는 토스쇼핑 최저가 픽 & 토스 돈 모으기 루틴" />
   <style>
     :root {
       --bg: #f6f8fb;
@@ -16,6 +16,8 @@
       --blue-dark: #1b64da;
       --badge-bg: #e8f3ff;
       --badge-fg: #1b64da;
+      --tip-badge-bg: #eefaf3;
+      --tip-badge-fg: #0b7a4b;
       --border: #e5e8eb;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -81,6 +83,31 @@
       border-radius: 999px;
       text-decoration: none;
     }
+    .tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-bottom: 14px;
+      background: #e9edf3;
+      padding: 4px;
+      border-radius: 14px;
+    }
+    .tab-btn {
+      border: 0;
+      background: transparent;
+      color: var(--sub);
+      font-size: 14px;
+      font-weight: 700;
+      padding: 10px 8px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .tab-btn.active {
+      background: #fff;
+      color: var(--text);
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08);
+    }
     .notice {
       background: #eef2f7;
       color: var(--sub);
@@ -118,6 +145,10 @@
       padding: 4px 10px;
       border-radius: 999px;
     }
+    .badge.tip {
+      color: var(--tip-badge-fg);
+      background: var(--tip-badge-bg);
+    }
     .cat {
       font-size: 12px;
       color: var(--muted);
@@ -138,11 +169,11 @@
     .card-meta {
       font-size: 12.5px;
       color: var(--muted);
-      margin-bottom: 14px;
     }
     .btn {
       display: block;
       width: 100%;
+      margin-top: 14px;
       text-align: center;
       background: var(--blue);
       color: #fff;
@@ -169,13 +200,18 @@
     <header class="header">
       <div class="avatar">🪙</div>
       <div class="handle" id="handle">@jjallangi.money</div>
-      <h1 id="title">짤랑이머니 오늘의 최저가 픽</h1>
-      <p class="subtitle" id="subtitle">지금 30일 내 최저가 · 하루특가만 골라 올립니다</p>
+      <h1 id="title">짤랑이머니 오늘의 토스 픽</h1>
+      <p class="subtitle" id="subtitle">30일 내 최저가 특가 + 매일 토스 돈 모으기 루틴</p>
       <div class="social-links">
         <a id="threadsLink" href="https://www.threads.com/@jjallangi.money" target="_blank" rel="noopener">Threads</a>
         <a id="igLink" href="https://www.instagram.com/jjallangi.money/" target="_blank" rel="noopener">Instagram</a>
       </div>
     </header>
+
+    <nav class="tabs" role="tablist">
+      <button class="tab-btn active" data-tab="deals" role="tab" aria-selected="true">🏷️ 오늘의 특가</button>
+      <button class="tab-btn" data-tab="tips" role="tab" aria-selected="false">🪙 토스 돈 모으기</button>
+    </nav>
 
     <div class="notice" id="notice">
       ✱ 이 페이지의 상품 링크는 토스쇼핑 쉐어링크 활동의 일환으로, 링크를 통한 구매 발생 시 일정액의 수수료를 제공받습니다.
@@ -189,22 +225,25 @@
   <script>
     (async function () {
       const list = document.getElementById('list');
-      try {
-        const res = await fetch('./data.json?v=' + Date.now());
-        const data = await res.json();
-        if (data.profile) {
-          document.getElementById('handle').textContent = data.profile.handle || '@jjallangi.money';
-          document.getElementById('title').textContent = data.profile.title || '';
-          document.getElementById('subtitle').textContent = data.profile.subtitle || '';
-          if (data.profile.threadsUrl) document.getElementById('threadsLink').href = data.profile.threadsUrl;
-          if (data.profile.instagramUrl) document.getElementById('igLink').href = data.profile.instagramUrl;
-        }
-        if (data.notice) document.getElementById('notice').textContent = data.notice;
+      const notice = document.getElementById('notice');
+      const tabBtns = document.querySelectorAll('.tab-btn');
+      let payload = { items: [], tips: [] };
+      let currentTab = location.hash === '#tips' ? 'tips' : 'deals';
 
-        const items = Array.isArray(data.items) ? data.items : [];
-        if (items.length === 0) {
-          list.innerHTML = '<div class="card"><p class="card-highlight">등록된 특가 상품이 곧 올라옵니다.</p></div>';
-        } else {
+      function render() {
+        tabBtns.forEach(btn => {
+          const active = btn.dataset.tab === currentTab;
+          btn.classList.toggle('active', active);
+          btn.setAttribute('aria-selected', active ? 'true' : 'false');
+        });
+        notice.style.display = currentTab === 'deals' ? 'block' : 'none';
+
+        if (currentTab === 'deals') {
+          const items = Array.isArray(payload.items) ? payload.items : [];
+          if (!items.length) {
+            list.innerHTML = '<div class="card"><p class="card-highlight">등록된 특가 상품이 곧 올라옵니다.</p></div>';
+            return;
+          }
           list.innerHTML = items.map(item => `
             <article class="card">
               <div class="card-top">
@@ -219,12 +258,50 @@
               </a>
             </article>
           `).join('');
+        } else {
+          const tips = Array.isArray(payload.tips) ? payload.tips : [];
+          if (!tips.length) {
+            list.innerHTML = '<div class="card"><p class="card-highlight">토스 돈 모으기 정보가 곧 업데이트됩니다.</p></div>';
+            return;
+          }
+          list.innerHTML = tips.map(tip => `
+            <article class="card">
+              <div class="card-top">
+                <span class="badge tip">${tip.badge || '꿀팁'}</span>
+                <span class="cat">${tip.category || ''}</span>
+              </div>
+              <h2 class="card-title">${tip.title}</h2>
+              <p class="card-highlight">${tip.highlight || ''}</p>
+              <p class="card-meta">${tip.meta || ''}</p>
+            </article>
+          `).join('');
         }
-        if (data.updatedAt) {
-          document.getElementById('footer').textContent = '업데이트: ' + data.updatedAt.slice(0, 16).replace('T', ' ');
+      }
+
+      tabBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          currentTab = btn.dataset.tab;
+          render();
+        });
+      });
+
+      try {
+        const res = await fetch('./data.json?v=' + Date.now());
+        payload = await res.json();
+        if (payload.profile) {
+          document.getElementById('handle').textContent = payload.profile.handle || '@jjallangi.money';
+          document.getElementById('title').textContent = payload.profile.title || '';
+          document.getElementById('subtitle').textContent = payload.profile.subtitle || '';
+          if (payload.profile.threadsUrl) document.getElementById('threadsLink').href = payload.profile.threadsUrl;
+          if (payload.profile.instagramUrl) document.getElementById('igLink').href = payload.profile.instagramUrl;
         }
+        if (payload.notice) notice.textContent = payload.notice;
+        if (payload.updatedAt) {
+          document.getElementById('footer').textContent = '매일 업데이트 · 최근 갱신 ' + payload.updatedAt.slice(0, 16).replace('T', ' ');
+        }
+        render();
       } catch (e) {
-        list.innerHTML = '<div class="card"><p class="card-highlight">상품 목록을 불러오지 못했습니다. 잠시 후 다시 열어 주세요.</p></div>';
+        list.innerHTML = '<div class="card"><p class="card-highlight">정보를 불러오지 못했습니다. 잠시 후 다시 열어 주세요.</p></div>';
       }
     })();
   </script>

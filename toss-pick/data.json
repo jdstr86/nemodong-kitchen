@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-11T19:57:00+09:00",
+  "updatedAt": "2026-12-11T20:05:00+09:00",
   "profile": {
     "handle": "@jjallangi.money",
-    "title": "짤랑이머니 오늘의 최저가 픽",
-    "subtitle": "지금 30일 내 최저가 · 하루특가만 골라 올립니다",
+    "title": "짤랑이머니 오늘의 토스 픽",
+    "subtitle": "30일 내 최저가 특가 + 매일 토스 돈 모으기 루틴",
     "threadsUrl": "https://www.threads.com/@jjallangi.money",
     "instagramUrl": "https://www.instagram.com/jjallangi.money/"
   },
@@ -18,6 +18,40 @@
       "meta": "매일유업 공식 · 리뷰 24,860개 (4.8점) · 내일 도착",
       "url": "https://toss.shopping/_m/Bi865bB1",
       "cta": "토스쇼핑 특가 바로 보기"
+    }
+  ],
+  "tips": [
+    {
+      "id": "tip-lucky-lottery",
+      "badge": "매일 1분",
+      "category": "복권 · 포인트",
+      "title": "행운복권 · 만보기 1만 보 스크래치",
+      "highlight": "재물·성공·애정운 확인 후 5초 광고로 적립 + 3·7일 연속 방문 시 배수 보너스! 만보기는 1만 보 달성 시 최대 100만 원 복권(자정 전 수령 필수)",
+      "meta": "토스 앱 → 혜택 탭 · 1P = 1원"
+    },
+    {
+      "id": "tip-daily-buttons",
+      "badge": "매일 고정",
+      "category": "클릭 · 퀴즈",
+      "title": "추천 둘러보기 · 행운퀴즈 · 라이브쇼핑",
+      "highlight": "오전·오후·저녁 버튼 눌러 하루 약 25원 + 상금 소진 전 행운퀴즈·라이브쇼핑 알림으로 랜덤 포인트 적립",
+      "meta": "토스 앱 → 혜택 탭 · 선착순 마감 주의"
+    },
+    {
+      "id": "tip-change-saving",
+      "badge": "자동 저축",
+      "category": "잔돈 모으기",
+      "title": "토스뱅크 나눠모으기 통장 (세전 연 1.4%)",
+      "highlight": "체크카드 캐시백 자동저축 · 카드 결제 후 남는 잔돈 모으기 · 주기별 계좌 잔돈 모으기 규칙 설정으로 매일 복리 적립",
+      "meta": "토스뱅크 통장(세전 연 1%)과 연결 · 1인당 1억 원 예금자보호"
+    },
+    {
+      "id": "tip-no-fee",
+      "badge": "핵심 꿀팁",
+      "category": "수수료 0원",
+      "title": "모은 포인트, 계좌 출금 대신 토스페이로 쓰세요",
+      "highlight": "현금 출금 시 10% 수수료(1,000P → 900원)가 빠져요! 편의점·온라인 토스페이 결제에 쓰면 1P=1원 그대로 100% 사용",
+      "meta": "토스프라임·토스모바일 유저는 월 1회 무료 출금권 제공"
     }
   ]
 }
