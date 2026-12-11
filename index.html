@@ -82,7 +82,7 @@ nav a.game-link:hover,nav a.game-link:focus-visible{background:var(--basil-stron
 .cta-desc{font-size:14px;color:var(--muted)}
 .cta-btn{flex:none;background:var(--basil);color:var(--paper);border-radius:999px;padding:11px 20px;font-weight:700;font-size:15px;white-space:nowrap;transition:background .15s ease}
 .game-cta:hover .cta-btn,.game-cta:focus-visible .cta-btn{background:var(--basil-strong)}
-.cta-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:4px}
+.cta-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:4px}
 @media (max-width:820px){.cta-row{grid-template-columns:1fr}}
 .cta-row .game-cta{flex-direction:column;align-items:stretch;gap:10px}
 .cta-row .cta-title{font-size:21px}
@@ -91,8 +91,14 @@ nav a.game-link:hover,nav a.game-link:focus-visible{background:var(--basil-stron
 .pick-cta .cta-kicker{color:var(--chili)}
 .pick-cta .cta-btn{background:var(--ink);color:var(--paper)}
 .pick-cta:hover .cta-btn,.pick-cta:focus-visible .cta-btn{background:var(--chili)}
+.toss-cta{background:linear-gradient(135deg,#e8f3ff,var(--basil-soft))}
+.toss-cta .cta-kicker{color:#1b64da}
+.toss-cta .cta-btn{background:#3182f6;color:#ffffff}
+.toss-cta:hover .cta-btn,.toss-cta:focus-visible .cta-btn{background:#1b64da}
 nav a.pick-link{display:inline-flex;align-items:center;gap:6px;color:var(--paper);background:var(--ink);border-color:var(--ink);font-weight:700}
 nav a.pick-link:hover,nav a.pick-link:focus-visible{background:var(--chili);border-color:var(--chili)}
+nav a.toss-link{display:inline-flex;align-items:center;gap:6px;color:#ffffff;background:#3182f6;border-color:#3182f6;font-weight:700}
+nav a.toss-link:hover,nav a.toss-link:focus-visible{background:#1b64da;border-color:#1b64da}
 @media (max-width:520px){.game-cta{flex-direction:column;align-items:stretch;gap:12px}.cta-btn{text-align:center}}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .wide{grid-column:1/-1}
@@ -160,9 +166,17 @@ footer a:hover,footer a:focus-visible{text-decoration:underline}
     </span>
     <span class="cta-btn">오늘의 픽 보기</span>
   </a>
+  <a class="game-cta toss-cta" href="./toss-pick/">
+    <span class="cta-text">
+      <span class="cta-kicker">🪙 @jjallangi.money</span>
+      <span class="cta-title">짤랑이머니 오늘의 토스 픽</span>
+      <span class="cta-desc">토스쇼핑 30일 최저가 · 매일 토스 돈 모으기 루틴</span>
+    </span>
+    <span class="cta-btn">토스 픽 보기</span>
+  </a>
   </div>
   <nav aria-label="바로가기">
-    <a class="pick-link" href="./nemodong-pick/">오늘의 픽</a><a class="game-link" href="./nemo-dongle-game/"><svg class="fish" viewBox="0 0 24 16" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M8 2.6c-3.9 0-6.6 2.2-6.6 5.4s2.7 5.4 6.6 5.4c3.9 0 6.6-2.2 6.6-5.4S11.9 2.6 8 2.6zm-2.4 3.6a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5z"/><path fill="currentColor" d="M14.1 8 21.6 3.4v9.2z"/></svg>붕어빵 게임</a><a href="#basic">먼저 알아두기</a><a href="#measure">숟가락 계산</a><a href="#serve">인분 늘리기</a><a href="#rice">밥물</a><a href="#salt">국 간</a><a href="#pasta">파스타</a><a href="#jeon">전 반죽</a><a href="#bread">빵 반죽</a><a href="#meat">고기</a><a href="#egg">계란</a><a href="#oven">오븐 온도</a><a href="#work">하는 일</a>
+    <a class="pick-link" href="./nemodong-pick/">오늘의 픽</a><a class="toss-link" href="./toss-pick/">🪙 토스 픽</a><a class="game-link" href="./nemo-dongle-game/"><svg class="fish" viewBox="0 0 24 16" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M8 2.6c-3.9 0-6.6 2.2-6.6 5.4s2.7 5.4 6.6 5.4c3.9 0 6.6-2.2 6.6-5.4S11.9 2.6 8 2.6zm-2.4 3.6a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5z"/><path fill="currentColor" d="M14.1 8 21.6 3.4v9.2z"/></svg>붕어빵 게임</a><a href="#basic">먼저 알아두기</a><a href="#measure">숟가락 계산</a><a href="#serve">인분 늘리기</a><a href="#rice">밥물</a><a href="#salt">국 간</a><a href="#pasta">파스타</a><a href="#jeon">전 반죽</a><a href="#bread">빵 반죽</a><a href="#meat">고기</a><a href="#egg">계란</a><a href="#oven">오븐 온도</a><a href="#work">하는 일</a>
   </nav>
 </header>
 
