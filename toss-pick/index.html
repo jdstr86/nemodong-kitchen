@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>짤랑이머니 · 오늘의 토스쇼핑 최저가 픽</title>
+  <meta name="description" content="@jjallangi.money가 매일 골라 올리는 토스쇼핑 30일 내 최저가·하루특가 모음" />
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --card: #ffffff;
+      --text: #191f28;
+      --sub: #4e5968;
+      --muted: #8b95a1;
+      --blue: #3182f6;
+      --blue-dark: #1b64da;
+      --badge-bg: #e8f3ff;
+      --badge-fg: #1b64da;
+      --border: #e5e8eb;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 480px;
+      margin: 0 auto;
+      padding: 28px 16px 48px;
+    }
+    .header {
+      text-align: center;
+      margin-bottom: 18px;
+    }
+    .avatar {
+      width: 60px;
+      height: 60px;
+      border-radius: 20px;
+      background: linear-gradient(135deg, #3182f6 0%, #63a4ff 100%);
+      color: #fff;
+      font-size: 28px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 10px;
+      box-shadow: 0 8px 20px rgba(49, 130, 246, 0.22);
+    }
+    .handle {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--blue);
+      letter-spacing: -0.01em;
+    }
+    h1 {
+      font-size: 21px;
+      font-weight: 800;
+      margin-top: 4px;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      font-size: 14px;
+      color: var(--sub);
+      margin-top: 4px;
+    }
+    .social-links {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .social-links a {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--sub);
+      background: #fff;
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 999px;
+      text-decoration: none;
+    }
+    .notice {
+      background: #eef2f7;
+      color: var(--sub);
+      font-size: 12px;
+      line-height: 1.45;
+      padding: 11px 13px;
+      border-radius: 12px;
+      margin-bottom: 16px;
+    }
+    .list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 18px;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+    }
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--badge-fg);
+      background: var(--badge-bg);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+    .cat {
+      font-size: 12px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .card-title {
+      font-size: 17px;
+      font-weight: 750;
+      line-height: 1.38;
+      letter-spacing: -0.02em;
+      margin-bottom: 6px;
+    }
+    .card-highlight {
+      font-size: 14px;
+      color: var(--sub);
+      margin-bottom: 8px;
+    }
+    .card-meta {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+    .btn {
+      display: block;
+      width: 100%;
+      text-align: center;
+      background: var(--blue);
+      color: #fff;
+      font-size: 15px;
+      font-weight: 700;
+      padding: 13px 16px;
+      border-radius: 12px;
+      text-decoration: none;
+      transition: background 0.15s ease;
+    }
+    .btn:active, .btn:hover {
+      background: var(--blue-dark);
+    }
+    .footer {
+      text-align: center;
+      margin-top: 28px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="header">
+      <div class="avatar">🪙</div>
+      <div class="handle" id="handle">@jjallangi.money</div>
+      <h1 id="title">짤랑이머니 오늘의 최저가 픽</h1>
+      <p class="subtitle" id="subtitle">지금 30일 내 최저가 · 하루특가만 골라 올립니다</p>
+      <div class="social-links">
+        <a id="threadsLink" href="https://www.threads.com/@jjallangi.money" target="_blank" rel="noopener">Threads</a>
+        <a id="igLink" href="https://www.instagram.com/jjallangi.money/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </header>
+
+    <div class="notice" id="notice">
+      ✱ 이 페이지의 상품 링크는 토스쇼핑 쉐어링크 활동의 일환으로, 링크를 통한 구매 발생 시 일정액의 수수료를 제공받습니다.
+    </div>
+
+    <section class="list" id="list" aria-live="polite"></section>
+
+    <footer class="footer" id="footer"></footer>
+  </main>
+
+  <script>
+    (async function () {
+      const list = document.getElementById('list');
+      try {
+        const res = await fetch('./data.json?v=' + Date.now());
+        const data = await res.json();
+        if (data.profile) {
+          document.getElementById('handle').textContent = data.profile.handle || '@jjallangi.money';
+          document.getElementById('title').textContent = data.profile.title || '';
+          document.getElementById('subtitle').textContent = data.profile.subtitle || '';
+          if (data.profile.threadsUrl) document.getElementById('threadsLink').href = data.profile.threadsUrl;
+          if (data.profile.instagramUrl) document.getElementById('igLink').href = data.profile.instagramUrl;
+        }
+        if (data.notice) document.getElementById('notice').textContent = data.notice;
+
+        const items = Array.isArray(data.items) ? data.items : [];
+        if (items.length === 0) {
+          list.innerHTML = '<div class="card"><p class="card-highlight">등록된 특가 상품이 곧 올라옵니다.</p></div>';
+        } else {
+          list.innerHTML = items.map(item => `
+            <article class="card">
+              <div class="card-top">
+                <span class="badge">${item.badge || '오늘의 특가'}</span>
+                <span class="cat">${item.category || ''}</span>
+              </div>
+              <h2 class="card-title">${item.title}</h2>
+              <p class="card-highlight">${item.highlight || ''}</p>
+              <p class="card-meta">${item.meta || ''}</p>
+              <a class="btn" href="${item.url}" target="_blank" rel="sponsored noopener noreferrer">
+                ${item.cta || '토스쇼핑에서 보기'} →
+              </a>
+            </article>
+          `).join('');
+        }
+        if (data.updatedAt) {
+          document.getElementById('footer').textContent = '업데이트: ' + data.updatedAt.slice(0, 16).replace('T', ' ');
+        }
+      } catch (e) {
+        list.innerHTML = '<div class="card"><p class="card-highlight">상품 목록을 불러오지 못했습니다. 잠시 후 다시 열어 주세요.</p></div>';
+      }
+    })();
+  </script>
+</body>
+</html>
