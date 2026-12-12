@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>건강식품 호구방지 판독기 | 1일분 실제 원가·당류 계산기</title>
+  <meta name="description" content="30포라고 써있는데 1일 2포? 판매가, 총 개수, 1일 섭취량, 당류(g)만 넣으면 며칠분인지, 하루 실제 비용과 각설탕 몇 개 분량인지 5초 만에 판독합니다." />
+  <meta property="og:title" content="건강식품 호구방지 판독기 · 1일분 실제 원가 & 당류 계산" />
+  <meta property="og:description" content="겉포장 개수에 속지 마세요. 1일 실제 비용과 당류, 원재료 체크포인트까지 5초 만에 확인합니다." />
+  <meta property="og:type" content="website" />
+  <style>
+    :root {
+      --bg: #0f1115;
+      --surface: #171a21;
+      --surface-2: #1f242d;
+      --border: #2a303c;
+      --text: #f3f5f8;
+      --muted: #9aa3b2;
+      --accent: #ff5a36;
+      --accent-soft: rgba(255, 90, 54, 0.14);
+      --green: #2ecc71;
+      --green-soft: rgba(46, 204, 113, 0.14);
+      --yellow: #f5b041;
+      --yellow-soft: rgba(245, 176, 65, 0.14);
+      --red: #ff5c5c;
+      --red-soft: rgba(255, 92, 92, 0.14);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 24px 16px 64px;
+    }
+    header {
+      margin-bottom: 20px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 26px;
+      line-height: 1.28;
+      letter-spacing: -0.02em;
+    }
+    .sub {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .presets {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 16px 0 20px;
+    }
+    .preset-btn {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 7px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      cursor: pointer;
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .preset-btn:hover {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+    .tabs {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .tab-btn {
+      flex: 1;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      font-weight: 700;
+      font-size: 14px;
+      cursor: pointer;
+    }
+    .tab-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+    @media (min-width: 680px) {
+      .grid.compare {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+    }
+    .card-title {
+      font-size: 16px;
+      font-weight: 700;
+      margin: 0 0 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .field {
+      margin-bottom: 12px;
+    }
+    .field label {
+      display: block;
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 5px;
+      font-weight: 600;
+    }
+    .input-row {
+      display: flex;
+      align-items: center;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0 12px;
+    }
+    .input-row:focus-within {
+      border-color: var(--accent);
+    }
+    .input-row input {
+      width: 100%;
+      background: transparent;
+      border: 0;
+      color: var(--text);
+      font-size: 16px;
+      font-weight: 600;
+      padding: 10px 0;
+      outline: none;
+    }
+    .unit {
+      font-size: 13px;
+      color: var(--muted);
+      margin-left: 8px;
+      white-space: nowrap;
+    }
+    .checks {
+      margin-top: 12px;
+      display: grid;
+      gap: 8px;
+    }
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: 13px;
+      color: var(--muted);
+      cursor: pointer;
+    }
+    .check-item input {
+      margin-top: 3px;
+      accent-color: var(--accent);
+    }
+    .result-box {
+      margin-top: 16px;
+      background: var(--surface-2);
+      border-radius: 14px;
+      padding: 16px;
+      border: 1px solid var(--border);
+    }
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .kpi {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+    }
+    .kpi-label {
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+    .kpi-val {
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .kpi-sub {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    .pill {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+    .pill.good { background: var(--green-soft); color: var(--green); }
+    .pill.warn { background: var(--yellow-soft); color: var(--yellow); }
+    .pill.bad { background: var(--red-soft); color: var(--red); }
+    .alerts {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 13px;
+      color: var(--text);
+    }
+    .alerts li {
+      margin-bottom: 6px;
+    }
+    .winner-banner {
+      margin-top: 14px;
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent);
+      font-size: 14px;
+      font-weight: 700;
+    }
+    .actions {
+      display: flex;
+      gap: 10px;
+      margin-top: 14px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      flex: 1;
+      min-width: 160px;
+      padding: 12px 16px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      text-align: center;
+      text-decoration: none;
+    }
+    .btn.primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    .cta-box {
+      margin-top: 24px;
+      background: linear-gradient(135deg, #1b1f29 0%, #151820 100%);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+    }
+    .cta-box h3 {
+      margin: 0 0 6px;
+      font-size: 16px;
+    }
+    .cta-box p {
+      margin: 0 0 12px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    footer {
+      margin-top: 28px;
+      font-size: 12px;
+      color: var(--muted);
+      text-align: center;
+    }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="badge">거르는 눈 · 무료 판독기</span>
+      <h1>건강식품 호구방지 판독기</h1>
+      <p class="sub">"30포"라고 적혀 있어도 하루 2포 먹으면 보름치입니다. 1일 실제 원가와 당류를 5초 만에 확인하세요.</p>
+    </header>
+
+    <div class="presets">
+      <button class="preset-btn" onclick="applyPreset('enzyme')">예시① 스틱 효소 (30포·1일2포)</button>
+      <button class="preset-btn" onclick="applyPreset('liquid')">예시② 액상 콜라겐 (14병·당류8g)</button>
+      <button class="preset-btn" onclick="applyPreset('mag')">예시③ 액상 마그네슘 (30병·당류0g)</button>
+    </div>
+
+    <div class="tabs">
+      <button class="tab-btn active" id="tab-single" onclick="setMode('single')">1개 제품 판독</button>
+      <button class="tab-btn" id="tab-compare" onclick="setMode('compare')">A vs B 비교하기</button>
+    </div>
+
+    <div class="grid" id="cards-grid">
+      <!-- Product A -->
+      <div class="card" id="card-a">
+        <div class="card-title">
+          <span id="title-a">제품 정보 입력</span>
+        </div>
+        <div class="field">
+          <label for="name-a">제품명 (선택)</label>
+          <div class="input-row">
+            <input id="name-a" type="text" placeholder="예: ○○ 발효효소 스틱" oninput="calc()" />
+          </div>
+        </div>
+        <div class="field">
+          <label for="price-a">실제 결제 가격 (배송비 포함)</label>
+          <div class="input-row">
+            <input id="price-a" type="number" min="0" value="29900" oninput="calc()" />
+            <span class="unit">원</span>
+          </div>
+        </div>
+        <div class="field">
+          <label for="total-a">총 들어있는 개수 (정·포·병)</label>
+          <div class="input-row">
+            <input id="total-a" type="number" min="1" value="30" oninput="calc()" />
+            <span class="unit">개</span>
+          </div>
+        </div>
+        <div class="field">
+          <label for="daily-a">1일 권장 섭취량</label>
+          <div class="input-row">
+            <input id="daily-a" type="number" min="0.5" step="0.5" value="2" oninput="calc()" />
+            <span class="unit">개 / 일</span>
+          </div>
+        </div>
+        <div class="field">
+          <label for="sugar-a">1개(1회)당 당류 함량</label>
+          <div class="input-row">
+            <input id="sugar-a" type="number" min="0" step="0.1" value="1.5" oninput="calc()" />
+            <span class="unit">g</span>
+          </div>
+        </div>
+
+        <div class="checks">
+          <label class="check-item">
+            <input type="checkbox" id="chk-food-a" onchange="calc()" />
+            <span>'건강기능식품' 마크 없는 일반가공식품인데 효능을 강조함</span>
+          </label>
+          <label class="check-item">
+            <input type="checkbox" id="chk-syrup-a" onchange="calc()" />
+            <span>원재료 앞순위에 정제수·액상과당·설탕·농축액이 들어있음</span>
+          </label>
+        </div>
+
+        <div class="result-box" id="res-a"></div>
+      </div>
+
+      <!-- Product B (compare mode only) -->
+      <div class="card hidden" id="card-b">
+        <div class="card-title">
+          <span>비교 제품 B</span>
+        </div>
+        <div class="field">
+          <label for="name-b">제품명 (선택)</label>
+          <div class="input-row">
+            <input id="name-b" type="text" placeholder="예: △△ 대용량 60정" oninput="calc()" />
+          </div>
+        </div>
+        <div class="field">
+          <label for="price-b">실제 결제 가격 (배송비 포함)</label>
+          <div class="input-row">
+            <input id="price-b" type="number" min="0" value="35900" oninput="calc()" />
+            <span class="unit">원</span>
+          </div>
+        </div>
+        <div class="field">
+          <label for="total-b">총 들어있는 개수 (정·포·병)</label>
+          <div class="input-row">
+            <input id="total-b" type="number" min="1" value="60" oninput="calc()" />
+            <span class="unit">개</span>
+          </div>
+        </div>
+        <div class="field">
+          <label for="daily-b">1일 권장 섭취량</label>
+          <div class="input-row">
+            <input id="daily-b" type="number" min="0.5" step="0.5" value="2" oninput="calc()" />
+            <span class="unit">개 / 일</span>
+          </div>
+        </div>
+        <div class="field">
+          <label for="sugar-b">1개(1회)당 당류 함량</label>
+          <div class="input-row">
+            <input id="sugar-b" type="number" min="0" step="0.1" value="0" oninput="calc()" />
+            <span class="unit">g</span>
+          </div>
+        </div>
+
+        <div class="checks">
+          <label class="check-item">
+            <input type="checkbox" id="chk-food-b" onchange="calc()" />
+            <span>'건강기능식품' 마크 없는 일반가공식품인데 효능을 강조함</span>
+          </label>
+          <label class="check-item">
+            <input type="checkbox" id="chk-syrup-b" onchange="calc()" />
+            <span>원재료 앞순위에 정제수·액상과당·설탕·농축액이 들어있음</span>
+          </label>
+        </div>
+
+        <div class="result-box" id="res-b"></div>
+      </div>
+    </div>
+
+    <div id="winner-box" class="winner-banner hidden"></div>
+
+    <div class="actions">
+      <button class="btn primary" onclick="copySummary()">📋 판독 결과 복사하기</button>
+      <a class="btn" href="../">🏠 네모동키친 메인</a>
+    </div>
+
+    <div class="cta-box">
+      <h3>📩 매주 거르고 검증한 실전 정보만 받아보세요</h3>
+      <p>과장 광고·호구 상품을 거르는 기준부터, 직접 검증한 생활·AI 툴까지 주 1회 무료로 보내드립니다.</p>
+      <div class="actions">
+        <a class="btn primary" href="https://geunyang-ai.beehiiv.com" target="_blank" rel="noopener">무료 뉴스레터 구독하기</a>
+        <a class="btn" href="../toss-pick/">🪙 오늘의 특가·앱테크 보기</a>
+      </div>
+    </div>
+
+    <footer>
+      본 계산기는 성분·가격 비교를 돕는 참고용 도구이며, 의학적 판단을 대신하지 않습니다. (당류 기준: WHO 성인 1일 권장 상한 25g, 각설탕 1개=3g)
+    </footer>
+  </div>
+
+  <script>
+    let mode = 'single';
+
+    function setMode(next) {
+      mode = next;
+      document.getElementById('tab-single').classList.toggle('active', next === 'single');
+      document.getElementById('tab-compare').classList.toggle('active', next === 'compare');
+      document.getElementById('cards-grid').classList.toggle('compare', next === 'compare');
+      document.getElementById('card-b').classList.toggle('hidden', next !== 'compare');
+      document.getElementById('title-a').textContent = next === 'compare' ? '제품 A' : '제품 정보 입력';
+      calc();
+    }
+
+    function applyPreset(key) {
+      if (key === 'enzyme') {
+        document.getElementById('name-a').value = '시판 스틱 효소';
+        document.getElementById('price-a').value = 29900;
+        document.getElementById('total-a').value = 30;
+        document.getElementById('daily-a').value = 2;
+        document.getElementById('sugar-a').value = 1.5;
+        document.getElementById('chk-food-a').checked = true;
+        document.getElementById('chk-syrup-a').checked = false;
+      } else if (key === 'liquid') {
+        document.getElementById('name-a').value = '시판 액상 콜라겐';
+        document.getElementById('price-a').value = 34900;
+        document.getElementById('total-a').value = 14;
+        document.getElementById('daily-a').value = 1;
+        document.getElementById('sugar-a').value = 8;
+        document.getElementById('chk-food-a').checked = true;
+        document.getElementById('chk-syrup-a').checked = true;
+      } else if (key === 'mag') {
+        document.getElementById('name-a').value = '액상 마그네슘 250';
+        document.getElementById('price-a').value = 28900;
+        document.getElementById('total-a').value = 30;
+        document.getElementById('daily-a').value = 1;
+        document.getElementById('sugar-a').value = 0;
+        document.getElementById('chk-food-a').checked = false;
+        document.getElementById('chk-syrup-a').checked = false;
+      }
+      calc();
+    }
+
+    function readSide(suffix) {
+      const name = document.getElementById('name-' + suffix).value.trim() || ('제품 ' + suffix.toUpperCase());
+      const price = Math.max(0, Number(document.getElementById('price-' + suffix).value) || 0);
+      const total = Math.max(1, Number(document.getElementById('total-' + suffix).value) || 1);
+      const daily = Math.max(0.5, Number(document.getElementById('daily-' + suffix).value) || 1);
+      const sugarPerUnit = Math.max(0, Number(document.getElementById('sugar-' + suffix).value) || 0);
+      const isFakeClaim = document.getElementById('chk-food-' + suffix).checked;
+      const hasSyrup = document.getElementById('chk-syrup-' + suffix).checked;
+
+      const days = total / daily;
+      const dailyCost = price / days;
+      const monthCost = dailyCost * 30;
+      const dailySugar = sugarPerUnit * daily;
+      const sugarCubes = dailySugar / 3;
+      const whoPct = (dailySugar / 25) * 100;
+
+      return { name, price, total, daily, sugarPerUnit, isFakeClaim, hasSyrup, days, dailyCost, monthCost, dailySugar, sugarCubes, whoPct };
+    }
+
+    function fmt(n) {
+      return Math.round(n).toLocaleString('ko-KR');
+    }
+
+    function renderSide(d, targetId) {
+      let badgeClass = 'good';
+      let badgeText = '무난한 가성비 · 당류 낮음';
+      const notes = [];
+
+      if (d.daily > 1 && d.days < 30) {
+        notes.push(`겉엔 ${d.total}개지만 하루 ${d.daily}개 기준이라 실제 <b>${d.days.toFixed(1).replace(/\.0$/, '')}일분</b>입니다.`);
+      }
+      if (d.dailySugar >= 5) {
+        badgeClass = 'bad';
+        badgeText = '주의 · 당류 비중이 높아요';
+        notes.push(`하루 섭취 당류가 <b>${d.dailySugar.toFixed(1)}g</b>(각설탕 약 ${d.sugarCubes.toFixed(1)}개 · WHO 권장량 25g의 ${Math.round(d.whoPct)}%)입니다.`);
+      } else if (d.dailySugar > 2) {
+        badgeClass = 'warn';
+        badgeText = '보통 · 당류·단가 확인 필요';
+        notes.push(`하루 당류 ${d.dailySugar.toFixed(1)}g(각설탕 약 ${d.sugarCubes.toFixed(1)}개)이 포함돼 있습니다.`);
+      } else {
+        notes.push(d.dailySugar === 0 ? '당류 0g으로 불필요한 당 섭취 걱정이 없습니다.' : `하루 당류 ${d.dailySugar.toFixed(1)}g으로 부담이 적습니다.`);
+      }
+
+      if (d.dailyCost >= 2500) {
+        if (badgeClass === 'good') { badgeClass = 'warn'; badgeText = '1일 비용이 높은 편이에요'; }
+        notes.push(`한 달(30일) 기준 <b>${fmt(d.monthCost)}원</b>이 드는 고단가 구간입니다.`);
+      }
+      if (d.isFakeClaim) {
+        badgeClass = 'bad';
+        badgeText = '과장 광고 주의 필요';
+        notes.push('일반가공식품은 질병 치료·개선 효능을 보장할 수 없습니다. 핵심 원료 함량(mg)을 직접 보세요.');
+      }
+      if (d.hasSyrup) {
+        if (badgeClass === 'good') { badgeClass = 'warn'; badgeText = '원재료 앞순위 당류·정제수 확인'; }
+        notes.push('정제수·액상과당·농축액이 앞순위라면 실제 유효 원료 비중이 낮을 수 있습니다.');
+      }
+
+      document.getElementById(targetId).innerHTML = `
+        <span class="pill ${badgeClass}">${badgeText}</span>
+        <div class="kpi-grid">
+          <div class="kpi">
+            <div class="kpi-label">1일 실제 비용</div>
+            <div class="kpi-val">${fmt(d.dailyCost)}원</div>
+            <div class="kpi-sub">30일 환산 ${fmt(d.monthCost)}원</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-label">실제 섭취 기간</div>
+            <div class="kpi-val">${d.days.toFixed(1).replace(/\.0$/, '')}일분</div>
+            <div class="kpi-sub">하루 ${d.daily}개 기준</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-label">하루 당류</div>
+            <div class="kpi-val">${d.dailySugar.toFixed(1)}g</div>
+            <div class="kpi-sub">각설탕 약 ${d.sugarCubes.toFixed(1)}개</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-label">WHO 당류 기준</div>
+            <div class="kpi-val">${Math.round(d.whoPct)}%</div>
+            <div class="kpi-sub">성인 하루 상한 25g</div>
+          </div>
+        </div>
+        <ul class="alerts">${notes.map(n => `<li>${n}</li>`).join('')}</ul>
+      `;
+    }
+
+    function calc() {
+      const a = readSide('a');
+      renderSide(a, 'res-a');
+
+      const winnerBox = document.getElementById('winner-box');
+      if (mode === 'compare') {
+        const b = readSide('b');
+        renderSide(b, 'res-b');
+        const diff = Math.abs(Math.round(a.dailyCost - b.dailyCost));
+        let msg = '';
+        if (Math.round(a.dailyCost) < Math.round(b.dailyCost)) {
+          msg = `💡 1일 비용 기준으로는 [${a.name}]이 하루 ${fmt(diff)}원(한 달 ${fmt(diff * 30)}원) 더 저렴합니다.`;
+        } else if (Math.round(b.dailyCost) < Math.round(a.dailyCost)) {
+          msg = `💡 1일 비용 기준으로는 [${b.name}]이 하루 ${fmt(diff)}원(한 달 ${fmt(diff * 30)}원) 더 저렴합니다.`;
+        } else {
+          msg = `💡 두 제품의 1일 실제 비용이 ${fmt(a.dailyCost)}원으로 같습니다.`;
+        }
+        if (a.dailySugar !== b.dailySugar) {
+          const lowerSugar = a.dailySugar < b.dailySugar ? a.name : b.name;
+          msg += ` 당류는 [${lowerSugar}] 쪽이 더 적습니다.`;
+        }
+        winnerBox.textContent = msg;
+        winnerBox.classList.remove('hidden');
+      } else {
+        winnerBox.classList.add('hidden');
+      }
+    }
+
+    function copySummary() {
+      const a = readSide('a');
+      let text = `[건강식품 호구방지 판독 결과]\n- ${a.name}: 총 ${a.total}개(1일 ${a.daily}개 → ${a.days.toFixed(1).replace(/\.0$/, '')}일분)\n- 1일 실제 비용: ${fmt(a.dailyCost)}원 (한 달 ${fmt(a.monthCost)}원)\n- 하루 당류: ${a.dailySugar.toFixed(1)}g (각설탕 약 ${a.sugarCubes.toFixed(1)}개)\n`;
+      if (mode === 'compare') {
+        const b = readSide('b');
+        text += `\n- ${b.name}: 총 ${b.total}개(1일 ${b.daily}개 → ${b.days.toFixed(1).replace(/\.0$/, '')}일분)\n- 1일 실제 비용: ${fmt(b.dailyCost)}원 (한 달 ${fmt(b.monthCost)}원)\n- 하루 당류: ${b.dailySugar.toFixed(1)}g\n`;
+      }
+      text += `\n직접 계산해 보기 👉 ` + location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => alert('판독 결과가 복사되었습니다!'));
+      } else {
+        prompt('아래 내용을 복사하세요:', text);
+      }
+    }
+
+    calc();
+  </script>
+</body>
+</html>
