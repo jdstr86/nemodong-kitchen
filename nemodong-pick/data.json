@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-12T18:45:00+09:00",
+  "updatedAt": "2026-12-14T15:50:00+09:00",
   "site": {
     "brand": "네모와 동글이",
     "title": "네모와 동글이의 오늘의 픽",
     "tagline": "전국 생활템과 할인·경품, 그리고 광주 당근 카페 소식까지 하루 세 갈래 큐레이션",
-    "intro": "매일 아침 새로 채우는 세 갈래 탭 · 기분별 생활템 · 전국 할인·경품 · 광주·당근(찐맛집 지도·120세까지 건강하게)"
+    "intro": "매일 아침 새로 채우는 세 갈래 탭 · 기분별 생활템 · 전국 할인·경품 · 광주·당근(광주 찐맛집지도·광주 무병장수·찾냥찾개)"
   },
   "notice": "이 페이지의 쿠팡 링크는 쿠팡 파트너스 활동의 일환으로 이에 따른 일정액의 수수료를 제공받습니다.",
   "tabs": [
@@ -58,13 +58,14 @@
       "id": "food",
       "emoji": "📍",
       "label": "광주·당근",
-      "desc": "당근 카페 '찐맛집 지도' · '120세까지 건강하게' 연동 · 광주 지역 전용",
+      "desc": "당근 카페 '광주 찐맛집지도' · '광주 무병장수' · '찾냥찾개' 연동 · 광주 지역 전용",
       "groups": [
         {
           "name": "종류",
           "tags": [
             "#찐맛집",
-            "#광주혜택"
+            "#광주혜택",
+            "#동네카페"
           ]
         },
         {
@@ -99,19 +100,20 @@
       "tabs": [
         "pick"
       ],
-      "title": "결정 직전 딱 1개 · 써모스 뉴 데일리 원터치 텀블러 500ml",
-      "reason": "방 데우는 셋(가습기·전기요·온수매트)은 이미 골랐으니 오늘 남은 건 출근길 컵 하나입니다 · 같은 500ml 중에 리뷰 3,899개에 90% 쿠폰이 붙은 이걸로 정리했습니다 · 단점은 500ml라 하루 두 번은 채워야 하고 뚜껑 부품이 하나 더 있다는 것",
-      "price": "25,920원 (쿠폰 적용)",
-      "meta": "로켓배송 · 90% 쿠폰가 25,920원 · 쿠폰 전 26,830원 · 리뷰 3,899개",
+      "title": "결정 직전 딱 1개 · 홈플래닛 PTC 타워 리모컨 온풍기 DQ2133R",
+      "reason": "방 하나만 데우려고 3만원대 온풍기를 고르면 리모컨과 타이머가 갈림점입니다 · 델루체 IN-H1000은 리모컨·타이머가 없고 홈플래닛 2단 서큘레이터형은 타이머가 없어 이 모델로 정리했습니다 · 단점은 팬 소음과 새 제품 초반 냄새, 넓은 거실을 혼자 데우기엔 부족하다는 점",
+      "price": "39,990원 (63% 할인)",
+      "meta": "로켓배송 내일 12/15(화) 도착 · 정가 111,000원 · 리뷰 7,202개 · 평점 4.5 · 한 달 4,000명 이상 구매",
       "tags": [
+        "#난방비절약",
         "#자취필수템"
       ],
       "badge": "오늘의 1픽",
-      "img": "assets/img/tumbler.jpg",
+      "img": "assets/img/onpung.jpg",
       "imgFit": "contain",
-      "alt": "써모스 뉴 데일리 원터치 텀블러 500ml 초코 상품컷",
+      "alt": "홈플래닛 PTC 타워 리모컨 온풍기 화이트 상품컷",
       "credit": "상품 이미지 쿠팡",
-      "url": "https://link.coupang.com/a/jn57HiV1TE",
+      "url": "https://link.coupang.com/a/jqXsANVt5U",
       "cta": "쿠팡에서 보기",
       "kind": "product"
     },
@@ -178,158 +180,6 @@
       "url": "https://cozylittleworldskr.gumroad.com",
       "cta": "검로드에서 보기",
       "kind": "shop"
-    },
-    {
-      "id": "give-fire-agency-sns",
-      "tabs": [
-        "deal"
-      ],
-      "title": "소방청 SNS 채널 만족도 조사",
-      "reason": "로그인 없이 이름과 번호만 · 메가커피 500명까지 590명",
-      "price": "메가커피 500명 · GS25 64명 · 올리브영 26명",
-      "meta": "발표·발송 12/21",
-      "tags": [
-        "#무료응모"
-      ],
-      "badge": "D-5",
-      "deadline": "2026-12-13",
-      "icon": "🚒",
-      "iconLabel": "무료 설문",
-      "credit": "",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfd1C9H_M4OdW8VG-vbbU8x9KqAgVFf-rjcPQkXvwAv7NmZwg/viewform",
-      "cta": "설문 열기",
-      "kind": "giveaway"
-    },
-    {
-      "id": "give-pmo-channel",
-      "tabs": [
-        "deal"
-      ],
-      "title": "국무총리실 2026 소통채널 만족도 조사",
-      "reason": "10쪽 10분으로 가장 길지만 · 네이버페이 1만원 550명",
-      "price": "네이버페이 1만원 550명",
-      "meta": "발표 12/15 · 12/14 00:00 마감",
-      "tags": [
-        "#무료응모"
-      ],
-      "badge": "D-5",
-      "deadline": "2026-12-13",
-      "icon": "📢",
-      "iconLabel": "무료 설문",
-      "credit": "",
-      "url": "https://form.naver.com/response/AOMyFsxvyFC",
-      "cta": "설문 열기",
-      "kind": "giveaway"
-    },
-    {
-      "id": "give-mcst-digital",
-      "tabs": [
-        "deal"
-      ],
-      "title": "문체부 정부 디지털 소통 평가",
-      "reason": "정부 SNS와 채널을 얼마나 쓰는지 40문항 · 온누리상품권 3만원 50명에 커피 450명",
-      "price": "온누리상품권 3만원 50명 · 커피 450명",
-      "meta": "발표 12/17 · 지급 12/23 · 5분",
-      "tags": [
-        "#무료응모",
-        "#마감임박"
-      ],
-      "badge": "무료응모",
-      "deadline": "2026-12-13",
-      "icon": "📱",
-      "iconLabel": "무료 설문",
-      "credit": "",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLScEJOLY5vQVwepOBbjfd6VdEf2B02PsOG-DzJPSmZvmkKIR6Q/viewform",
-      "cta": "설문 열기",
-      "kind": "giveaway"
-    },
-    {
-      "id": "give-farmland-bank",
-      "tabs": [
-        "deal"
-      ],
-      "title": "농지은행 인지도·홍보 만족도 조사 (한국농어촌공사)",
-      "reason": "인지도부터 묻는 2쪽 24문항 · 이름 없이 연락처만 넣으면 끝 · 모바일 쿠폰 1만원 이내 300명",
-      "price": "모바일 쿠폰 1만원 이내 최대 300명",
-      "meta": "12/13 24:00까지 · 농지은행 무료",
-      "tags": [
-        "#무료응모",
-        "#마감임박"
-      ],
-      "badge": "무료응모",
-      "deadline": "2026-12-13",
-      "icon": "🌾",
-      "iconLabel": "무료 설문",
-      "credit": "",
-      "url": "https://form.naver.com/response/7vukTIu6qqA",
-      "cta": "설문 열기",
-      "kind": "giveaway"
-    },
-    {
-      "id": "give-reb-quiz",
-      "tabs": [
-        "deal"
-      ],
-      "title": "부동산테크 시세 퀴즈 (한국부동산원)",
-      "reason": "서울 영등포 아파트 3.3㎡ 시세 한 문제 · 정답은 부동산테크 연도별 표에 있어요 · GS25 1만원 350명",
-      "price": "GS25 모바일상품권 1만원 350명",
-      "meta": "12/13까지 · 정답·연락처만 입력",
-      "tags": [
-        "#무료응모",
-        "#마감임박"
-      ],
-      "badge": "무료 퀴즈",
-      "deadline": "2026-12-13",
-      "icon": "🏢",
-      "iconLabel": "무료 퀴즈",
-      "credit": "",
-      "url": "https://www.reb.or.kr/r-one/portal/etc/event01/insertBulletinPage.do",
-      "cta": "퀴즈 풀기",
-      "kind": "giveaway"
-    },
-    {
-      "id": "give-scienceall",
-      "tabs": [
-        "deal"
-      ],
-      "title": "사이언스올 하반기 이용 만족도 조사 (한국과학창의재단)",
-      "reason": "10분 안팎 · 네이버페이 2만원 10명과 5천원 200명을 한 번에 뽑아요",
-      "price": "네이버페이 2만원 10명 · 5천원 200명",
-      "meta": "12/13까지 · 발표 12/16",
-      "tags": [
-        "#무료응모",
-        "#마감임박"
-      ],
-      "badge": "무료응모",
-      "deadline": "2026-12-13",
-      "icon": "🔬",
-      "iconLabel": "무료 설문",
-      "credit": "",
-      "url": "https://forms.gle/5Ri7LCz8bWa1sXuPA",
-      "cta": "설문 열기",
-      "kind": "giveaway"
-    },
-    {
-      "id": "give-chungnam-portal",
-      "tabs": [
-        "deal"
-      ],
-      "title": "충남문화포털 이용자 만족도 조사 (충남문화관광재단)",
-      "reason": "3분이면 끝 · 충남에 살지 않아도 참여됩니다 · 투썸 아메리카노 460명",
-      "price": "투썸플레이스 아메리카노 460명",
-      "meta": "12/13까지 · 발표 12/15",
-      "tags": [
-        "#무료응모",
-        "#마감임박"
-      ],
-      "badge": "무료응모",
-      "deadline": "2026-12-13",
-      "icon": "🎭",
-      "iconLabel": "무료 설문",
-      "credit": "",
-      "url": "https://forms.gle/1GY2c93x1FhA7T7d6",
-      "cta": "설문 열기",
-      "kind": "giveaway"
     },
     {
       "id": "give-rice-quiz",
@@ -560,6 +410,48 @@
       "credit": "",
       "url": "https://forms.gle/MuyeYMAJNfoFamU7",
       "cta": "설문 열기",
+      "kind": "giveaway"
+    },
+    {
+      "id": "give-eohang-survey",
+      "tabs": [
+        "deal"
+      ],
+      "title": "국가어항 인식도 설문조사 (해양수산부·한국어촌어항공단)",
+      "reason": "3분이면 끝나는 인식도 설문 · 모바일 커피쿠폰 35명 · 이름과 연락처만 넣으면 됩니다",
+      "price": "모바일 커피쿠폰 35명",
+      "meta": "12/20 18시까지 · 발표 12/27 · 연락처로 발송, 미당첨자는 별도 연락 없음",
+      "tags": [
+        "#무료응모"
+      ],
+      "badge": "무료 설문",
+      "deadline": "2026-12-20",
+      "icon": "🌊",
+      "iconLabel": "국가어항 설문",
+      "credit": "",
+      "url": "https://form.naver.com/response/4NCnNLpiDSS",
+      "cta": "설문 열기",
+      "kind": "giveaway"
+    },
+    {
+      "id": "give-daedeok-quiz",
+      "tabs": [
+        "deal"
+      ],
+      "title": "대덕라이프 12월호 십자말풀이 (대전 대덕구 소식지)",
+      "reason": "12월호를 읽고 12칸 정답만 채우면 끝 · 맞힌 사람 중 추첨해 기프티콘 · 1인 1회",
+      "price": "기프티콘 추첨 (인원 미기재)",
+      "meta": "12/20 23시 30분까지 · 이름·연락처만 · 당첨은 개별 문자",
+      "tags": [
+        "#무료응모"
+      ],
+      "badge": "무료 퀴즈",
+      "deadline": "2026-12-20",
+      "icon": "🧩",
+      "iconLabel": "십자말풀이",
+      "credit": "",
+      "url": "https://form.naver.com/response/6bPFs7yGQOI",
+      "cta": "정답 넣기",
       "kind": "giveaway"
     },
     {
@@ -799,26 +691,6 @@
       "kind": "benefit"
     },
     {
-      "id": "app-photo-footprint",
-      "tabs": [
-        "deal"
-      ],
-      "title": "발자취 지도 · 올해 다닌 곳 지도로 (토스 미니앱)",
-      "reason": "사진에 찍힌 위치를 모아 올해 다닌 곳을 지도 한 장으로 그려줍니다 · 연말 결산으로 쓰기 좋아요",
-      "price": "무료",
-      "meta": "링크를 누르면 토스 앱에서 바로 열림 · 설치 없음",
-      "tags": [
-        "#무료혜택"
-      ],
-      "badge": "무료",
-      "icon": "🗺️",
-      "iconLabel": "토스 미니앱",
-      "credit": "",
-      "url": "https://minion.toss.im/TPIDE9It",
-      "cta": "토스에서 열기",
-      "kind": "benefit"
-    },
-    {
       "id": "deal-health-check-calc",
       "tabs": [
         "deal"
@@ -919,7 +791,7 @@
       "title": "써모스 뉴 데일리 원터치 텀블러 500ml (초코)",
       "reason": "보온·보냉 되는 원터치 텀블러 · 90% 쿠폰을 먹이면 2만 5천원대입니다",
       "price": "25,920원",
-      "meta": "500ml · 리뷰 3,899개 · 로켓배송 내일 도착",
+      "meta": "500ml · 리뷰 3,899개 · 90% 쿠폰가 25,920원 (쿠폰 전 26,830원)",
       "tags": [
         "#자취필수템",
         "#특가"
@@ -934,14 +806,36 @@
       "kind": "product"
     },
     {
+      "id": "pick-onpung",
+      "tabs": [
+        "deal"
+      ],
+      "title": "홈플래닛 PTC 타워 리모컨 온풍기 DQ2133R (화이트)",
+      "reason": "3만원대에 리모컨으로 켜고 끄는 타워형 온풍기 · 63% 할인이라 방 하나 데우는 겨울 자취방 가전으로 가격 대비가 좋습니다",
+      "price": "39,990원",
+      "meta": "정가 111,000원 · 리뷰 7,202개 · 평점 4.5 · 로켓배송 내일 도착",
+      "tags": [
+        "#난방비절약",
+        "#특가"
+      ],
+      "badge": "리뷰 7.2천",
+      "img": "assets/img/onpung.jpg",
+      "imgFit": "contain",
+      "alt": "홈플래닛 PTC 타워 리모컨 온풍기 화이트 상품컷",
+      "credit": "상품 이미지 쿠팡",
+      "url": "https://link.coupang.com/a/jqXsANVt5U",
+      "cta": "쿠팡에서 보기",
+      "kind": "product"
+    },
+    {
       "id": "deal-120se-health-post",
       "tabs": [
         "food"
       ],
-      "title": "120세까지 건강하게 · 영양제 가성비 계산기 소개 글",
+      "title": "광주 무병장수 카페 · 영양제 가성비 계산기 소개 글",
       "reason": "30포라고 적혀 있어도 1일 2포면 실제로는 보름치인 경우가 많다는 이야기부터 · 액상·젤리는 하루 당류가 각설탕 2~3개인 제품도 있다고 합니다",
       "price": "무료",
-      "meta": "당근 카페 '120세까지 건강하게' · 12/12 13:33 등록",
+      "meta": "당근 카페 '광주 무병장수' · 12/12 13:33 등록",
       "tags": [
         "#광주혜택"
       ],
@@ -952,29 +846,6 @@
       "url": "https://cafe.daangn.com/120sekkaji-geon/posts/daD9vOaP",
       "cta": "글 보기",
       "kind": "benefit"
-    },
-    {
-      "id": "give-bukgu-health-plan",
-      "tabs": [
-        "food"
-      ],
-      "title": "북구보건소 2027 건강증진사업 설문",
-      "reason": "북구 주민이면 3분 · 메가커피 2,000원 1,000명 (번호 꼭 남기기)",
-      "price": "메가커피 2,000원 1,000명",
-      "meta": "북구 주민 · 당첨은 개별 문자 · 12/13까지",
-      "tags": [
-        "#광주혜택",
-        "#북구"
-      ],
-      "badge": "D-5",
-      "deadline": "2026-12-13",
-      "icon": "🏥",
-      "iconLabel": "우리 동네 설문",
-      "credit": "",
-      "url": "https://form.naver.com/response/7CXqh50Qm73",
-      "cta": "설문 열기",
-      "kind": "giveaway",
-      "region": "북구"
     },
     {
       "id": "give-bukgu-senior-job",
@@ -1000,6 +871,49 @@
       "kind": "benefit",
       "region": "북구",
       "iconLabel": "어르신 일자리"
+    },
+    {
+      "id": "deal-donggu-chejibang",
+      "tabs": [
+        "food"
+      ],
+      "region": "동구",
+      "title": "동구 보건소 체지방 검사 무료 (매주 수요일)",
+      "reason": "체지방 검사에 운동·영양 상담까지 무료입니다 · 만 13세 이상 동구 주민이면 되고 미리 전화 예약해야 해요 · 12월 남은 수요일은 16일 23일 30일입니다",
+      "price": "무료",
+      "meta": "매주 수요일 13:30~17:00 · 사전예약 062-608-3476 · 연중 운영",
+      "tags": [
+        "#광주혜택",
+        "#동구"
+      ],
+      "badge": "12/14 등록",
+      "icon": "⚖️",
+      "iconLabel": "무료 검사",
+      "credit": "",
+      "url": "https://cafe.daangn.com/120sekkaji-geon/posts/dZ7KB3ej",
+      "cta": "정리한 글 보기",
+      "kind": "benefit"
+    },
+    {
+      "id": "deal-chajnyang-cafe",
+      "tabs": [
+        "food"
+      ],
+      "title": "찾냥찾개 · 광주 반려동물 실종·목격 카페",
+      "reason": "광주에서 강아지 고양이를 잃어버렸을 때 올릴 곳이 없어 12월 14일에 문을 열었습니다 · 실종 제보·목격 보호·귀가 완료·동네 펫정보 네 게시판으로 나눠 뒀어요 · 유실·유기동물 신고는 1577-0954로 먼저 하시고 카페에도 같이 올리면 좋습니다",
+      "price": "무료",
+      "meta": "당근 카페 · 전남광주 · 바로 가입",
+      "tags": [
+        "#광주혜택",
+        "#동네카페"
+      ],
+      "badge": "12/14 개설",
+      "icon": "🐾",
+      "iconLabel": "동네 카페",
+      "credit": "",
+      "url": "https://cafe.daangn.com/chajnyangchajga",
+      "cta": "카페 열기",
+      "kind": "benefit"
     },
     {
       "id": "deal-cold-shelter",
@@ -1047,6 +961,81 @@
       "kind": "benefit",
       "region": "북구",
       "iconLabel": "겨울 산책"
+    },
+    {
+      "id": "food-wonji",
+      "tabs": [
+        "food"
+      ],
+      "region": "동구",
+      "title": "소태동 원지식당 게장 백반정식 1만3천원",
+      "reason": "간장게장과 양념게장에 수육 조금, 게 들어간 된장국까지 한 상에 나옵니다 · 양념이 세지 않아 밥 비벼 먹기 좋다는 말이 많아요 · 주차 자리가 좁아 차를 가져가면 미리 전화하는 게 좋습니다",
+      "price": "게장 백반정식 13,000원 · 게장 추가 8,000원",
+      "meta": "동구 학소로 96 · 월~토 11:00~20:50 (15~17시 브레이크) · 일요일 휴무 · 공기밥 1,000원",
+      "place": "동구 소태동",
+      "tags": [
+        "#찐맛집",
+        "#동구",
+        "#가성비"
+      ],
+      "badge": "12/14 등록",
+      "img": "assets/img/wonji-gejang.jpg",
+      "alt": "원지식당 게장 백반정식 한 상",
+      "credit": "사진 네이버 블로그 saltzip_",
+      "url": "https://cafe.daangn.com/jjinmasjib-jido/posts/A3o7XppA",
+      "cta": "후기 보기",
+      "kind": "food"
+    },
+    {
+      "id": "food-kimkangsim",
+      "tabs": [
+        "food"
+      ],
+      "region": "서구",
+      "title": "매월동 김강심 칼국수 바지락칼국수 1만원",
+      "reason": "그릇이 커서 둘이 나눠 먹기 좋고 바지락이 넉넉히 들어갑니다 · 셀프바 김치 때문에 다시 온다는 말이 많아요 · 주말 점심엔 줄을 서니 시간을 비켜 가는 편이 낫습니다",
+      "price": "바지락칼국수 10,000원 · 팥칼국수 10,000원 · 만두 7,000원",
+      "meta": "서구 매월동 · 매일 11:00~19:30 (평일 15~17시·주말 16~17시 브레이크) · 가게 옆 주차장",
+      "place": "서구 매월동",
+      "tags": [
+        "#찐맛집",
+        "#서구",
+        "#국물",
+        "#가성비"
+      ],
+      "badge": "12/14 등록",
+      "img": "assets/img/kimkangsim-kalguksu.jpg",
+      "alt": "김강심 칼국수 바지락칼국수 한 그릇",
+      "credit": "사진 네이버 블로그 smangel_trip",
+      "url": "https://cafe.daangn.com/jjinmasjib-jido/posts/PnnKbBRP",
+      "cta": "후기 보기",
+      "kind": "food"
+    },
+    {
+      "id": "food-deogine",
+      "tabs": [
+        "food"
+      ],
+      "region": "남구",
+      "title": "백운동 덕이네국밥 원조국밥 9천원",
+      "reason": "국물이 진하지 않고 깔끔해 아침에도 부담이 없습니다 · 9천원인데 양이 많아 남기는 사람도 있다는 말이 있어요 · 연중무휴라 명절에도 열고 주차는 골목이나 근처 공영주차장을 씁니다",
+      "price": "원조국밥 9,000원 · 머리·순대국밥 9,000원 · 선지·콩나물국밥 8,000원",
+      "meta": "남구 독립로 96 · 11:00~22:00 (15~16:30 브레이크) · 연중무휴 · 냄비찜 15,000원은 2인부터",
+      "place": "남구 백운동",
+      "tags": [
+        "#찐맛집",
+        "#남구",
+        "#국물",
+        "#혼밥하기좋은",
+        "#가성비"
+      ],
+      "badge": "12/14 등록",
+      "img": "assets/img/deogine-gukbap.jpg",
+      "alt": "덕이네국밥 원조국밥 한 그릇",
+      "credit": "사진 네이버 블로그 jkhyn",
+      "url": "https://cafe.daangn.com/jjinmasjib-jido/posts/dZ7Kv15j",
+      "cta": "후기 보기",
+      "kind": "food"
     },
     {
       "id": "food-gujeon",
@@ -1370,22 +1359,26 @@
             "url": "https://www.instagram.com/mypi.bu/"
           },
           {
-            "label": "당근 카페 120세까지 건강하게",
+            "label": "당근 카페 광주 무병장수",
             "url": "https://cafe.daangn.com/120sekkaji-geon"
           },
           {
-            "label": "당근 카페 찐맛집 지도",
+            "label": "당근 카페 광주 찐맛집지도",
             "url": "https://cafe.daangn.com/jjinmasjib-jido"
+          },
+          {
+            "label": "당근 카페 찾냥찾개",
+            "url": "https://cafe.daangn.com/chajnyangchajga"
           }
         ]
       }
     ],
     "notes": [
-      "가격과 영업 정보는 2026-12-12 확인 기준입니다. 판매처 사정에 따라 달라질 수 있습니다.",
+      "가격과 영업 정보는 2026-12-14 확인 기준입니다. 판매처 사정에 따라 달라질 수 있습니다.",
       "응모 마감일과 경품은 각 기관 공고 기준이며 기관 사정에 따라 바뀔 수 있습니다. 응모 전 공고에서 한 번 더 확인하세요.",
       "맛집 사진은 찐맛집 지도 게시글에 올린 사진과 같은 사진이며 사진출처를 카드에 표시했습니다.",
       "저장(하트)은 이 기기 브라우저에만 기록되고 서버로 보내지 않습니다.",
-      "광주·당근 탭은 당근 카페 '찐맛집 지도'와 '120세까지 건강하게'에 올린 광주 지역 소식만 담았습니다. 다른 지역 혜택은 할인·특가·경품 탭을 봐 주세요."
+      "광주·당근 탭은 당근 카페 '광주 찐맛집지도'·'광주 무병장수'·'찾냥찾개'에 올린 광주 지역 소식만 담았습니다. 다른 지역 혜택은 할인·특가·경품 탭을 봐 주세요."
     ]
   }
 }
