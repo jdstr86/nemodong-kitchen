@@ -156,6 +156,31 @@ body{
 @keyframes sk{0%{background-position:100% 0}100%{background-position:-100% 0}}
 .spin{width:15px;height:15px;border:2px solid rgba(255,255,255,.4);border-top-color:#fff;border-radius:50%;animation:sp .7s linear infinite}
 @keyframes sp{to{transform:rotate(360deg)}}
+/* ── 핵심 요약 복사 · 기준일 · 상호 링크 (2026-12-16 추가) ── */
+.gxwrap{--gxb:#1f6f4a;--gxbs:#e5f2ea;--gxl:#e0e6e0;--gxm:#5c6961;--gxp:#ffffff;--gxi:#131a16;margin:32px 0 0;padding:18px 16px;border:1px solid var(--gxl);border-radius:18px;background:var(--gxp);color:var(--gxi);font-family:"Pretendard Variable",Pretendard,"Noto Sans KR",system-ui,sans-serif;font-size:15px;line-height:1.7;word-break:keep-all}
+@media (prefers-color-scheme:dark){.gxwrap{--gxb:#79d3a4;--gxbs:#1d2f25;--gxl:#2a352e;--gxm:#9aab9f;--gxp:#171e1a;--gxi:#e8f0ea}}
+.gxwrap .gx-h2{margin:0 0 8px;font-size:14px;letter-spacing:.02em;color:var(--gxb);font-weight:800}
+.gxwrap .gx-sum{margin:0 0 14px;padding-left:18px}
+.gxwrap .gx-sum li{margin:0 0 6px;font-size:14.5px;line-height:1.7}
+.gxwrap .gx-sum li:last-child{margin-bottom:0}
+.gxwrap .gx-copy{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 4px}
+.gxwrap .gx-btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:48px;padding:12px 20px;border-radius:12px;border:1px solid var(--gxb);background:var(--gxb);color:#fff;font-family:inherit;font-weight:800;font-size:15px;line-height:1.2;cursor:pointer;-webkit-tap-highlight-color:transparent}
+@media (prefers-color-scheme:dark){.gxwrap .gx-btn{color:#0f1411}}
+.gxwrap .gx-btn[data-done="1"]{background:var(--gxbs);color:var(--gxb)}
+@media (max-width:460px){.gxwrap .gx-btn{width:100%}}
+.gxwrap .gx-hint{margin:0;font-size:12px;color:var(--gxm);line-height:1.6}
+.gxwrap .gx-basis{margin:14px 0 0;font-size:12.5px;color:var(--gxm);line-height:1.75}
+.gxwrap .gx-basis b{color:var(--gxi)}
+.gxwrap .gx-links{display:grid;gap:8px;margin:14px 0 0}
+.gxwrap .gx-links a{display:block;padding:11px 13px;border:1px solid var(--gxl);border-radius:12px;background:var(--gxbs);color:var(--gxi);text-decoration:none;font-size:14px;line-height:1.55}
+.gxwrap .gx-links a:hover{border-color:var(--gxb)}
+.gxwrap .gx-links b{color:var(--gxb)}
+.gxwrap .gx-nl{display:block;margin:12px 0 0;padding:12px 14px;border:1px solid var(--gxl);border-left:3px solid var(--gxb);border-radius:12px;color:var(--gxi);text-decoration:none;font-size:14px;line-height:1.6}
+.gxwrap .gx-nl b{color:var(--gxb)}
+.gxwrap .gx-nl:hover{border-color:var(--gxb)}
+.gx-toast{position:fixed;left:50%;bottom:20px;transform:translate(-50%,12px);z-index:60;background:#131a16;color:#fff;font:700 13.5px/1 "Noto Sans KR",system-ui,sans-serif;padding:12px 18px;border-radius:999px;box-shadow:0 10px 30px -10px rgba(0,0,0,.5);opacity:0;pointer-events:none;transition:opacity .18s ease,transform .18s ease}
+.gx-toast.show{opacity:1;transform:translate(-50%,0)}
+@media (prefers-color-scheme:dark){.gx-toast{background:#e8f0ea;color:#131a16}}
 </style>
 </head>
 <body>
@@ -274,6 +299,25 @@ body{
 
   <div class="reset hidden" id="resetRow"><button type="button" id="resetBtn">다른 파일로 다시 분석하기</button></div>
 
+<section class="gxwrap" aria-labelledby="gx-h">
+  <h2 class="gx-h2" id="gx-h">3줄 요약</h2>
+  <ul class="gx-sum">
+    <li>카드·은행 이용내역(CSV·엑셀)을 브라우저에서만 읽어 배달·쇼핑 지출 비중을 계산합니다.</li>
+    <li>가맹점명에는 결제대행사(PG) 이름이 찍혀 실제 업체와 다를 수 있습니다. 이름표를 붙여 분류해야 정확해집니다.</li>
+    <li>올린 파일은 서버로 전송되지 않고 이 기기 안에서만 처리됩니다. 지금은 데모 프로토타입입니다.</li>
+  </ul>
+  <div class="gx-copy">
+    <button type="button" class="gx-btn" data-ga-label="핵심 요약 복사">📋 핵심 요약 복사</button>
+    <p class="gx-hint">요약과 기준일·출처를 한 번에 복사합니다. 메모나 단톡방에 붙여 쓰세요.</p>
+  </div>
+  <p class="gx-basis"><b>2026-12-16 기준</b> · 출처: 카드사 이용내역 조회·발송 안내(KB국민카드·신한카드·삼성카드·현대카드) · 자세한 방법은 가이드 「카드 내역에서 배달·야식만 뽑는 법」</p>
+  <div class="gx-links">
+    <a href="/oneul-magam/"><b>오늘마감</b> — 오늘 끝나는 무로그인 혜택 모아보기</a>
+    <a href="/"><b>짤랑이 머니</b> — 오늘 마감·중고 적정가·연말정산·설 예산까지 돈 도구 일곱 가지</a>
+  </div>
+  <a class="gx-nl" href="https://geunyang-ai.beehiiv.com/subscribe" target="_blank" rel="noopener"><b>AI 실전노트</b> — 카드 내역으로 새는 돈을 찾는 법, 매일 한 편 →</a>
+</section>
+
   <p class="foot">데모 프로토타입 · 네모동글 부엌<br>계산은 전부 이 기기 안에서 끝납니다 · <a href="https://jdstr86.github.io/nemodong-kitchen/">공식 사이트</a></p>
   <div class="toast" id="toast"></div>
 </div>
@@ -338,6 +382,55 @@ body{
     var id=b.id||'';
     fire(name,abs(id?'#'+id:'#'+((b.tagName||'').toLowerCase())));
   },true);
+})();
+</script>
+<div class="gx-toast" id="csToast" role="status" aria-live="polite"></div>
+<script>
+/* 핵심 요약 복사 + GA4 copy_result (2026-12-16 추가) */
+(function(){
+  var btn=document.querySelector('.gx-btn');
+  if(!btn) return;
+  var toastEl=document.getElementById('csToast'), tmr=null;
+  function toast(m){
+    if(!toastEl) return;
+    toastEl.textContent=m; toastEl.classList.add('show');
+    clearTimeout(tmr); tmr=setTimeout(function(){ toastEl.classList.remove('show'); },1900);
+  }
+  function build(){
+    var lines=[], h1=document.querySelector('h1');
+    var title=h1?h1.textContent.replace(/\s+/g,' ').trim():document.title;
+    lines.push('['+title+']'); lines.push('');
+    var items=document.querySelectorAll('.gx-sum li');
+    for(var i=0;i<items.length;i++){
+      var s=items[i].textContent.replace(/\s+/g,' ').trim();
+      if(s) lines.push('· '+s);
+    }
+    var basis=document.querySelector('.gx-basis');
+    if(basis){ lines.push(''); lines.push(basis.textContent.replace(/\s+/g,' ').trim()); }
+    lines.push('jdstr86.github.io'+location.pathname.replace(/index\.html$/,''));
+    return lines.join('\n');
+  }
+  btn.addEventListener('click',function(){
+    var text=build();
+    var done=function(){
+      btn.dataset.done='1'; btn.textContent='✓ 복사됨';
+      toast('핵심 요약을 복사했어요');
+      if(typeof gtag==='function'){
+        try{ gtag('event','copy_result',{ page_group:'kitchen', page_path:location.pathname, transport_type:'beacon' }); }catch(e){}
+      }
+      setTimeout(function(){ btn.dataset.done='0'; btn.textContent='📋 핵심 요약 복사'; },1800);
+    };
+    var fallback=function(){
+      var ta=document.createElement('textarea');
+      ta.value=text; ta.setAttribute('readonly','');
+      ta.style.position='fixed'; ta.style.top='-1000px';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); done(); }catch(e){ toast('복사가 막혔어요 — 길게 눌러 선택해 주세요'); }
+      document.body.removeChild(ta);
+    };
+    if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(text).then(done).catch(fallback); }
+    else { fallback(); }
+  });
 })();
 </script>
 </body>
