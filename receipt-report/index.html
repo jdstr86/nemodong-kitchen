@@ -1,6 +1,14 @@
 <!doctype html>
 <html lang="ko">
 <head>
+<!-- Google Analytics 4 (GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Y4NQ6HPEVG"></script>
+<script>
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());
+gtag('config','G-Y4NQ6HPEVG');
+</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
@@ -10,7 +18,7 @@
 <link rel="canonical" href="https://jdstr86.github.io/nemodong-kitchen/receipt-report/">
 <meta property="og:title" content="올해 배달·쇼핑 '흑역사' 영수증">
 <meta property="og:description" content="카드 이용내역을 올리면 3초 만에 올해 배달·쇼핑 지출을 계산해 드려요. 파일은 브라우저 안에서만 분석됩니다.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net data:; connect-src https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com; base-uri 'none'; form-action 'none'">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <script>window.__errors=[];addEventListener('error',function(e){window.__errors.push(String((e&&e.message)||e))},true);addEventListener('unhandledrejection',function(e){window.__errors.push('promise: '+String(e.reason))});</script>
 <style>
@@ -272,5 +280,65 @@ body{
 
 <script src="sample-statement.js"></script>
 <script src="app.js"></script>
+<script>
+/* GA4 link_click — 외부·내부 링크 및 주요 CTA 클릭 (표시만 하고 동작은 건드리지 않음) */
+(function(){
+  var PG='kitchen';
+  function label(el){
+    var n=el.getAttribute('data-ga-label')||el.getAttribute('aria-label')||el.getAttribute('title');
+    if(!n){
+      var b=el.querySelector('b,strong,h1,h2,h3');
+      n=b?b.textContent.trim():'';
+    }
+    if(!n) n=(el.textContent||'').replace(/\s+/g,' ').trim();
+    n=(n||'').slice(0,100);
+    return n;
+  }
+  function fire(name,url){
+    if(typeof gtag!=='function'||!name) return;
+    try{
+      gtag('event','link_click',{
+        link_name:name,
+        link_url:url,
+        page_group:PG,
+        page_path:location.pathname,
+        transport_type:'beacon'
+      });
+    }catch(e){}
+  }
+  function abs(href){
+    try{ return new URL(href,location.href).href; }catch(e){ return href; }
+  }
+  function closest(el,sel){
+    while(el&&el!==document){
+      if(el.nodeType===1&&el.matches&&el.matches(sel)) return el;
+      el=el.parentNode;
+    }
+    return null;
+  }
+  /* 캡처 단계에서 읽기만 한다 — preventDefault/stopPropagation 없음 → 기존 동작 그대로 */
+  document.addEventListener('click',function(e){
+    var t=e.target;
+    if(!t||t.nodeType!==1) return;
+    var a=closest(t,'a[href]');
+    if(a){
+      if(a.hasAttribute('data-no-ga')) return;
+      var href=a.getAttribute('href')||'';
+      if(!href||href.charAt(0)==='#'||/^javascript:/i.test(href)) return;
+      fire(label(a),abs(href));
+      return;
+    }
+    var b=closest(t,'button,[role="button"],input[type="button"],input[type="submit"],label[for],summary');
+    if(!b||b.hasAttribute('data-no-ga')) return;
+    var name=label(b);
+    if(!name){
+      var it=b.querySelector('input[type="button"],input[type="submit"]');
+      name=it?(it.value||''):'';
+    }
+    var id=b.id||'';
+    fire(name,abs(id?'#'+id:'#'+((b.tagName||'').toLowerCase())));
+  },true);
+})();
+</script>
 </body>
 </html>
