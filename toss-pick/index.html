@@ -1,6 +1,14 @@
 <!doctype html>
 <html lang="ko">
 <head>
+<!-- Google Analytics 4 (GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Y4NQ6HPEVG"></script>
+<script>
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());
+gtag('config','G-Y4NQ6HPEVG');
+</script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>짤랑이머니 · 오늘의 토스 픽</title>
@@ -324,5 +332,65 @@
       }
     })();
   </script>
+<script>
+/* GA4 link_click — 외부·내부 링크 및 주요 CTA 클릭 (표시만 하고 동작은 건드리지 않음) */
+(function(){
+  var PG='money';
+  function label(el){
+    var n=el.getAttribute('data-ga-label')||el.getAttribute('aria-label')||el.getAttribute('title');
+    if(!n){
+      var b=el.querySelector('b,strong,h1,h2,h3');
+      n=b?b.textContent.trim():'';
+    }
+    if(!n) n=(el.textContent||'').replace(/\s+/g,' ').trim();
+    n=(n||'').slice(0,100);
+    return n;
+  }
+  function fire(name,url){
+    if(typeof gtag!=='function'||!name) return;
+    try{
+      gtag('event','link_click',{
+        link_name:name,
+        link_url:url,
+        page_group:PG,
+        page_path:location.pathname,
+        transport_type:'beacon'
+      });
+    }catch(e){}
+  }
+  function abs(href){
+    try{ return new URL(href,location.href).href; }catch(e){ return href; }
+  }
+  function closest(el,sel){
+    while(el&&el!==document){
+      if(el.nodeType===1&&el.matches&&el.matches(sel)) return el;
+      el=el.parentNode;
+    }
+    return null;
+  }
+  /* 캡처 단계에서 읽기만 한다 — preventDefault/stopPropagation 없음 → 기존 동작 그대로 */
+  document.addEventListener('click',function(e){
+    var t=e.target;
+    if(!t||t.nodeType!==1) return;
+    var a=closest(t,'a[href]');
+    if(a){
+      if(a.hasAttribute('data-no-ga')) return;
+      var href=a.getAttribute('href')||'';
+      if(!href||href.charAt(0)==='#'||/^javascript:/i.test(href)) return;
+      fire(label(a),abs(href));
+      return;
+    }
+    var b=closest(t,'button,[role="button"],input[type="button"],input[type="submit"],label[for],summary');
+    if(!b||b.hasAttribute('data-no-ga')) return;
+    var name=label(b);
+    if(!name){
+      var it=b.querySelector('input[type="button"],input[type="submit"]');
+      name=it?(it.value||''):'';
+    }
+    var id=b.id||'';
+    fire(name,abs(id?'#'+id:'#'+((b.tagName||'').toLowerCase())));
+  },true);
+})();
+</script>
 </body>
 </html>
