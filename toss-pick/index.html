@@ -275,7 +275,7 @@ gtag('config','G-Y4NQ6HPEVG');
     <li>이 페이지의 상품 링크는 제휴(쉐어링크) 활동의 일환으로, 링크를 통한 구매 시 일정액의 수수료를 받을 수 있습니다.</li>
   </ul>
   <div class="gx-copy">
-    <button type="button" class="gx-btn" data-ga-label="핵심 요약 복사">📋 핵심 요약 복사</button>
+    <button type="button" class="gx-btn" data-no-link data-ga-label="핵심 요약 복사">📋 핵심 요약 복사</button>
     <p class="gx-hint">요약과 기준일·출처를 한 번에 복사합니다. 메모나 단톡방에 붙여 쓰세요.</p>
   </div>
   <p class="gx-basis"><b>2026-12-16 기준</b> · 출처: 토스쇼핑 파트너 운영 가이드(가격 관리·카탈로그), 토스쇼핑 서비스 이용약관</p>
@@ -418,14 +418,16 @@ gtag('config','G-Y4NQ6HPEVG');
     if(!t||t.nodeType!==1) return;
     var a=closest(t,'a[href]');
     if(a){
-      if(a.hasAttribute('data-no-ga')) return;
+      if(a.closest('[data-no-ga],[data-no-link]')) return;
       var href=a.getAttribute('href')||'';
       if(!href||href.charAt(0)==='#'||/^javascript:/i.test(href)) return;
       fire(label(a),abs(href));
       return;
     }
     var b=closest(t,'button,[role="button"],input[type="button"],input[type="submit"],label[for],summary');
-    if(!b||b.hasAttribute('data-no-ga')) return;
+    if(!b||b.closest('[data-no-ga],[data-no-link]')) return;
+    /* 복사 버튼은 link_click에서 빼고 copy_result로만 남긴다 */
+    if(b.id==='copyAll'||b.id==='copySummary'||/(^|\s|-)copy(\s|-|$)/.test(b.className||'')||b.getAttribute('onclick')==='copySummary()') return;
     var name=label(b);
     if(!name){
       var it=b.querySelector('input[type="button"],input[type="submit"]');

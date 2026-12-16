@@ -407,7 +407,7 @@ footer a:hover,footer a:focus-visible{text-decoration:underline}
     <li>계산은 전부 브라우저 안에서 하고, 결과는 집에서 쓰는 숟가락·컵에 따라 조금씩 달라집니다.</li>
   </ul>
   <div class="gx-copy">
-    <button type="button" class="gx-btn" data-ga-label="핵심 요약 복사">📋 핵심 요약 복사</button>
+    <button type="button" class="gx-btn" data-no-link data-ga-label="핵심 요약 복사">📋 핵심 요약 복사</button>
     <p class="gx-hint">요약과 기준일·출처를 한 번에 복사합니다. 메모나 단톡방에 붙여 쓰세요.</p>
   </div>
   <p class="gx-basis"><b>2026-12-16 기준</b> · 출처: 이 페이지에 적힌 한국 계량 기준(1컵 200ml·1큰술 15ml·1작은술 5ml) · 종이컵 용량과 소금 무게는 대략값</p>
@@ -526,14 +526,16 @@ calc();
     if(!t||t.nodeType!==1) return;
     var a=closest(t,'a[href]');
     if(a){
-      if(a.hasAttribute('data-no-ga')) return;
+      if(a.closest('[data-no-ga],[data-no-link]')) return;
       var href=a.getAttribute('href')||'';
       if(!href||href.charAt(0)==='#'||/^javascript:/i.test(href)) return;
       fire(label(a),abs(href));
       return;
     }
     var b=closest(t,'button,[role="button"],input[type="button"],input[type="submit"],label[for],summary');
-    if(!b||b.hasAttribute('data-no-ga')) return;
+    if(!b||b.closest('[data-no-ga],[data-no-link]')) return;
+    /* 복사 버튼은 link_click에서 빼고 copy_result로만 남긴다 */
+    if(b.id==='copyAll'||b.id==='copySummary'||/(^|\s|-)copy(\s|-|$)/.test(b.className||'')||b.getAttribute('onclick')==='copySummary()') return;
     var name=label(b);
     if(!name){
       var it=b.querySelector('input[type="button"],input[type="submit"]');
