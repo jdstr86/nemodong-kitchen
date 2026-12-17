@@ -534,6 +534,8 @@ calc();
     }
     var b=closest(t,'button,[role="button"],input[type="button"],input[type="submit"],label[for],summary');
     if(!b||b.closest('[data-no-ga],[data-no-link]')) return;
+    /* 복사 계열 버튼은 이름에 복사/copy가 있으면 link_click을 남기지 않는다 */
+    if(/(복사|copy)/i.test(label(b))) return;
     /* 복사 버튼은 link_click에서 빼고 copy_result로만 남긴다 */
     if(b.id==='copyAll'||b.id==='copySummary'||/(^|\s|-)copy(\s|-|$)/.test(b.className||'')||b.getAttribute('onclick')==='copySummary()') return;
     var name=label(b);
