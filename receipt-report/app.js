@@ -554,14 +554,14 @@
   var unlockBtn = $('#unlockBtn');
   unlockBtn.addEventListener('click', function () {
     unlockBtn.disabled = true;
-    unlockBtn.innerHTML = '<span class="spin"></span> 광고 확인 중…';
+    unlockBtn.innerHTML = '<span class="spin"></span> 여는 중…';
     setTimeout(function () {
       state.unlocked = true;
       unlockBtn.disabled = false;
       unlockBtn.innerHTML = '잠금 해제 완료 · 리포트 열림';
       $('#lockedCard').classList.add('hidden');
       renderReport();
-      toast('보상형 광고 시청 완료(데모) — 잠금 해제!');
+      toast('잠금 해제!');
       $('#report').scrollIntoView({ behavior: 'smooth', block: 'start' });
     }, 460);
   });
@@ -595,7 +595,7 @@
     $('#resetRow').classList.add('hidden');
     $('#preview').style.display = 'none';
     unlockBtn.disabled = false;
-    unlockBtn.innerHTML = '보상형 광고 보고 잠금 해제 <span class="demo-tag">데모</span>';
+    unlockBtn.innerHTML = '잠금 해제';
     sampleBtn.disabled = false;
     sampleBtn.innerHTML = sampleLabel;
     window.scrollTo({ top: 0, behavior: 'smooth' });

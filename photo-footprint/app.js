@@ -532,14 +532,14 @@
   var unlockBtn = $('#unlockBtn');
   unlockBtn.addEventListener('click', function () {
     unlockBtn.disabled = true;
-    unlockBtn.innerHTML = '<span class="spin"></span> 광고 확인 중…';
+    unlockBtn.innerHTML = '<span class="spin"></span> 여는 중…';
     setTimeout(function () {
       state.unlocked = true;
       unlockBtn.disabled = false;
       unlockBtn.innerHTML = '잠금 해제 완료 · 지도 열림';
       $('#lockedCard').classList.add('hidden');
       renderReport();
-      toast('보상형 광고 시청 완료(데모) — 지도 열림!');
+      toast('지도 열림!');
       $('#report').scrollIntoView({ behavior: 'smooth', block: 'start' });
     }, 460);
   });
@@ -572,7 +572,7 @@
     $('#preview').style.display = 'none';
     $('#prog').classList.add('hidden');
     unlockBtn.disabled = false;
-    unlockBtn.innerHTML = '보상형 광고 보고 지도 전체 열기 <span class="demo-tag">데모</span>';
+    unlockBtn.innerHTML = '지도 전체 열기';
     var mapEl = document.getElementById('map');
     mapEl.innerHTML = '';
     mapEl.removeAttribute('_leaflet_id');
