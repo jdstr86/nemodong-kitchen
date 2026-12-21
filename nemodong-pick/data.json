@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T00:16:42+09:00",
+  "updatedAt": "2026-12-22T01:04:18+09:00",
   "site": {
     "brand": "네모와 동글이",
     "title": "네모와 동글이의 오늘의 픽",
@@ -114,6 +114,26 @@
       "credit": "",
       "url": "https://tossminiapp.com/s/3tBxwbhe",
       "cta": "토스에서 열기",
+      "kind": "benefit"
+    },
+    {
+      "id": "app-photo-footprint",
+      "tabs": [
+        "deal"
+      ],
+      "title": "발자취 지도 · 사진 속 위치와 시각만으로 그리는 1년 여행 지도 (토스 미니앱)",
+      "reason": "사진 속 위치와 시각만으로 1년 여행·일상 발자취를 지도로 그려 주는 토스 미니앱 · 전 기능 무료에 사진은 서버로 보내지 않고 기기 안에서만 읽습니다 · 검은망고 무료 혜택 등록 기념으로 전용 링크가 열려 있어요",
+      "price": "무료",
+      "meta": "12/22 기준 · 전 기능 무료 · 사진은 서버로 전송되지 않음 · 검은망고 무료 혜택 등록 기념 · 링크를 누르면 검은망고 전용 혜택 페이지가 열림",
+      "tags": [
+        "#무료혜택"
+      ],
+      "badge": "무료",
+      "icon": "📍",
+      "iconLabel": "토스 미니앱",
+      "credit": "",
+      "url": "https://www.mangomarket.ai.kr/service/baljachui-map?ref=baljachui-map&utm_source=link&ref_user=Iw3QnuZXunXCx8vhBWZNpJyAUmk2",
+      "cta": "전용 혜택 보기",
       "kind": "benefit"
     },
     {
