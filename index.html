@@ -108,6 +108,14 @@ nav a.game-link:hover,nav a.game-link:focus-visible{background:var(--basil-stron
 .health-cta .cta-kicker{color:#5a3fc0}
 .health-cta .cta-btn{background:#6b4fd8;color:#ffffff}
 .health-cta:hover .cta-btn,.health-cta:focus-visible .cta-btn{background:#553bb0}
+.spend-cta{background:linear-gradient(135deg,#fff0e6,var(--basil-soft))}
+.spend-cta .cta-kicker{color:#b45309}
+.spend-cta .cta-btn{background:#d97706;color:#ffffff}
+.spend-cta:hover .cta-btn,.spend-cta:focus-visible .cta-btn{background:#b45309}
+.map-cta{background:linear-gradient(135deg,#e6f7f4,var(--basil-soft))}
+.map-cta .cta-kicker{color:#0f766e}
+.map-cta .cta-btn{background:#0d9488;color:#ffffff}
+.map-cta:hover .cta-btn,.map-cta:focus-visible .cta-btn{background:#0f766e}
 nav a.pick-link{display:inline-flex;align-items:center;gap:6px;color:var(--paper);background:var(--ink);border-color:var(--ink);font-weight:700}
 nav a.pick-link:hover,nav a.pick-link:focus-visible{background:var(--chili);border-color:var(--chili)}
 nav a.toss-link{display:inline-flex;align-items:center;gap:6px;color:#ffffff;background:#3182f6;border-color:#3182f6;font-weight:700}
@@ -224,9 +232,25 @@ footer a:hover,footer a:focus-visible{text-decoration:underline}
     </span>
     <span class="cta-btn">판독해 보기</span>
   </a>
+  <a class="game-cta spend-cta" href="./receipt-report/">
+    <span class="cta-text">
+      <span class="cta-kicker">가계부 · 소비 리포트</span>
+      <span class="cta-title">🧾 흑역사 영수증</span>
+      <span class="cta-desc">카드·은행 내역으로 올해 배달·쇼핑 지출 확인</span>
+    </span>
+    <span class="cta-btn">만들어 보기</span>
+  </a>
+  <a class="game-cta map-cta" href="./photo-footprint/">
+    <span class="cta-text">
+      <span class="cta-kicker">사진 · 발자취 지도</span>
+      <span class="cta-title">📍 내 여행 추억 지도</span>
+      <span class="cta-desc">폰 사진의 위치·시각만 읽어 1년 발자취를 지도로</span>
+    </span>
+    <span class="cta-btn">지도 그려보기</span>
+  </a>
   </div>
   <nav aria-label="바로가기">
-    <a class="hub-link" href="https://jdstr86.github.io/" target="_blank" rel="noopener">🏠 전체 링크 허브</a><a class="pick-link" href="./nemodong-pick/">오늘의 픽</a><a class="toss-link" href="./toss-pick/">🪙 토스 픽</a><a class="health-link" href="./health-check/">💊 호구방지 판독기</a><a class="game-link" href="./nemo-dongle-game/"><svg class="fish" viewBox="0 0 24 16" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M8 2.6c-3.9 0-6.6 2.2-6.6 5.4s2.7 5.4 6.6 5.4c3.9 0 6.6-2.2 6.6-5.4S11.9 2.6 8 2.6zm-2.4 3.6a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5z"/><path fill="currentColor" d="M14.1 8 21.6 3.4v9.2z"/></svg>붕어빵 게임</a><a href="#basic">먼저 알아두기</a><a href="#measure">숟가락 계산</a><a href="#serve">인분 늘리기</a><a href="#rice">밥물</a><a href="#salt">국 간</a><a href="#pasta">파스타</a><a href="#jeon">전 반죽</a><a href="#bread">빵 반죽</a><a href="#meat">고기</a><a href="#egg">계란</a><a href="#oven">오븐 온도</a><a href="#work">하는 일</a>
+    <a class="hub-link" href="https://jdstr86.github.io/" target="_blank" rel="noopener">🏠 전체 링크 허브</a><a class="pick-link" href="./nemodong-pick/">오늘의 픽</a><a class="toss-link" href="./toss-pick/">🪙 토스 픽</a><a class="health-link" href="./health-check/">💊 호구방지 판독기</a><a href="./receipt-report/">🧾 흑역사 영수증</a><a href="./photo-footprint/">📍 발자취 지도</a><a class="game-link" href="./nemo-dongle-game/"><svg class="fish" viewBox="0 0 24 16" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M8 2.6c-3.9 0-6.6 2.2-6.6 5.4s2.7 5.4 6.6 5.4c3.9 0 6.6-2.2 6.6-5.4S11.9 2.6 8 2.6zm-2.4 3.6a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5z"/><path fill="currentColor" d="M14.1 8 21.6 3.4v9.2z"/></svg>붕어빵 게임</a><a href="#basic">먼저 알아두기</a><a href="#measure">숟가락 계산</a><a href="#serve">인분 늘리기</a><a href="#rice">밥물</a><a href="#salt">국 간</a><a href="#pasta">파스타</a><a href="#jeon">전 반죽</a><a href="#bread">빵 반죽</a><a href="#meat">고기</a><a href="#egg">계란</a><a href="#oven">오븐 온도</a><a href="#work">하는 일</a>
   </nav>
 </header>
 
@@ -415,7 +439,7 @@ footer a:hover,footer a:focus-visible{text-decoration:underline}
     <a href="/kitchen/"><b>부엌 허브</b> — 계량·인분 계산기와 소비 가이드를 한 화면에</a>
     <a href="/"><b>짤랑이 머니</b> — 오늘 마감·중고 적정가·연말정산·설 예산까지 돈 도구 일곱 가지</a>
   </div>
-  <a class="gx-nl" href="https://geunyang-ai.beehiiv.com/subscribe" target="_blank" rel="noopener"><b>AI 실전노트</b> — 요리하면서 바로 쓰는 계량·절약 계산, 매일 한 편 →</a>
+  <a class="gx-nl" href="https://geunyang-ai.beehiiv.com/subscribe?utm_source=nemodong-kitchen&amp;utm_medium=web&amp;utm_campaign=crosslink" target="_blank" rel="noopener"><b>AI 실전노트</b> — 요리하면서 바로 쓰는 계량·절약 계산, 매일 한 편 →</a>
 </section>
 
 <footer>
