@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T15:45:00+09:00",
+  "updatedAt": "2026-12-22T00:16:42+09:00",
   "site": {
     "brand": "네모와 동글이",
     "title": "네모와 동글이의 오늘의 픽",
@@ -101,9 +101,9 @@
         "deal"
       ],
       "title": "연말 결산 · 흑역사 영수증 (토스 미니앱)",
-      "reason": "올해 카드·은행 이용내역 CSV를 올리면 배달·쇼핑 지출과 야식 비중, 가맹점 TOP5를 영수증 한 장으로 보여줍니다 · 파일은 서버로 보내지 않고 브라우저 안에서만 계산해요 · 카드·배달 명세서 CSV가 있어야 내 결과가 나오고 샘플 명세서로 먼저 체험할 수 있습니다",
+      "reason": "연말 결산 시즌에 올해 카드·은행 이용내역 CSV를 올리면 배달·쇼핑 지출과 야식 비중, 가맹점 TOP5를 영수증 한 장으로 보여줍니다 · 파일은 서버로 보내지 않고 브라우저 안에서만 계산해요 · 카드·배달 명세서 CSV가 있어야 내 결과가 나오고 샘플 명세서로 먼저 체험할 수 있습니다",
       "price": "무료",
-      "meta": "링크를 누르면 토스 앱에서 바로 열림 · PC는 토스 홈으로 · 명세서 CSV 업로드 필요",
+      "meta": "12/22 기준 · 링크를 누르면 토스 앱에서 바로 열림 · PC는 토스 홈으로 · 명세서 CSV 업로드 필요",
       "tags": [
         "#무료혜택",
         "#연말정산"
@@ -121,20 +121,19 @@
       "tabs": [
         "pick"
       ],
-      "title": "결정 직전 딱 1개 · 코멧 홈 차렵이불+패드+베개커버 세트",
-      "reason": "원룸 이불 세트를 고르면 2만원대와 8만원대 사이에서 갈리는데, 이불·패드·베개커버 3종이 2만원대이고 상품평이 2만 5천개가 넘어 이 세트로 정리했습니다 · 코코베딩은 로켓배송이 아니고 13만원대, 보넬라는 순면이라 12월에 서늘해 뺐습니다 · 단점은 한겨울 한파엔 얇아서 담요가 하나 더 필요하고 베개커버도 얇은 편입니다",
-      "price": "20,890원 (71% 할인)",
-      "meta": "정가 72,900원 · 상품평 25,691개 · 평점 4.7 · 로켓배송 · 한 달간 4,000명 이상 구매",
+      "title": "결정 직전 딱 1개 · 필립스 2000 시리즈 보이는 에어프라이어 4.2L",
+      "reason": "1~2인 가구 8만원대 에어프라이어를 고르면 3만원대 보급형은 안쪽이 안 보여 매번 바스켓을 빼봐야 하고, 6만원대 인기 모델은 다이얼 방식이라 남은 시간이 안 보이고 째깍 소리가 신경 쓰여서 뺐습니다 · 투명 조리창으로 굽는 상태가 보이고 디지털 터치로 온도·시간을 맞추는 이 모델로 정리했습니다 · 단점은 4.2L라 대가족이 한꺼번에 많이 굽기엔 작고 1~2인용에 맞는 크기입니다",
+      "price": "84,350원 (57% 할인)",
+      "meta": "정가 199,300원 · 리뷰 1,270개 · 평점 4.8 · 로켓배송 · 12/20 확인가",
       "tags": [
-        "#자취필수템",
-        "#난방비절약"
+        "#자취필수템"
       ],
       "badge": "오늘의 1픽",
-      "img": "assets/img/bedding.jpg",
+      "img": "assets/img/airfryer.png",
       "imgFit": "contain",
-      "alt": "코멧 홈 차렵이불 세트 차콜그레이 상품컷",
+      "alt": "필립스 2000 시리즈 보이는 에어프라이어 4.2L 상품컷",
       "credit": "상품 이미지 쿠팡",
-      "url": "https://link.coupang.com/a/jukf335Pbw",
+      "url": "https://link.coupang.com/a/jCPf5F8U4i",
       "cta": "쿠팡에서 보기",
       "kind": "product"
     },
@@ -203,235 +202,46 @@
       "kind": "shop"
     },
     {
-      "id": "deal-nculture",
       "tabs": [
         "deal"
       ],
-      "title": "2026 지역N문화 만족도 조사 이벤트",
-      "reason": "구글폼 설문 한 장 · 카톡 선물하기 3만원권 10명과 이디야 아메리카노 100명",
-      "price": "카톡 3만원권 10명 · 아메리카노 100명",
-      "meta": "발표 12/18 · 만 14세 이상",
       "tags": [
         "#무료응모"
       ],
-      "badge": "D-8",
-      "deadline": "2026-12-16",
-      "icon": "☕",
-      "iconLabel": "무료 설문",
       "credit": "",
-      "url": "https://forms.gle/muEPYC9Xp81wTVfB8",
       "cta": "설문 열기",
-      "kind": "giveaway"
+      "kind": "giveaway",
+      "id": "give-kca-innovation",
+      "title": "한국소비자원 KCA 혁신과제 국민체감도 조사",
+      "reason": "소비자원이 올해 추진한 혁신과제가 도움이 되는지 1~5점으로 답하는 설문 · 디지털 온누리상품권 2만원권 60명 추첨 · 7페이지 38문항으로 길지만 경품이 큽니다",
+      "price": "온누리상품권 2만원 60명",
+      "meta": "12/23 24:00까지 · 7페이지 38문항 · 당첨자 개별 연락",
+      "badge": "무료 설문",
+      "deadline": "2026-12-23",
+      "icon": "🛒",
+      "iconLabel": "소비자원 설문",
+      "url": "https://form.naver.com/response/78Jo0sCkMwQ"
     },
     {
-      "id": "give-mois-goodprice",
       "tabs": [
         "deal"
       ],
-      "title": "행안부 착한가격업소 만족도 조사",
-      "reason": "40문항 5~7분 · 편의점 5,000원 100명과 우수 의견 3명 1만원",
-      "price": "편의점 5,000원 100명 · 아이스크림 1만원 3명",
-      "meta": "발표 12월 중 · 착한가격업소 누리집",
       "tags": [
         "#무료응모"
       ],
-      "badge": "D-8",
-      "deadline": "2026-12-16",
-      "icon": "🧾",
-      "iconLabel": "무료 설문",
       "credit": "",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSc99EdUa6fRDl_CaspD-U_s2aanCI6pKRCewkIMXSikVtxFAQ/viewform",
       "cta": "설문 열기",
-      "kind": "giveaway"
-    },
-    {
-      "id": "give-busan-port-quiz",
-      "tabs": [
-        "deal"
-      ],
-      "title": "부산항 10대 성과 대국민 투표 (부산항만공사)",
-      "reason": "15개 성과 중 3개만 고르면 끝 · 커피 기프티콘 100명",
-      "price": "커피 기프티콘 100명",
-      "meta": "12/16 23:59까지 · 추첨·발송 12/21",
-      "tags": [
-        "#무료응모"
-      ],
-      "badge": "무료 투표",
-      "deadline": "2026-12-16",
-      "icon": "🚢",
-      "iconLabel": "무료 투표",
-      "credit": "",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdCVtpL0UHIppmQTRVuVyz4v3RgSk8lBS0HICWlIVL49G47-Q/viewform",
-      "cta": "투표하기",
-      "kind": "giveaway"
-    },
-    {
-      "id": "give-archive-quiz",
-      "tabs": [
-        "deal"
-      ],
-      "title": "기록 속 정답찾기 + 국가기록포털 만족도 조사 (국가기록원)",
-      "reason": "국가기록원 기록물 검색으로 정답 2개를 찾고 만족도 8문항에 답하면 끝 · 커피쿠폰 1만원 120명 추첨 · 이름과 연락처만 넣습니다",
-      "price": "커피쿠폰 1만원 120명",
-      "meta": "오늘 23시 59분까지 · 발표 12/18 예정 · 네이버폼 로그인 없이",
-      "tags": [
-        "#무료응모"
-      ],
-      "badge": "무료 퀴즈",
-      "deadline": "2026-12-16",
+      "kind": "giveaway",
+      "id": "give-kca-national",
+      "title": "한국소비자원 KCA 국정과제 국민체감도 조사",
+      "reason": "국정과제 8개 중 알고 있는 과제를 고르고 체감도를 답하는 2페이지 17문항 설문 · 디지털 온누리상품권 2만원권 50명 추첨 · 혁신과제 설문과 함께 해도 경품은 한 건만 줍니다",
+      "price": "온누리상품권 2만원 50명",
+      "meta": "12/23 24:00까지 · 2페이지 17문항 · 당첨자 개별 연락",
+      "badge": "무료 설문",
+      "deadline": "2026-12-23",
       "icon": "🏛️",
-      "iconLabel": "국가기록원 퀴즈",
-      "credit": "",
-      "url": "https://form.naver.com/response/I9wrveCUrHM",
-      "cta": "정답 넣기",
-      "kind": "giveaway"
-    },
-    {
-      "id": "give-acrc-homepage",
-      "tabs": [
-        "deal"
-      ],
-      "title": "국민권익위 대표 홈페이지 만족도 조사",
-      "reason": "12문항 3분 · 모바일 상품권 5,000원 50명",
-      "price": "모바일 상품권 5,000원 50명",
-      "meta": "12/17 23:59까지 · 발표 홈페이지 공지",
-      "tags": [
-        "#무료응모"
-      ],
-      "badge": "D-9",
-      "deadline": "2026-12-17",
-      "icon": "⚖️",
-      "iconLabel": "무료 설문",
-      "credit": "",
-      "url": "https://www.acrc.go.kr/survey/surveyVote.es?qsnId=202600006",
-      "cta": "설문 열기",
-      "kind": "giveaway"
-    },
-    {
-      "id": "give-korad-survey",
-      "tabs": [
-        "deal"
-      ],
-      "title": "원자력환경공단 누리집 만족도 조사",
-      "reason": "10쪽 3~5분이면 끝 · 투썸플레이스 아메리카노 100명",
-      "price": "투썸 아메리카노 100명",
-      "meta": "12/19 00:00 마감 · 발표 개별 연락",
-      "tags": [
-        "#무료응모"
-      ],
-      "badge": "무료응모",
-      "deadline": "2026-12-18",
-      "icon": "⚛️",
-      "iconLabel": "무료 설문",
-      "credit": "",
-      "url": "https://form.naver.com/response/F4WAPuqiNFq",
-      "cta": "설문 열기",
-      "kind": "giveaway"
-    },
-    {
-      "id": "give-cbitv-survey",
-      "tabs": [
-        "deal"
-      ],
-      "title": "2026년 충북인터넷방송 만족도 설문",
-      "reason": "21문항 중 방문한 적 없음 선택지가 있어 처음 이용자도 그대로 답할 수 있습니다 · 모바일 상품권 1만원 200명 추첨 · 이름·휴대전화만 남깁니다",
-      "price": "모바일 상품권 1만원 200명",
-      "meta": "12/18까지 · 발표 12/22 · 충북인터넷방송 홈페이지",
-      "tags": [
-        "#무료응모"
-      ],
-      "badge": "무료 설문",
-      "deadline": "2026-12-18",
-      "icon": "📺",
-      "iconLabel": "충북인터넷방송",
-      "credit": "",
-      "url": "https://itv.chungbuk.go.kr/www/addQestnarRspnsWebView.do?key=15&qestnarGroupNo=2&qestnarNo=32&pageUnit=10&pageIndex=1&searchCnd=all&searchKrwd=",
-      "cta": "설문 열기",
-      "kind": "giveaway"
-    },
-    {
-      "id": "give-hana-etf-quiz",
-      "tabs": [
-        "deal"
-      ],
-      "title": "1Q 200커버드콜액티브 ETF 신규상장 퀴즈 (하나자산운용)",
-      "reason": "빈칸 두 개만 채우면 끝 · 이디야 딸기주스 100명",
-      "price": "이디야 딸기주스 100명",
-      "meta": "12/20까지 · 발표 2027-01-08",
-      "tags": [
-        "#무료응모"
-      ],
-      "badge": "무료 퀴즈",
-      "deadline": "2026-12-20",
-      "icon": "📈",
-      "iconLabel": "무료 퀴즈",
-      "credit": "",
-      "url": "https://form.naver.com/response/BHYVR6InSQX",
-      "cta": "퀴즈 풀기",
-      "kind": "giveaway"
-    },
-    {
-      "id": "give-jobworld",
-      "tabs": [
-        "deal"
-      ],
-      "title": "한국잡월드 2026년 누리집 만족도 조사",
-      "reason": "회원이 아니어도 4페이지면 끝 · 올리브영 모바일상품권 2만원 30명 · 당첨은 12/23 개별 연락",
-      "price": "올리브영 모바일상품권 2만원 30명",
-      "meta": "12/20까지 · 로그인 없이 구글폼 · 이름·휴대전화만",
-      "tags": [
-        "#무료응모"
-      ],
-      "badge": "무료 설문",
-      "deadline": "2026-12-20",
-      "icon": "🎟️",
-      "iconLabel": "직업체험관 설문",
-      "credit": "",
-      "url": "https://forms.gle/MuyeYMAJNfoFamU7",
-      "cta": "설문 열기",
-      "kind": "giveaway"
-    },
-    {
-      "id": "give-eohang-survey",
-      "tabs": [
-        "deal"
-      ],
-      "title": "국가어항 인식도 설문조사 (해양수산부·한국어촌어항공단)",
-      "reason": "3분이면 끝나는 인식도 설문 11문항 · 모바일 커피쿠폰 35명 · 로그인 없이 이름·연락처로 응모합니다",
-      "price": "모바일 커피쿠폰 35명",
-      "meta": "12/20 18시까지 · 발표 12/27 · 연락처로 발송, 미당첨자는 별도 연락 없음",
-      "tags": [
-        "#무료응모"
-      ],
-      "badge": "무료 설문",
-      "deadline": "2026-12-20",
-      "icon": "🌊",
-      "iconLabel": "국가어항 설문",
-      "credit": "",
-      "url": "https://form.naver.com/response/4NCnNLpiDSS",
-      "cta": "설문 열기",
-      "kind": "giveaway"
-    },
-    {
-      "id": "give-daedeok-quiz",
-      "tabs": [
-        "deal"
-      ],
-      "title": "대덕라이프 12월호 십자말풀이 (대전 대덕구 소식지)",
-      "reason": "12월호를 읽고 12칸 정답만 채우면 끝 · 맞힌 사람 중 추첨해 기프티콘 · 1인 1회",
-      "price": "기프티콘 추첨 (인원 미기재)",
-      "meta": "12/20 23시 30분까지 · 이름·연락처만 · 당첨은 개별 문자",
-      "tags": [
-        "#무료응모"
-      ],
-      "badge": "무료 퀴즈",
-      "deadline": "2026-12-20",
-      "icon": "🧩",
-      "iconLabel": "십자말풀이",
-      "credit": "",
-      "url": "https://form.naver.com/response/6bPFs7yGQOI",
-      "cta": "정답 넣기",
-      "kind": "giveaway"
+      "iconLabel": "소비자원 설문",
+      "url": "https://form.naver.com/response/IT7o18tHJUg"
     },
     {
       "id": "give-mpb-mvp",
@@ -455,6 +265,48 @@
       "kind": "giveaway"
     },
     {
+      "tabs": [
+        "deal"
+      ],
+      "tags": [
+        "#무료응모"
+      ],
+      "credit": "",
+      "cta": "설문 열기",
+      "kind": "giveaway",
+      "id": "give-kyeongryun-brand",
+      "title": "2026 경륜·경정 브랜드 공감도 조사 (국민체육진흥공단)",
+      "reason": "경륜·경정을 이용해 본 적이 없어도 답할 수 있는 5페이지 20문항 조사 · 네이버페이 포인트 5,000원 200명 추첨 · 참여 제한 없이 로그인 없이 응답합니다",
+      "price": "네이버페이 5,000원 200명",
+      "meta": "12/24까지 · 발표 12/30 · 네이버폼",
+      "badge": "무료 설문",
+      "deadline": "2026-12-24",
+      "icon": "🚴",
+      "iconLabel": "경륜경정 설문",
+      "url": "https://form.naver.com/response/JrXZLp8092S"
+    },
+    {
+      "tabs": [
+        "deal"
+      ],
+      "tags": [
+        "#무료응모"
+      ],
+      "credit": "",
+      "cta": "참여하기",
+      "kind": "giveaway",
+      "id": "give-sh-integrity",
+      "title": "SH 청렴일보 · 도전! 시민 팩트체커 (서울주택도시개발공사)",
+      "reason": "청렴 퀴즈 3문항과 정책투표, 2027년 청렴 의견 한 줄을 남기는 이벤트 · 메가커피 카페라떼 기프티콘 100명 추첨 · 로그인 없이 이름과 휴대전화만 넣습니다",
+      "price": "메가커피 카페라떼 100명",
+      "meta": "12/24 18:00까지 · 12/10~12/24 · 네이버폼",
+      "badge": "무료 퀴즈",
+      "deadline": "2026-12-24",
+      "icon": "🕵️",
+      "iconLabel": "SH 팩트체커",
+      "url": "https://form.naver.com/response/IMG7wP92VsG"
+    },
+    {
       "id": "give-donghak-nokdukkot",
       "tabs": [
         "deal"
@@ -476,6 +328,90 @@
       "kind": "giveaway"
     },
     {
+      "tabs": [
+        "deal"
+      ],
+      "tags": [
+        "#무료응모"
+      ],
+      "credit": "",
+      "cta": "설문 열기",
+      "kind": "giveaway",
+      "id": "give-wonwindow-survey",
+      "title": "원-윈도우 홈페이지 만족도 설문조사 (행안부·NIA)",
+      "reason": "국가데이터통합플랫폼 원-윈도우 홈페이지를 둘러보고 답하는 만족도 설문 · 추첨으로 모바일 상품권 5,000원 100명 · 로그인 없이 구글폼으로 10분 안에 끝납니다",
+      "price": "모바일 상품권 5,000원 100명",
+      "meta": "12/27까지 · 설문기간 12/9~12/27 · 문의 ys@nia.or.kr",
+      "badge": "무료 설문",
+      "deadline": "2026-12-27",
+      "icon": "🧭",
+      "iconLabel": "원-윈도우 설문",
+      "url": "https://forms.gle/1bMQJ13RPqagvbxS8"
+    },
+    {
+      "tabs": [
+        "deal"
+      ],
+      "tags": [
+        "#무료응모"
+      ],
+      "credit": "",
+      "cta": "투표하기",
+      "kind": "giveaway",
+      "id": "give-busan-best-vote",
+      "title": "부산경제진흥원 2026 BEST 지원사업 투표 이벤트",
+      "reason": "올 한 해 9개 지원사업 중 인상 깊은 사업을 고르고 응원 한 줄을 남기는 투표 · 투썸플레이스 뉴욕치즈 피스+아메리카노 R 2잔 20명 · 결과는 입력한 이메일로 12/29 개별 발송",
+      "price": "투썸 뉴욕치즈 피스+아메리카노 2잔 20명",
+      "meta": "12/27까지 · 1인 1회 · 네이버폼",
+      "badge": "무료 투표",
+      "deadline": "2026-12-27",
+      "icon": "🏆",
+      "iconLabel": "부산 BEST 투표",
+      "url": "https://form.naver.com/response/ACscBoq8Alf"
+    },
+    {
+      "tabs": [
+        "deal"
+      ],
+      "tags": [
+        "#무료응모"
+      ],
+      "credit": "",
+      "cta": "설문 열기",
+      "kind": "giveaway",
+      "id": "give-mfds-drugsafe",
+      "title": "마약류 오남용 예방 정보시스템 만족도 조사 (식약처·한국의약품안전관리원)",
+      "reason": "마약청정 누리집을 한 번 열어 보고 1페이지로 답하는 만족도 조사 · 3,000원 상당 기프티콘 40명 추첨 · 이용해 본 적 없는 메뉴는 '이용한 적 없다'로 골라도 됩니다",
+      "price": "기프티콘 3,000원 40명",
+      "meta": "12/27까지 · 왈라 설문 · 휴대폰 번호만 입력",
+      "badge": "무료 설문",
+      "deadline": "2026-12-27",
+      "icon": "💊",
+      "iconLabel": "마약청정 설문",
+      "url": "https://form.drugsafe.or.kr/v/lPACrd9aG38LAVw86CJQ"
+    },
+    {
+      "tabs": [
+        "deal"
+      ],
+      "tags": [
+        "#무료응모"
+      ],
+      "credit": "",
+      "cta": "설문 열기",
+      "kind": "giveaway",
+      "id": "give-gangnam-culture",
+      "title": "강남문화재단 12월 홍보 이벤트 만족도 조사",
+      "reason": "재단 채널을 구독하지 않았어도 답할 수 있는 4페이지 13문항 설문 · 모바일 기프티콘 추첨(인원 미기재) · 발표 12/28 개별 연락 · 서울 외 타 지역 거주자 선택지도 있습니다",
+      "price": "모바일 기프티콘 추첨",
+      "meta": "12/27 23:30까지 · 4페이지 13문항 · 네이버폼",
+      "badge": "무료 설문",
+      "deadline": "2026-12-27",
+      "icon": "🎭",
+      "iconLabel": "강남문화재단 설문",
+      "url": "https://form.naver.com/response/JWE3vkc5d1B"
+    },
+    {
       "id": "give-kwdi-quiz",
       "tabs": [
         "deal"
@@ -495,6 +431,70 @@
       "url": "https://gsis.kwdi.re.kr/gsis/kr/event/EventView.html",
       "cta": "퀴즈 풀기",
       "kind": "giveaway"
+    },
+    {
+      "tabs": [
+        "deal"
+      ],
+      "tags": [
+        "#무료응모"
+      ],
+      "credit": "",
+      "cta": "투표하기",
+      "kind": "giveaway",
+      "id": "give-korail-best-vote",
+      "title": "2026 코레일 베스트 서비스 국민투표",
+      "reason": "10개 서비스 중 3개를 고르는 2분짜리 투표 · 아메리카노 1잔 500명 추첨 · 로그인 없이 이름·휴대폰만 넣습니다",
+      "price": "아메리카노 1잔 500명",
+      "meta": "12/31 14:00까지 · 발표 2027-01-08 · 네이버폼",
+      "badge": "무료 투표",
+      "deadline": "2026-12-31",
+      "icon": "🚄",
+      "iconLabel": "코레일 투표",
+      "url": "https://form.naver.com/response/1sMoU0ZbSt3"
+    },
+    {
+      "tabs": [
+        "deal"
+      ],
+      "tags": [
+        "#무료응모"
+      ],
+      "credit": "",
+      "cta": "설문 열기",
+      "kind": "giveaway",
+      "id": "give-national-normalization",
+      "title": "국가정상화 프로젝트 캠페인 만족도 조사 (대한민국 정부)",
+      "reason": "영상 3편을 보고 29문항에 답하는 만족도 조사 · 장보기 상품권 1만원 5명과 문화 상품권 5천원 20명, 편의점 2천원 175명까지 200명 추첨 · 당첨자는 2027-01-08 연락처로 개별 안내",
+      "price": "상품권·편의점 2천원 200명",
+      "meta": "12/31까지 · 5페이지 29문항 · 네이버폼",
+      "badge": "무료 설문",
+      "deadline": "2026-12-31",
+      "icon": "📺",
+      "iconLabel": "국가정상화 설문",
+      "url": "https://form.naver.com/response/ELzF1DEjgGU"
+    },
+    {
+      "id": "money-detailpage-support",
+      "tabs": [
+        "deal"
+      ],
+      "title": "상세페이지·콘텐츠 제작 지원 6차 12/23 13:00 마감",
+      "reason": "온라인에서 파는 소상공인 상품 사진 15컷 이상과 홍보영상을 지원합니다 · 상세페이지는 정부지원 160만 2,000원(자부담·부가세 35만 6,000원), 콘텐츠 제작은 234만 9,000원(52만 2,000원) · 판판대로 온라인 접수",
+      "price": "정부지원 160만~234만원",
+      "meta": "12/23 13:00까지 · 상세페이지 35개사 내외 · 콘텐츠 20개사 내외 · 8개 판로 사업 합산 연간 600만원 한도",
+      "tags": [
+        "#돈되는정보",
+        "#마감임박"
+      ],
+      "badge": "D-1",
+      "deadline": "2026-12-23",
+      "icon": "🧾",
+      "iconLabel": "소상공인 지원",
+      "credit": "",
+      "url": "https://bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128365",
+      "cta": "공고 보기",
+      "kind": "benefit"
     },
     {
       "id": "money-energy-voucher",
@@ -540,6 +540,29 @@
       "credit": "",
       "url": "https://www.fss.or.kr/fss/lifeplan/lifeplanIndex/index.do?menuNo=201101",
       "cta": "내 연금 조회",
+      "kind": "benefit"
+    },
+    {
+      "id": "money-sbiz-voucher",
+      "tabs": [
+        "deal"
+      ],
+      "title": "소상공인 경영안정 바우처 25만원 12/31 18시 마감",
+      "reason": "2025년 연매출 0원 초과~1억 400만원 미만인 영업 중 소상공인에게 사업체당 25만원 바우처 · 공과금·4대보험료·차량연료비·전통시장 화재공제료에 쓰고 사용기한은 2027-02-26까지 · 예산 소진 시 조기 마감될 수 있습니다",
+      "price": "사업체당 25만원",
+      "meta": "12/31 18:00까지 · 소상공인24·전용 사이트 온라인 접수 · 문의 1533-0600",
+      "tags": [
+        "#돈되는정보",
+        "#현금환급",
+        "#마감임박"
+      ],
+      "badge": "D-9",
+      "deadline": "2026-12-31",
+      "icon": "💳",
+      "iconLabel": "소상공인 바우처",
+      "credit": "",
+      "url": "https://www.sbiz24.kr",
+      "cta": "신청 사이트",
       "kind": "benefit"
     },
     {
@@ -849,6 +872,68 @@
       "kind": "product"
     },
     {
+      "tabs": [
+        "deal"
+      ],
+      "tags": [
+        "#특가"
+      ],
+      "credit": "상품 이미지 쿠팡",
+      "cta": "쿠팡에서 보기",
+      "kind": "product",
+      "id": "pick-homria",
+      "title": "홈리아 BLDC 무선 진공청소기 HA-330w (화이트)",
+      "reason": "거치대가 붙은 무선 스틱 청소기 · 27% 할인한 10만원대에 별점 4.8·후기 1만 4천개가 넘고 한 달 3,000명 이상이 구매한 모델입니다",
+      "price": "107,820원",
+      "meta": "정가 147,800원 · 후기 14,179개 · 평점 4.8 · 로켓배송 · 12/16 확인가",
+      "badge": "리뷰 1.4만",
+      "img": "assets/img/homria.jpg",
+      "alt": "홈리아 BLDC 무선 청소기 화이트 상품컷",
+      "url": "https://link.coupang.com/a/jwQoDMHSq4"
+    },
+    {
+      "tabs": [
+        "deal"
+      ],
+      "tags": [
+        "#특가",
+        "#부모님과"
+      ],
+      "credit": "상품 이미지 쿠팡",
+      "cta": "쿠팡에서 보기",
+      "kind": "product",
+      "id": "pick-hanil-pad",
+      "title": "Hanil 온열 찜질기 블랙 레귤러 HP-3560B (60×35cm)",
+      "reason": "배나 허리에 걸치는 60×35cm 온열 찜질기 · 4단계 온도 조절에 30분부터 8시간 타이머까지 들어 있고 73% 할인한 3만원대입니다 · 다만 유선이라 콘센트 근처에서만 쓰고 커버는 건조기 사용이 안 됩니다",
+      "price": "33,900원",
+      "meta": "정가 129,000원 · 리뷰 4,648개 · 평점 4.5 · 로켓배송 · 12/19 골드박스가",
+      "badge": "리뷰 4.6천",
+      "img": "assets/img/hanil-pad.jpg",
+      "alt": "Hanil 온열 찜질기 블랙 레귤러 상품컷",
+      "url": "https://link.coupang.com/a/jA7E4NS8my"
+    },
+    {
+      "tabs": [
+        "deal"
+      ],
+      "tags": [
+        "#특가"
+      ],
+      "credit": "상품 이미지 쿠팡",
+      "cta": "쿠팡에서 보기",
+      "kind": "product",
+      "id": "pick-airfryer",
+      "title": "필립스 2000 시리즈 보이는 에어프라이어 4.2L (NA220/00 블랙)",
+      "reason": "투명 조리창으로 굽기 상태가 보이고 디지털 터치로 온도·시간을 맞추는 4.2L 에어프라이어 · 57% 할인한 8만원대 초반이고 리뷰 1,270개·평점 4.8이라 기본기는 검증됐습니다 · 대가족이 한꺼번에 굽기엔 작은 1~2인용 크기입니다",
+      "price": "84,350원",
+      "meta": "정가 199,300원 · 리뷰 1,270개 · 평점 4.8 · 로켓배송 · 12/20 확인가",
+      "badge": "리뷰 1.3천",
+      "img": "assets/img/airfryer.png",
+      "imgFit": "contain",
+      "alt": "필립스 2000 시리즈 보이는 에어프라이어 4.2L 상품컷",
+      "url": "https://link.coupang.com/a/jCPf5F8U4i"
+    },
+    {
       "id": "deal-120se-health-post",
       "tabs": [
         "food"
@@ -867,49 +952,6 @@
       "url": "https://cafe.daangn.com/120sekkaji-geon/posts/daD9vOaP",
       "cta": "글 보기",
       "kind": "benefit"
-    },
-    {
-      "id": "give-gwangju-env-webzine",
-      "tabs": [
-        "food"
-      ],
-      "title": "광주환경공단 웹진 '함께 green 광주' 고객 만족도 조사",
-      "reason": "8문항 설문으로 웹진 개선 의견을 묻습니다 · 구독하지 않아도 응답할 수 있어요 · 모바일 커피쿠폰 40명 추첨 · 문의 광주환경공단 시민소통팀 062-603-5272",
-      "price": "모바일 커피쿠폰 40명",
-      "meta": "12/19까지 · 발표 12/23 · 구글폼 로그인 없이",
-      "tags": [
-        "#광주혜택"
-      ],
-      "badge": "무료 설문",
-      "deadline": "2026-12-19",
-      "icon": "🌿",
-      "iconLabel": "광주 설문",
-      "credit": "",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLScI7sdMZ9F9cwUbOLk0XOLB9KFsLIz9JpUIKHdvoY1fS7m1NA/viewform",
-      "cta": "설문 열기",
-      "kind": "giveaway"
-    },
-    {
-      "id": "give-bukgu-policy-quiz45",
-      "tabs": [
-        "food"
-      ],
-      "title": "북구 제45회 정책퀴즈 (연말연시 이벤트)",
-      "reason": "정답을 맞히는 퀴즈가 아니라 2027년 소원이나 소중한 사람에게 전할 한마디를 적는 주관식입니다 · 성명과 휴대폰만 넣으면 응모 끝 · 당첨자는 12/22 정책퀴즈 당첨자발표 게시판에 올라옵니다",
-      "price": "경품·인원 미표기",
-      "meta": "12/14~12/20 · 12월 당첨자는 12월 중 경품 발송",
-      "tags": [
-        "#광주혜택",
-        "#북구"
-      ],
-      "badge": "무료 퀴즈",
-      "deadline": "2026-12-20",
-      "icon": "🎯",
-      "iconLabel": "북구 정책퀴즈",
-      "credit": "",
-      "url": "https://bukgu.gwangju.kr/policyQuizForm.es?mid=a10202140100&pq_seq=290",
-      "cta": "참여하기",
-      "kind": "giveaway"
     },
     {
       "id": "deal-wb-health-db",
@@ -1081,6 +1123,161 @@
       "kind": "benefit",
       "region": "북구",
       "iconLabel": "겨울 산책"
+    },
+    {
+      "tabs": [
+        "food"
+      ],
+      "tags": [
+        "#광주혜택"
+      ],
+      "credit": "",
+      "cta": "설문 열기",
+      "kind": "giveaway",
+      "id": "give-visitgj-sns-survey",
+      "title": "광주관광공사 비짓전남광주 SNS 만족도 조사",
+      "reason": "비짓전남광주 인스타그램 운영 만족도를 묻는 22문항 설문 · 신세계 상품권 5만원권 5명, 배민 3만원권 8명, 메가커피 아메리카노 120명까지 133명 추첨 · 발표일까지 인스타그램 팔로우를 유지해야 당첨이 됩니다",
+      "price": "신세계 5만원권 등 133명",
+      "meta": "12/31까지 · 발표 12/31 · 인스타그램 팔로우 유지 조건",
+      "badge": "무료 설문",
+      "deadline": "2026-12-31",
+      "icon": "📸",
+      "iconLabel": "비짓전남광주 설문",
+      "url": "https://form.naver.com/response/4IyIhfQp9cF"
+    },
+    {
+      "tabs": [
+        "food"
+      ],
+      "tags": [
+        "#광주혜택"
+      ],
+      "credit": "",
+      "cta": "투표하기",
+      "kind": "giveaway",
+      "id": "deal-grtc-cs-vote",
+      "title": "광주교통공사 2026 CS 우수사례·BEST 친절역 시민 투표",
+      "reason": "팀·역 CS 우수사례를 고르고 친절역을 뽑는 2분짜리 시민 투표 · 모바일 상품권 3,000원 90명 추첨 · 로그인 없이 휴대폰 번호만 넣으면 됩니다",
+      "price": "모바일 상품권 3,000원 90명",
+      "meta": "12/22 23:59까지 · 1인 1회 · 광주교통공사 설문",
+      "badge": "오늘 마감",
+      "deadline": "2026-12-22",
+      "icon": "🚇",
+      "iconLabel": "광주교통공사 투표",
+      "url": "https://www.grtc.co.kr/subway/poll/poll142"
+    },
+    {
+      "id": "deal-seogu-fmc-53",
+      "tabs": [
+        "food"
+      ],
+      "region": "서구",
+      "title": "광주 서구시설관리공단 2027년 기간제근로자 통합채용 53명",
+      "reason": "서구시설관리공단 기간제 53명 통합채용 · 12/24부터 2027-01-07까지 접수하고 시급 13,440원(서구 생활임금)이 적용됩니다",
+      "price": "53명 · 시급 13,440원",
+      "meta": "접수 12/24~2027-01-07 · 광주 서구 · 당근 카페 광주 일지 12/21 게시",
+      "tags": [
+        "#광주혜택",
+        "#서구"
+      ],
+      "badge": "1/7 마감",
+      "deadline": "2027-01-07",
+      "icon": "🧹",
+      "iconLabel": "서구 채용",
+      "credit": "",
+      "url": "https://cafe.daangn.com/gwangju-ilji/posts/P5a2gLzP",
+      "cta": "공고 보기",
+      "kind": "benefit"
+    },
+    {
+      "id": "deal-bukgu-library-weekend-10",
+      "tabs": [
+        "food"
+      ],
+      "region": "북구",
+      "title": "북구 구립도서관 자료실 주말 근무자 10명 모집",
+      "reason": "북구 구립도서관 5개관 주말 자료실에서 일할 근무자 10명 · 접수는 12/23~12/24 이틀만 받고 근무는 2027-01-16부터입니다",
+      "price": "10명",
+      "meta": "접수 12/23~12/24 · 북구청 공고 제2026-2187호 · 당근 카페 광주 일지 12/20 게시",
+      "tags": [
+        "#광주혜택",
+        "#북구"
+      ],
+      "badge": "12/24 마감",
+      "deadline": "2026-12-24",
+      "icon": "📚",
+      "iconLabel": "도서관 주말 근무",
+      "credit": "",
+      "url": "https://cafe.daangn.com/gwangju-ilji/posts/dlklY6YP",
+      "cta": "공고 보기",
+      "kind": "benefit"
+    },
+    {
+      "id": "deal-gwangsan-idolbom-3",
+      "tabs": [
+        "food"
+      ],
+      "region": "광산구",
+      "title": "광산구 아이돌봄제공기관 전담인력 3명 채용",
+      "reason": "광산구 아이돌봄제공기관(2권역) 전담인력 3명 · 주 40시간 근무이고 접수는 12/28 17시까지입니다",
+      "price": "3명 · 주 40시간",
+      "meta": "접수 12/14~12/28 17:00 · 광산구청 여성아동과 · 당근 카페 광주 일지 12/21 게시",
+      "tags": [
+        "#광주혜택",
+        "#광산구"
+      ],
+      "badge": "12/28 마감",
+      "deadline": "2026-12-28",
+      "icon": "🤝",
+      "iconLabel": "아이돌봄 채용",
+      "credit": "",
+      "url": "https://cafe.daangn.com/gwangju-ilji/posts/d7apgOnA",
+      "cta": "공고 보기",
+      "kind": "benefit"
+    },
+    {
+      "id": "deal-seogu-disabled-job-15",
+      "tabs": [
+        "food"
+      ],
+      "region": "서구",
+      "title": "서구 2027년 장애인일자리 추가 모집 15명",
+      "reason": "서구가 2027년 장애인일자리 참여자 15명(전일제 13명·시간제 2명)을 추가 모집 · 12/28까지 평일 방문 접수이고 면접은 12/29, 발표는 12/30입니다",
+      "price": "15명",
+      "meta": "접수 12/18~12/28 평일 방문 · 면접 12/29 · 당근 카페 광주 일지 12/19 게시",
+      "tags": [
+        "#광주혜택",
+        "#서구"
+      ],
+      "badge": "12/28 마감",
+      "deadline": "2026-12-28",
+      "icon": "♿",
+      "iconLabel": "장애인 일자리",
+      "credit": "",
+      "url": "https://cafe.daangn.com/gwangju-ilji/posts/PnnQ8gpP",
+      "cta": "공고 보기",
+      "kind": "benefit"
+    },
+    {
+      "id": "deal-gwangju-ilji-boards",
+      "tabs": [
+        "food"
+      ],
+      "title": "광주 일지 새 게시판 3곳 · 전국 지원금·혜택 / 무료 이벤트·생활 꿀팁 / 서류·면접 질문방",
+      "reason": "전국 지원금과 무료 이벤트, 구직 서류·면접 질문을 따로 모으는 게시판 3개가 새로 생겼어요 · 신입 멤버도 바로 읽고 쓸 수 있어요 · 첫 글 5편이 올라와 있습니다",
+      "price": "무료",
+      "meta": "당근 카페 '광주 일지' · 12/21 신설 · 모든 멤버 공개",
+      "tags": [
+        "#광주혜택",
+        "#동네카페"
+      ],
+      "badge": "12/21 신설",
+      "icon": "🗂️",
+      "iconLabel": "새 게시판 3곳",
+      "credit": "",
+      "url": "https://cafe.daangn.com/gwangju-ilji/boards/%EC%A0%84%EA%B5%AD-%EC%A7%80%EC%9B%90%EA%B8%88%ED%98%9C%ED%83%9D-4P53zJXj",
+      "cta": "게시판 보기",
+      "kind": "benefit"
     },
     {
       "id": "food-jjin-member-db",
@@ -1546,7 +1743,7 @@
       }
     ],
     "notes": [
-      "가격과 영업 정보는 2026-12-16 확인 기준입니다. 판매처 사정에 따라 달라질 수 있습니다.",
+      "가격과 영업 정보는 2026-12-22 확인 기준입니다. 판매처 사정에 따라 달라질 수 있습니다.",
       "응모 마감일과 경품은 각 기관 공고 기준이며 기관 사정에 따라 바뀔 수 있습니다. 응모 전 공고에서 한 번 더 확인하세요.",
       "맛집 사진은 찐맛집 지도 게시글에 올린 사진과 같은 사진이며 사진출처를 카드에 표시했습니다.",
       "저장(하트)은 이 기기 브라우저에만 기록되고 서버로 보내지 않습니다.",
