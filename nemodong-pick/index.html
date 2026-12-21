@@ -85,6 +85,15 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2317181a'/%3E%3Ctext x='50' y='70' font-size='58' text-anchor='middle' fill='%23fff' font-family='sans-serif'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="assets/style.css?v=20261209b">
+<style>.foot-x{margin:14px 0 0;font-size:12.5px;color:#9c9b96;line-height:1.7}.foot-x a{color:#e8e6e1;text-decoration:underline;text-underline-offset:3px}</style>
+<!-- Google Analytics 4 (GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Y4NQ6HPEVG"></script>
+<script>
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());
+gtag('config','G-Y4NQ6HPEVG');
+</script>
 </head>
 <body>
 <a class="skip" href="#main">본문으로 바로 가기</a>
@@ -176,6 +185,7 @@
     <p class="lead">매일 아침 새로 채우는 큐레이션 · 잘못된 정보를 발견하면 알려 주세요</p>
     <div class="foot-grid" id="footGrid"></div>
     <div class="foot-notes" id="footNotes"></div>
+    <p class="foot-x">이 픽 목록은 매일 새로 채워져요 · <a href="https://jdstr86.github.io/">홈</a> · <a href="https://jdstr86.github.io/nemodong-kitchen/">네모동글 부엌</a> · 놓치기 싫으면 → <a href="https://geunyang-ai.beehiiv.com/subscribe?utm_source=nemodong-pick&amp;utm_medium=web&amp;utm_campaign=crosslink" target="_blank" rel="noopener" data-ga-label="오늘의픽_AI실전노트">AI 실전노트</a>에서 한 편으로</p>
   </div>
 </footer>
 
@@ -197,5 +207,65 @@
 
 <script async src="https://ads.tenping.kr/scripts/adsbytenping.min.js"></script>
 <script src="assets/app.js?v=20261209a" defer></script>
+<script>
+/* GA4 link_click — 외부·내부 링크 및 주요 CTA 클릭 */
+(function(){
+  var PG='kitchen';
+  function label(el){
+    var n=el.getAttribute('data-ga-label')||el.getAttribute('aria-label')||el.getAttribute('title');
+    if(!n){
+      var b=el.querySelector('b,strong,h1,h2,h3');
+      n=b?b.textContent.trim():'';
+    }
+    if(!n) n=(el.textContent||'').replace(/\s+/g,' ').trim();
+    n=(n||'').slice(0,100);
+    return n;
+  }
+  function fire(name,url){
+    if(typeof gtag!=='function'||!name) return;
+    try{
+      gtag('event','link_click',{
+        link_name:name,
+        link_url:url,
+        page_group:PG,
+        page_path:location.pathname,
+        transport_type:'beacon'
+      });
+    }catch(e){}
+  }
+  function abs(href){
+    try{ return new URL(href,location.href).href; }catch(e){ return href; }
+  }
+  function closest(el,sel){
+    while(el&&el!==document){
+      if(el.nodeType===1&&el.matches&&el.matches(sel)) return el;
+      el=el.parentNode;
+    }
+    return null;
+  }
+  document.addEventListener('click',function(e){
+    var t=e.target;
+    if(!t||t.nodeType!==1) return;
+    var a=closest(t,'a[href]');
+    if(a){
+      if(a.closest('[data-no-ga],[data-no-link]')) return;
+      var href=a.getAttribute('href')||'';
+      if(!href||href.charAt(0)==='#'||/^javascript:/i.test(href)) return;
+      fire(label(a),abs(href));
+      return;
+    }
+    var b=closest(t,'button,[role="button"],input[type="button"],input[type="submit"],label[for],summary');
+    if(!b||b.closest('[data-no-ga],[data-no-link]')) return;
+    if(/(복사|copy)/i.test(label(b))) return;
+    var name=label(b);
+    if(!name){
+      var it=b.querySelector('input[type="button"],input[type="submit"]');
+      name=it?(it.value||''):'';
+    }
+    var id=b.id||'';
+    fire(name,abs(id?'#'+id:'#'+((b.tagName||'').toLowerCase())));
+  },true);
+})();
+</script>
 </body>
 </html>
